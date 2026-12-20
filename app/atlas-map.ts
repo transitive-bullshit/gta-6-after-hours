@@ -385,7 +385,9 @@ export function createAtlas(
     spiderfyOnMaxZoom: false,
     animate: false,
     showCoverageOnHover: false,
-    maxClusterRadius: (z) => (z >= 6 ? 88 : 79),
+    // Leaflet rounds fractional zooms. A 60px radius leaves about 42px
+    // between standalone pins at the start of a level. Captions adapt separately.
+    maxClusterRadius: 60,
     disableClusteringAtZoom: 7,
     iconCreateFunction: (c) =>
       L.divIcon({
