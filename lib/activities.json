@@ -99,11 +99,17 @@
     "shortTitle": "Missing tourists"
   },
   {
-    "title": "The Hyde Island hunt",
+    "title": "Hyde Island’s Saw-style kidnapping",
     "area": "Moreau River",
-    "why": "A favor for someone moving a couch and a boat trip up north lead to the same survival thriller. Go in blind. Check for the Island Poacher rifle before you leave.",
-    "start": "Take a boat from the Moreau River docks directly south of Hyde Island. Explore on foot until things change. If you die, return by boat to retry.",
+    "why": "You wake up in a shipping container. A stranger on a TV gives a little speech about natural selection. Then the door opens and you’re the prey.",
+    "start": "Go solo as Jason or Lucia. Take a boat from the Moreau River docks south of Hyde Island, land by the gate and explore on foot. You can also get here by helping a woman load a couch into a truck in Vice City. If you die, return by boat to retry. Check for the hunter’s Island Poacher FF-50 rifle before you leave.",
+    "tags": "evolution manhunt Jigsaw kidnapped sofa lady Hyde Island hunt",
+    "chance": true,
     "links": [
+      [
+        "Saw walkthrough",
+        "https://esports.gg/guides/grand-theft-auto-6/gta-6-saw-mission-hyde-island/"
+      ],
       [
         "PowerPyx",
         "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/"
@@ -741,6 +747,8 @@
     "area": "Vice City",
     "why": "For a few minutes, Vice City feels like Silent Hill. Save the safe code for later so you get to see what happens to the skyline.",
     "start": "Enter the hotel on NW 8th Street just west of Pizza Pete in Crosstown. Follow the door that opens upstairs. When told to leave, try it, then double back to the roof.",
+    "hintTitle": "Reveal the safe code",
+    "hint": "Marbelle Hotel safe code: 955214.",
     "links": [
       [
         "Push Square",

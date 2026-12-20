@@ -39,6 +39,7 @@ export const topics = {
     advice: 'A quick find or a whole evening?',
     tip: 'For the quick one, zoom in near the green picnic tables at Frontier Adventure Golf. For a longer hunt, climb the Badger R&D tower in Key Lento as Jason. Once you start the 12-switch sequence, avoid fast travel and character swaps.',
     ids: [
+      '0b7402',
       '79e686',
       'b86540',
       '17e043',
