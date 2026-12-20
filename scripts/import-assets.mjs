@@ -1,5 +1,5 @@
 import config from '@fisch0920/config/oxfmt'
-import { createHash } from 'node:crypto'
+import { createHash, randomBytes } from 'node:crypto'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -29,6 +29,24 @@ const [index, images] = extract(
   '<script id="tiles" type="application/json">',
   '</script>'
 )
+
+const existing = JSON.parse(
+  readFileSync(join(root, 'lib/activities.json'), 'utf8')
+)
+
+const byId = new Map(existing.map((pick) => [pick.id, pick]))
+const reserved = new Set(existing.map((pick) => pick.shortId))
+
+function newShortId() {
+  let id
+
+  do {
+    id = randomBytes(3).toString('hex')
+  } while (reserved.has(id))
+
+  reserved.add(id)
+  return id
+}
 
 const directories = new Set()
 
@@ -71,6 +89,10 @@ for (const pick of activities) {
 
   delete pick.search
   delete pick.shortTitle
+  const previous = byId.get(pick.id)
+  pick.shortId = previous?.shortId ?? newShortId()
+  delete pick.pin.id
+  delete pick.pin.rank
   delete pick.pin.source
 }
 

@@ -256,9 +256,8 @@ dialog button {
 }
 .actions {
   position: relative;
-  margin-top: auto;
 }
-.actions details {
+.actions > details {
   margin: 0;
 }
 .actions summary {
@@ -392,6 +391,8 @@ summary {
   font-size: 14px;
   font-weight: 700;
   list-style: none;
+  -webkit-user-select: none;
+  user-select: none;
 }
 summary::-webkit-details-marker {
   display: none;
@@ -766,6 +767,48 @@ a:focus-visible {
     1px -1px white,
     -1px -1px white;
 }
+#names .storyPlace {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  transform: translate(-50%, -12px);
+  color: #231e36;
+  font-weight: 800;
+}
+#names .storyPlace[hidden] {
+  display: none;
+}
+#names .storyPlace.matched {
+  transform: translate(-50%, -18px);
+  border-radius: 10px;
+}
+.storyPlace svg {
+  width: 24px;
+  height: 24px;
+  padding: 3px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: #363050;
+  color: white;
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-width: 2.2;
+  box-shadow: 0 1px 4px #20183366;
+}
+.storyPlace .home {
+  color: #ffcf79;
+}
+.storyPlace .club {
+  background: #aa254f;
+}
+.storyPlace .anchor {
+  background: #245c79;
+}
+.storyPlace .diamond {
+  color: #8df5ed;
+}
 #names span.water {
   color: #245c79;
   font:
@@ -942,9 +985,6 @@ a:focus-visible {
 #picked .pinLocation {
   margin: 8px 0;
 }
-#picked .actions {
-  margin: 0;
-}
 #picked .photo {
   flex-shrink: 0;
 }
@@ -1018,12 +1058,30 @@ dialog .preview {
   height: 74vh;
   padding: 0;
 }
-.grid article {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 440px;
+.cardIntro {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
-.grid article:has(details[open]) {
-  content-visibility: visible;
+@media (width > 680px) {
+  /* Share the intro height across each row. Only the actions track grows. */
+  .grid > article {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 680px) {
+  .grid article {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 440px;
+  }
+  .grid article:has(details[open]) {
+    content-visibility: visible;
+  }
 }
 details:not([open]) > summary:after {
   content: '+';

@@ -1,4 +1,13 @@
 import L from 'leaflet'
+import { activities } from '../lib/activities'
+import { landmarkIcon } from './landmark-icon'
+import {
+  overviewFrame,
+  labelLevel,
+  zoomDetail,
+  tileLevel,
+  maxTileLevel
+} from '../lib/map-scale'
 import { attachTiles } from './tile-layer'
 import 'leaflet.markercluster'
 import type { Activity } from '../lib/activities'
@@ -6,46 +15,30 @@ import { findPlace, places, shortTitles } from '../lib/places'
 
 const point = (t: Activity): L.LatLngTuple => [-t.pin.y / 4, t.pin.x / 4]
 
-const overview = new Set([
-  'Vice City',
-  'Port Gellhorn',
-  'Hamlet',
-  'Key Lento',
-  'Millport',
-  'Grayson',
-  'Capri',
-  'Ambrosia',
-  'Belville',
-  'Southwind'
-])
-
-const zooms: Record<string, number> = {
-  city: 0,
-  town: 0,
-  area: 2,
-  district: 3,
-  water: 3,
-  landmark: 4,
-  water_small: 5,
-  subcounty: 2
-}
-
 type Rect = [number, number, number, number]
 
-function createNames(world: L.Map, layer: HTMLElement) {
-  const entries = places.map(([name, kind, lat, lng]) => {
+function createNames(world: AtlasMap, layer: HTMLElement) {
+  const entries = places.map(([name, kind, lat, lng, icon]) => {
     const el = document.createElement('span')
     el.textContent = name
 
-    el.style.fontSize =
-      (kind === 'city' ? 15 : kind === 'town' ? 14 : 12) + 'px'
+    if (icon) {
+      el.className = 'storyPlace'
+      el.prepend(landmarkIcon(icon))
+    }
+
+    const level = labelLevel(name, kind)
+    el.style.fontSize = (level === 0 ? 16 : level <= 1 ? 14 : 12) + 'px'
 
     if (kind.startsWith('water')) el.className = 'water'
     const line = document.createElement('i')
     el.hidden = line.hidden = true
     layer.append(line, el)
-    return { name, kind, lat, lng, el, line, r: 0 }
+    return { name, level, lat, lng, icon, el, line, r: 0 }
   })
+
+  entries.sort((a, b) => a.level - b.level)
+  const legend = layer.parentElement?.querySelector<HTMLElement>('.legend')
 
   let zoom = -1
   let active: typeof entries = []
@@ -98,15 +91,29 @@ function createNames(world: L.Map, layer: HTMLElement) {
 
     if (layer.hidden) return
 
+    rects.push([0, 0, 58, 102]) // Keep names clear of the zoom controls.
+    const detail = zoomDetail(z, world.overviewZoom)
+
+    const closeUp = tileLevel(z) === maxTileLevel
+
+    if (legend) {
+      rects.push([
+        0,
+        legend.offsetTop - 4,
+        legend.offsetLeft + legend.offsetWidth + 4,
+        h
+      ])
+    }
+
     const candidates = entries.filter(
-      ({ name, kind }) =>
-        name === focus ||
-        ((z >= 1.5 || overview.has(name)) && z >= (zooms[kind] ?? 99) - 0.5)
+      ({ name, level }) => name === focus || detail >= level
     )
 
-    if (focus)
+    if (focus || closeUp)
       candidates.sort(
-        (a, b) => Number(b.name === focus) - Number(a.name === focus)
+        (a, b) =>
+          Number(b.name === focus) - Number(a.name === focus) ||
+          (closeUp ? Number(!!b.icon) - Number(!!a.icon) : 0)
       )
 
     for (const entry of candidates) if (!entry.r) entry.el.hidden = false
@@ -119,28 +126,41 @@ function createNames(world: L.Map, layer: HTMLElement) {
     active = []
 
     for (const entry of candidates) {
-      const { name, lat, lng, el, line } = entry
+      const { name, lat, lng, icon, el, line } = entry
       const r = entry.r + (name === focus ? 10 : 0)
       const { x, y } = world.latLngToContainerPoint([lat, lng])
       const exact = name === focus
       el.hidden = line.hidden = true
       if (x < -180 || x > w + 180 || y < -120 || y > h + 120) continue
 
+      // Story icons sit on their coordinates, with the caption underneath.
+      const above = icon ? 16 : 11
+      const below = icon ? 36 : 11
+
       const free = (a: number, b: number) =>
         !rects.some(
           ([l, t, right, bot]) =>
-            a + r > l && a - r < right && b + 11 > t && b - 11 < bot
+            a + r > l && a - r < right && b + below > t && b - above < bot
         )
+
+      // At district scale only show icons that fit at their real location.
+      // Reserve displaced captions and leader lines for close-ups and searches.
+      const fixed = icon && !closeUp && !exact
+      if (fixed && (x < r || x + r > w || y < above || y + below > h)) continue
 
       const sign = lng < 115 ? -1 : 1
       let offset: [number, number] | undefined
 
-      for (const dx of exact
-        ? [0, r + 54, -r - 54]
-        : z < 3
-          ? [0, sign * (r + 35), sign * (r + 64), sign * (r + 95)]
-          : [0]) {
-        const dy = [0, 25, -25, 50, -60, 66].find((d) => free(x + dx, y + d))
+      for (const dx of fixed
+        ? [0]
+        : exact || icon
+          ? [0, r + 54, -r - 54]
+          : detail < 1.4
+            ? [0, sign * (r + 35), sign * (r + 64), sign * (r + 95)]
+            : [0]) {
+        const dy = (
+          fixed ? [0] : icon ? [0, 24, -44, 66, -88] : [0, 25, -25, 50, -60, 66]
+        ).find((d) => free(x + dx, y + d))
 
         if (dy !== undefined) {
           offset = [dx, dy]
@@ -150,7 +170,7 @@ function createNames(world: L.Map, layer: HTMLElement) {
 
       if (!offset && !exact) continue
       const [dx, dy] = offset ?? [0, 0]
-      rects.push([x + dx - r, y + dy - 11, x + dx + r, y + dy + 11])
+      rects.push([x + dx - r, y + dy - above, x + dx + r, y + dy + below])
       el.hidden = false
       el.style.left = line.style.left = x + 'px'
       el.style.top = line.style.top = y + 'px'
@@ -191,7 +211,7 @@ function iconFor(t: Activity, done: boolean, selected: boolean) {
   })
 }
 
-function enableSmoothWheel(world: L.Map) {
+function enableSmoothWheel(world: AtlasMap) {
   const container = world.getContainer()
 
   let target: number,
@@ -237,7 +257,7 @@ function enableSmoothWheel(world: L.Map) {
     )
 
     target = Math.max(
-      0,
+      world.overviewZoom,
       Math.min(8, (frame ? target : world.getZoom()) - delta)
     )
 
@@ -263,6 +283,8 @@ function enableSmoothWheel(world: L.Map) {
 // Leaflet's default CSS zoom animation moves only its DOM panes.
 // Drive the map itself on every frame so the canvas and pins move together.
 class AtlasMap extends L.Map {
+  overviewZoom = 0
+
   override zoomIn(delta = 1) {
     return this.flyTo(
       this.getCenter(),
@@ -274,7 +296,7 @@ class AtlasMap extends L.Map {
   override zoomOut(delta = 1) {
     return this.flyTo(
       this.getCenter(),
-      Math.max(this.getMinZoom(), this.getZoom() - delta),
+      Math.max(this.overviewZoom, this.getZoom() - delta),
       { duration: 0.22 }
     )
   }
@@ -285,13 +307,17 @@ export function createAtlas(
   names: HTMLElement,
   select: (item: Activity | null) => void
 ) {
+  let frame = overviewFrame(container.clientWidth, container.clientHeight)
+
   const world = new AtlasMap(container, {
     crs: L.CRS.Simple,
+    // MarkerCluster requires an integer root level for standalone pins.
     minZoom: 0,
-    maxZoom: 8,
+    trackResize: false,
+    maxZoom: maxTileLevel,
     attributionControl: false,
     maxBounds: [
-      [-296, -40],
+      [-296, -60],
       [40, 264]
     ],
     zoomAnimation: false,
@@ -299,8 +325,9 @@ export function createAtlas(
     zoomDelta: 1,
     scrollWheelZoom: false,
     fadeAnimation: false
-  }).setView([-128, 112], 1)
+  }).setView(frame.center, frame.zoom)
 
+  world.overviewZoom = frame.zoom
   const wheel = enableSmoothWheel(world)
 
   const removeTiles = attachTiles(world)
@@ -337,9 +364,49 @@ export function createAtlas(
 
   world.on('move', () => draw(place?.[0] ?? '')).on('moveend resize', refresh)
 
-  const observer = new ResizeObserver(() => {
+  function showOverview() {
+    world.setView(frame.center, frame.zoom, { animate: false })
+  }
+
+  // Mouse and pinch zoom are anchored to the pointer. At the limit,
+  // bring the whole coastline back into view even after an off-center zoom.
+  const minus = container.querySelector('.leaflet-control-zoom-out')
+
+  function enforceOverview() {
+    const zoom = world.getZoom()
+    if (zoom > frame.zoom + 1e-6) return
+    minus?.classList.add('leaflet-disabled')
+    minus?.setAttribute('aria-disabled', 'true')
+
+    const offset = world
+      .latLngToContainerPoint(frame.center)
+      .distanceTo(world.getSize().divideBy(2))
+
+    if (zoom !== frame.zoom || offset > 1) showOverview()
+  }
+
+  world.on('zoomend', enforceOverview)
+  enforceOverview()
+
+  function resize() {
+    const width = container.clientWidth,
+      height = container.clientHeight
+
+    if (!width || !height) return
+
+    const next = overviewFrame(width, height)
+    const atOverview = world.getZoom() <= frame.zoom + 0.001
     world.invalidateSize({ animate: false })
-  })
+    if (next.zoom === frame.zoom && next.center[0] === frame.center[0]) return
+    wheel.stop()
+    world.stop()
+    frame = next
+    world.overviewZoom = frame.zoom
+    if (atOverview || world.getZoom() <= frame.zoom) showOverview()
+    refresh()
+  }
+
+  const observer = new ResizeObserver(resize)
 
   observer.observe(container)
 
@@ -348,13 +415,18 @@ export function createAtlas(
   }
 
   function fit() {
-    if (place) {
+    if (
+      place?.[1] === 'state' ||
+      (!place && visible.length === activities.length)
+    )
+      showOverview()
+    else if (place) {
       const [, kind, lat, lng] = place
 
       world.setView(
         [lat, lng],
-        kind === 'state'
-          ? 1
+        kind === 'story'
+          ? maxTileLevel
           : kind === 'county'
             ? 3
             : kind === 'city' || kind === 'town'
@@ -430,7 +502,7 @@ export function createAtlas(
 
       if (changed || selectionChanged || placeChanged) {
         wheel.stop()
-        world.invalidateSize({ animate: false })
+        resize()
       }
 
       if (changed) {

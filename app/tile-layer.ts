@@ -1,3 +1,4 @@
+import { tileLevel } from '../lib/map-scale'
 import type L from 'leaflet'
 import { overview, tileUrl } from '../lib/tiles'
 import { createPrefetcher } from './prefetch'
@@ -97,7 +98,7 @@ export function attachTiles(world: L.Map) {
 
   function paint(notify = false) {
     const zoom = world.getZoom()
-    const level = Math.max(1, Math.min(8, Math.round(zoom)))
+    const level = tileLevel(zoom)
     const { x: width, y: height } = world.getSize()
     if (!width || !height) return
     const dpr = Math.min(2, window.devicePixelRatio || 1)

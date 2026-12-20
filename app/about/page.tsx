@@ -20,8 +20,8 @@ export default function About() {
           About <em>&amp; credits</em>
         </h1>
         <p>
-          Leonida After Hours is an unofficial guide to 70 things to do after
-          the GTA VI credits roll. Compiled in December 2026.
+          Leonida After Hours is an unofficial guide to {activities.length}{' '}
+          things to do after the GTA VI credits roll. Compiled in December 2026.
         </p>
         <section>
           <h2>Map</h2>
@@ -64,9 +64,10 @@ export default function About() {
         <section>
           <h2>How the picks were chosen</h2>
           <p>
-            I ranked all 70 by how much fun they are to play, how surprising the
-            payoff is and how often players singled them out. A five-minute
-            encounter can outrank a long quest if the joke lands. Players’{' '}
+            I ranked all {activities.length} by how much fun they are to play,
+            how surprising the payoff is and how often players singled them out.
+            A five-minute encounter can outrank a long quest if the joke lands.
+            Players’{' '}
             <a
               target='_blank'
               rel='noopener noreferrer'

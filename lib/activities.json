@@ -31,12 +31,12 @@
     "tags": "underground bunker tank president Russo Ridgway free tank",
     "rank": 1,
     "pin": {
-      "rank": 1,
       "x": 500.9,
       "y": 514.4,
       "label": "Friends of Freedom memorial",
       "kind": "Start"
-    }
+    },
+    "shortId": "cb9feb"
   },
   {
     "title": "Beers with Beelzebub and Dave",
@@ -62,12 +62,12 @@
     "tags": " shrooms trippy psychedelic drugs",
     "rank": 2,
     "pin": {
-      "rank": 2,
       "x": 313.96875,
       "y": 375.34375,
       "label": "Gellhorn Avenue garage",
       "kind": "Start"
-    }
+    },
+    "shortId": "8331d8"
   },
   {
     "title": "Gellhorn’s Missing Tourists",
@@ -91,12 +91,12 @@
     "id": 1,
     "rank": 3,
     "pin": {
-      "rank": 3,
       "x": 313.3,
       "y": 401.6,
       "label": "247 Port Gellhorn • poster wall",
       "kind": "Start"
-    }
+    },
+    "shortId": "238665"
   },
   {
     "title": "The Hyde Island hunt",
@@ -121,12 +121,12 @@
     "chaos": true,
     "rank": 4,
     "pin": {
-      "rank": 4,
       "x": 424.875,
       "y": 236.65625,
       "label": "Hyde Island landing by the gate",
       "kind": "Start"
-    }
+    },
+    "shortId": "0b7402"
   },
   {
     "title": "Dodos Rising",
@@ -150,12 +150,12 @@
     "id": 3,
     "rank": 5,
     "pin": {
-      "rank": 5,
       "x": 441.65625,
       "y": 564.34375,
       "label": "VCIA roadside protesters",
       "kind": "Start"
-    }
+    },
+    "shortId": "bbd4bd"
   },
   {
     "title": "The Starlet Motel lights",
@@ -180,12 +180,46 @@
     "chance": true,
     "rank": 6,
     "pin": {
-      "rank": 6,
       "x": 336.28125,
       "y": 399.53125,
       "label": "Abandoned car northwest of the Starlet",
       "kind": "Search area"
-    }
+    },
+    "shortId": "f08176"
+  },
+  {
+    "title": "Wrestle The Gentrifier",
+    "cat": "Comedy",
+    "area": "Hamlet",
+    "why": "Somebody built a wrestling ring in the backyard, complete with bleachers and a man called The Gentrifier who takes his finishing move very seriously. Win and you can take his mask.",
+    "start": "On Grisette Avenue just east of Boone Speedway, walk around the east side of the white and green house. Save before you knock on the trailer left of the ring. Keep knocking until The Gentrifier answers. After the fight, go inside and pick up the luchador mask from the table at the far end. It’s easy to walk away without it.",
+    "tags": "backyard wrestling lucha libre luchadore face masks costume",
+    "links": [
+      [
+        "VICE",
+        "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/"
+      ],
+      [
+        "Shacknews",
+        "https://www.shacknews.com/article/151430/backyard-wrestling-gta6"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=SWvh0nBzQaU"]
+    ],
+    "id": 71,
+    "collectible": true,
+    "kind": "Image",
+    "source": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+    "credit": "Brent Koepp / VICE",
+    "zoom": 1,
+    "img": "/images/dc7757270e4173866048.webp",
+    "pin": {
+      "x": 423.53125,
+      "y": 616.40625,
+      "label": "The Gentrifier’s trailer",
+      "kind": "Start"
+    },
+    "rank": 7,
+    "shortId": "249f68"
   },
   {
     "title": "Project Rumba",
@@ -214,14 +248,14 @@
     "zoom": 1,
     "trip": true,
     "tags": " shrooms trippy psychedelic drugs",
-    "rank": 7,
+    "rank": 8,
     "pin": {
-      "rank": 7,
       "x": 333.5625,
       "y": 563.21875,
       "label": "Big Pine • IAA bunker",
       "kind": "Start"
-    }
+    },
+    "shortId": "5de433"
   },
   {
     "title": "Six stars or bust",
@@ -258,14 +292,14 @@
     "chaos": true,
     "hintTitle": "Try the bunker escape",
     "tags": "6 stars 6-star wanted level six star police chase Rhino",
-    "rank": 8,
+    "rank": 9,
     "pin": {
-      "rank": 8,
       "x": 286.2,
       "y": 736,
       "label": "Mile Zero • south fence jump",
       "kind": "Suggested start"
-    }
+    },
+    "shortId": "d401d0"
   },
   {
     "title": "Billy and the Thrillbillies",
@@ -289,14 +323,14 @@
     "img": "/images/fe5796ae114b5b06e62d.jpg",
     "id": 5,
     "chaos": true,
-    "rank": 9,
+    "rank": 10,
     "pin": {
-      "rank": 9,
       "x": 362.6875,
       "y": 373.28125,
       "label": "Thrillbilly Mud Club merch stall",
       "kind": "Start"
-    }
+    },
+    "shortId": "93d820"
   },
   {
     "title": "Kirk’s Skunk Ape hunt",
@@ -328,14 +362,14 @@
     "id": 11,
     "trip": true,
     "tags": "frog croaked bigfoot flies shrooms trippy psychedelic drugs",
-    "rank": 10,
+    "rank": 11,
     "pin": {
-      "rank": 10,
       "x": 430.8,
       "y": 633.5,
       "label": "Skeeter’s Bar",
       "kind": "Start"
-    }
+    },
+    "shortId": "4c2559"
   },
   {
     "title": "Follow the ghost cat",
@@ -358,14 +392,53 @@
     "source": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-ghost-black-cat-pet-cemetry-resurrect-gomez-easter-egg/",
     "credit": "Guide",
     "zoom": 1,
-    "rank": 11,
+    "rank": 12,
     "pin": {
-      "rank": 11,
       "x": 341.1875,
       "y": 294.03125,
       "label": "Grayson • ghost cat street sighting",
       "kind": "Search area"
-    }
+    },
+    "shortId": "0bbc72"
+  },
+  {
+    "title": "Steal the Truth & Justice Caracara",
+    "cat": "Action",
+    "area": "Port Gellhorn",
+    "chaos": true,
+    "why": "A lifted pickup in stars and stripes with a winch and a ridiculous amount of muscle. Upgrade it to 7.5 strength, then see how far you can drag an ATM off-road.",
+    "start": "Look for June Warehouse near US-9 and Glenwood Avenue in southern Port Gellhorn. Slip through the gap in the east fence and check along the warehouse wall. Watch for guards. If the truck is missing, come back later. Take it to Moses and register it for $5,550 before you start wrenching.",
+    "tags": "cars vehicle truck Vapid 4x4 towing offroad customization",
+    "links": [
+      [
+        "GTA Base",
+        "https://www.gtabase.com/gta-6/vehicles/truth-justice-caracara"
+      ],
+      [
+        "VICE",
+        "https://www.vice.com/en/article/gta-6-truth-and-justice-caracara-location/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ylsv1n/psa_only_14_of_the_standout_vehicles_actually/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=S0HspvLA38I"]
+    ],
+    "id": 72,
+    "collectible": true,
+    "kind": "Image",
+    "source": "https://www.vice.com/en/article/gta-6-truth-and-justice-caracara-location/",
+    "credit": "Brent Koepp / VICE",
+    "zoom": 1,
+    "img": "/images/435b01cc2f50691254dd.webp",
+    "pin": {
+      "x": 309.6,
+      "y": 400.8,
+      "label": "June Warehouse · east yard",
+      "kind": "Start"
+    },
+    "rank": 13,
+    "shortId": "cc4d70"
   },
   {
     "title": "The Mind Maze mushroom trip",
@@ -387,14 +460,14 @@
     "id": 15,
     "trip": true,
     "tags": " shrooms trippy psychedelic drugs",
-    "rank": 12,
+    "rank": 14,
     "pin": {
-      "rank": 12,
       "x": 467.5625,
       "y": 291.65625,
       "label": "Millport mushroom container",
       "kind": "Start"
-    }
+    },
+    "shortId": "0bed3e"
   },
   {
     "title": "Papa Audacity’s stunt show",
@@ -417,14 +490,14 @@
     "img": "/images/7edade04599a0d32d15a.jpg",
     "id": 8,
     "chaos": true,
-    "rank": 13,
+    "rank": 15,
     "pin": {
-      "rank": 13,
       "x": 561.0625,
       "y": 522.90625,
       "label": "Ocean Beach stunt ramp",
       "kind": "Start"
-    }
+    },
+    "shortId": "21210c"
   },
   {
     "title": "The crab lab",
@@ -448,14 +521,14 @@
     "source": "https://www.youtube.com/watch?v=zlZWbcS2QlM",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 14,
+    "rank": 16,
     "pin": {
-      "rank": 14,
       "x": 388.1875,
       "y": 640.25,
       "label": "Pelican Valley crab laboratory",
       "kind": "Start"
-    }
+    },
+    "shortId": "8e5731"
   },
   {
     "title": "Kyle’s crop-dusting job",
@@ -481,14 +554,14 @@
     "zoom": 1,
     "img": "/images/f7815e9c3f3645a2dd57.jpg",
     "id": 7,
-    "rank": 15,
+    "rank": 17,
     "pin": {
-      "rank": 15,
       "x": 344.7,
       "y": 403.8,
       "label": "Starlet Motel reception",
       "kind": "Start"
-    }
+    },
+    "shortId": "449e8c"
   },
   {
     "title": "One night in old Vice City",
@@ -514,14 +587,14 @@
     "zoom": 1,
     "img": "/images/af8eb0008ac27b392f9e.jpg",
     "id": 16,
-    "rank": 16,
+    "rank": 18,
     "pin": {
-      "rank": 16,
       "x": 429.3,
       "y": 700.6,
       "label": "Badger R&D Tower",
       "kind": "Start"
-    }
+    },
+    "shortId": "79e686"
   },
   {
     "title": "The lighthouse argument",
@@ -543,14 +616,48 @@
     "zoom": 1,
     "img": "/images/16db7c290c73f5e9f2b5.jpg",
     "id": 9,
-    "rank": 17,
+    "rank": 19,
     "pin": {
-      "rank": 17,
       "x": 533,
       "y": 314.1,
       "label": "St. Lucia Lighthouse",
       "kind": "Start"
-    }
+    },
+    "shortId": "1208ec"
+  },
+  {
+    "title": "The Rainbow Rolex heist",
+    "cat": "Secrets",
+    "area": "Casanova Island",
+    "why": "Walk past a driveway full of luxury cars for something small enough to slip on Jason’s wrist. The Crowex Octane “Kaleidoscope” has a gold case and a whole rainbow of sapphires around the dial.",
+    "start": "Head to the villa on the north side of Casanova Island. Follow the passage beside the driveway to the rear glass door. Go upstairs, take the bedroom on the left and check the bedside table. Look under Watches in Jason’s wardrobe to put it on.",
+    "tags": "jewelry jewellery Daytona luxury watches",
+    "links": [
+      [
+        "Beebom",
+        "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/rolex/comments/1y7k3fn/gta_6_all_collectible_crowex_watches/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=q0myMvIb-o4"]
+    ],
+    "id": 73,
+    "collectible": true,
+    "kind": "Image",
+    "source": "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/",
+    "credit": "Ishan Adhikary / Beebom",
+    "zoom": 1,
+    "img": "/images/fa08d3ff47f08099465d.webp",
+    "pin": {
+      "x": 537,
+      "y": 467.90625,
+      "label": "North Casanova Island villa",
+      "kind": "Start"
+    },
+    "rank": 20,
+    "shortId": "f50809"
   },
   {
     "title": "Tootsie the runaway cow",
@@ -579,14 +686,14 @@
     "source": "https://beebom.com/gta-6-easter-eggs/",
     "credit": "Beebom",
     "zoom": 1.09,
-    "rank": 18,
+    "rank": 21,
     "pin": {
-      "rank": 18,
       "x": 386.3125,
       "y": 407.6875,
       "label": "Tootsie’s farm road",
       "kind": "Search area"
-    }
+    },
+    "shortId": "c2749d"
   },
   {
     "title": "Check into the Marbelle",
@@ -612,14 +719,14 @@
     "zoom": 1,
     "img": "/images/f9e88f3988dc3118d1ab.jpg",
     "id": 12,
-    "rank": 19,
+    "rank": 22,
     "pin": {
-      "rank": 19,
       "x": 491.75,
       "y": 490.84375,
       "label": "Marbelle Hotel",
       "kind": "Start"
-    }
+    },
+    "shortId": "b86540"
   },
   {
     "title": "Drain Kalaga Reservoir",
@@ -642,14 +749,15 @@
     "source": "https://www.youtube.com/watch?v=0wxEsYBFL5c",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 20,
+    "rank": 23,
     "pin": {
-      "rank": 20,
       "x": 421.75,
       "y": 296.46875,
       "label": "Dawson Dam control station",
       "kind": "Start"
-    }
+    },
+    "collectible": true,
+    "shortId": "fd00e0"
   },
   {
     "title": "Pull off a manure heist",
@@ -672,14 +780,14 @@
     "img": "/images/3cacb6e11f85356d4f40.jpg",
     "id": 19,
     "chaos": true,
-    "rank": 21,
+    "rank": 24,
     "pin": {
-      "rank": 21,
       "x": 481.85,
       "y": 398.45,
       "label": "Farmyard north of Belville",
       "kind": "Search area"
-    }
+    },
+    "shortId": "35c3ef"
   },
   {
     "title": "Get rescued by Cool Dog",
@@ -706,14 +814,49 @@
     "img": "/images/38a0ca80cfd46462eb91.jpg",
     "id": 10,
     "chance": true,
-    "rank": 22,
+    "rank": 25,
     "pin": {
-      "rank": 22,
       "x": 388.3,
       "y": 674.5,
       "label": "Open water • Cool Dog sighting",
       "kind": "Search area"
-    }
+    },
+    "shortId": "e909f3"
+  },
+  {
+    "title": "Take the Drifter Elegy sideways",
+    "cat": "Action",
+    "area": "Port Gellhorn",
+    "why": "This single-seat take on a ’90s Skyline has a special drift chassis. Try linking two corners in one long slide before taking it into Vice City.",
+    "start": "Walk behind the buildings at Gellhorn International Raceway. Find the pair of yellow garage doors and open the left one. Take the Annis Drifter Elegy for a spin in the lot, then head to Moses with $14,250 to register it and unlock customization.",
+    "tags": "cars vehicle Nissan Skyline GT-R racing drift tuning",
+    "links": [
+      ["GTA Base", "https://www.gtabase.com/gta-6/vehicles/drifter-elegy"],
+      [
+        "Garage guide",
+        "https://gtarookie.com/gta-6/car-guides/drifter-elegy-location/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ylsv1n/psa_only_14_of_the_standout_vehicles_actually/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=Xln2NqRoZgw"]
+    ],
+    "id": 74,
+    "collectible": true,
+    "kind": "Image",
+    "source": "https://gtarookie.com/gta-6/car-guides/drifter-elegy-location/",
+    "credit": "GTA Rookie",
+    "zoom": 1,
+    "img": "/images/892da3ebc8f847fe1e43.webp",
+    "pin": {
+      "x": 301.375,
+      "y": 433.90625,
+      "label": "Gellhorn International Raceway · garages",
+      "kind": "Start"
+    },
+    "rank": 26,
+    "shortId": "70ae56"
   },
   {
     "title": "The house that figured it out",
@@ -741,14 +884,14 @@
     "source": "https://www.youtube.com/watch?v=sqNRl4gvG_I",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 23,
+    "rank": 27,
     "pin": {
-      "rank": 23,
       "x": 465.1875,
       "y": 418.84375,
       "label": "Grace Avenue garage",
       "kind": "Start"
-    }
+    },
+    "shortId": "17e043"
   },
   {
     "title": "Kenton’s Maritime Dispute",
@@ -776,14 +919,15 @@
     "source": "https://www.youtube.com/watch?v=UGUvQMJ4u7k",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 24,
+    "rank": 28,
     "pin": {
-      "rank": 24,
       "x": 431.625,
       "y": 724.53125,
       "label": "Urca de Cinco Torres • first dive",
       "kind": "Suggested start"
-    }
+    },
+    "collectible": true,
+    "shortId": "b35c95"
   },
   {
     "title": "Meet the dumpster lawyer",
@@ -806,14 +950,14 @@
     "img": "/images/7e41a98536f9914c2469.jpg",
     "id": 18,
     "chance": true,
-    "rank": 25,
+    "rank": 29,
     "pin": {
-      "rank": 25,
       "x": 501.03125,
       "y": 469.46875,
       "label": "Dumpster northeast of Bayside Apartments",
       "kind": "Search area"
-    }
+    },
+    "shortId": "bea064"
   },
   {
     "title": "Take The Vault on the road",
@@ -840,14 +984,14 @@
     "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
     "credit": "GamesRadar+",
     "zoom": 1,
-    "rank": 26,
+    "rank": 30,
     "pin": {
-      "rank": 26,
       "x": 487.71875,
       "y": 496.96875,
       "label": "The Vault poster",
       "kind": "Start"
-    }
+    },
+    "shortId": "5b63c1"
   },
   {
     "title": "The Final Flush",
@@ -869,14 +1013,45 @@
     "zoom": 1.16,
     "img": "/images/952fd028b7addffad93f.jpg",
     "id": 13,
-    "rank": 27,
+    "rank": 31,
     "pin": {
-      "rank": 27,
       "x": 392.8125,
       "y": 595.125,
       "label": "NoFlushers poster near Watson Bay",
       "kind": "Start"
-    }
+    },
+    "shortId": "e7dc10"
+  },
+  {
+    "title": "Give Jason a hockey mask",
+    "cat": "Comedy",
+    "area": "Port Gellhorn",
+    "why": "For $13 you can turn Jason into the other Jason. Add a dark jacket and a machete, then head into the swamp at night for your own slasher movie.",
+    "start": "Go to Bargain World in southern Port Gellhorn. Under Sports Masks, try Cracked Earth ($13), Metallic Stars ($16) or Wings of Flame ($19). While you’re there, look for Assorted Thrift Rings. Cycle through the wear styles to change which fingers get rings.",
+    "tags": "jewelry jewellery accessories face masks horror Friday the 13th",
+    "links": [
+      ["Store map", "https://wasted.guide/places/bargain-world/"],
+      [
+        "Rings on Reddit",
+        "https://www.reddit.com/r/GTAVI/comments/1yeodox/idk_who_needs_this_but_the_assorted_thrift_rings/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=93sTXRanBsA"]
+    ],
+    "id": 75,
+    "collectible": true,
+    "kind": "Image",
+    "source": "https://howtovideogame.com/gta-6-mask/",
+    "credit": "HowToVideoGame",
+    "zoom": 1,
+    "img": "/images/21b7708f9475cf4c06fa.webp",
+    "pin": {
+      "x": 313.3,
+      "y": 425.1,
+      "label": "Bargain World thrift store",
+      "kind": "Start"
+    },
+    "rank": 32,
+    "shortId": "05ae78"
   },
   {
     "title": "The wrong elevator",
@@ -899,14 +1074,14 @@
     "source": "https://www.youtube.com/watch?v=Rjv6QvoWq_A",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 28,
+    "rank": 33,
     "pin": {
-      "rank": 28,
       "x": 550.96875,
       "y": 494.1875,
       "label": "Haymarket Building, second lift",
       "kind": "Start"
-    }
+    },
+    "shortId": "303030"
   },
   {
     "title": "Jump a moving freight train",
@@ -931,14 +1106,14 @@
     "credit": "YouTube",
     "zoom": 1.09,
     "chaos": true,
-    "rank": 29,
+    "rank": 34,
     "pin": {
-      "rank": 29,
       "x": 305.9,
       "y": 399.5,
       "label": "Port Gellhorn train station",
       "kind": "Suggested start"
-    }
+    },
+    "shortId": "cef3f1"
   },
   {
     "title": "Caleb’s revenge",
@@ -967,14 +1142,14 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 30,
+    "rank": 35,
     "pin": {
-      "rank": 30,
       "x": 363.28125,
       "y": 401.9375,
       "label": "Road east of the Starlet Motel",
       "kind": "Search area"
-    }
+    },
+    "shortId": "3752b8"
   },
   {
     "title": "Retest Freddie’s Defenses",
@@ -996,14 +1171,14 @@
     "zoom": 1.08,
     "img": "/images/6558000de6091f279c19.jpg",
     "id": 14,
-    "rank": 31,
+    "rank": 36,
     "pin": {
-      "rank": 31,
       "x": 435.721875,
       "y": 342.4375,
       "label": "Freddie’s compound",
       "kind": "Search area"
-    }
+    },
+    "shortId": "1bb17c"
   },
   {
     "title": "Andy’s Cellerica initiation",
@@ -1025,14 +1200,52 @@
     "zoom": 1.16,
     "img": "/images/9c531fd4cadc398b6c2b.jpg",
     "id": 17,
-    "rank": 32,
+    "rank": 37,
     "pin": {
-      "rank": 32,
       "x": 467.08,
       "y": 418.54,
       "label": "Andy’s house, Belville",
       "kind": "Start"
-    }
+    },
+    "shortId": "f067a7"
+  },
+  {
+    "title": "Unbox the Purple Drank Emerus",
+    "cat": "Action",
+    "area": "Waxman Island",
+    "why": "A crew of car thieves left a pearlescent purple hypercar in a shipping container. The best part of this raid is picking your getaway car.",
+    "start": "Go to Chatfield Storage & Logistics by the Pay ’n’ Spray on western Waxman Island. Climb the stretch of fence without barbed wire. Open the gate with the button by the guard booth, then check the open container near the dock. Register the Progen Emerus for $29,900 at Moses’s garage and take it to Euroform Automotive.",
+    "tags": "cars vehicle supercar McLaren Senna customization",
+    "links": [
+      [
+        "GTA Base",
+        "https://www.gtabase.com/gta-6/vehicles/purple-drank-emerus"
+      ],
+      [
+        "VICE",
+        "https://www.vice.com/en/article/gta-6-purple-drank-emerus-location/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ylsv1n/psa_only_14_of_the_standout_vehicles_actually/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=EOUDB77t-Vc"]
+    ],
+    "id": 76,
+    "collectible": true,
+    "kind": "Image",
+    "source": "https://www.vice.com/en/article/gta-6-purple-drank-emerus-location/",
+    "credit": "Brent Koepp / VICE",
+    "zoom": 1,
+    "img": "/images/31e8e9a4e7363236cc85.webp",
+    "pin": {
+      "x": 515.2,
+      "y": 500.6,
+      "label": "Chatfield Storage & Logistics",
+      "kind": "Start"
+    },
+    "rank": 38,
+    "shortId": "ed2396"
   },
   {
     "title": "The merman’s photo shoot",
@@ -1057,14 +1270,14 @@
     "source": "https://www.youtube.com/watch?v=1dCRw2JHno8",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 33,
+    "rank": 39,
     "pin": {
-      "rank": 33,
       "x": 388.96875,
       "y": 682.59375,
       "label": "Merman beach encounter",
       "kind": "Search area"
-    }
+    },
+    "shortId": "8fd29d"
   },
   {
     "title": "The van that growls",
@@ -1098,14 +1311,14 @@
     "credit": "YouTube",
     "zoom": 1.09,
     "chaos": true,
-    "rank": 34,
+    "rank": 40,
     "pin": {
-      "rank": 34,
       "x": 420.7,
       "y": 667.3,
       "label": "Road east of Cottonmouth Lake",
       "kind": "Search area"
-    }
+    },
+    "shortId": "fbc806"
   },
   {
     "title": "The Gliding Man files",
@@ -1132,14 +1345,14 @@
     "source": "https://www.youtube.com/watch?v=nP5JuoHx124",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 35,
+    "rank": 41,
     "pin": {
-      "rank": 35,
       "x": 379.1875,
       "y": 307.59375,
       "label": "Stone Hills watchtower",
       "kind": "Start"
-    }
+    },
+    "shortId": "90e2b2"
   },
   {
     "title": "Tyrone’s pink smoke trail",
@@ -1166,14 +1379,14 @@
     "source": "https://www.youtube.com/watch?v=YD7ZZ2mMCJo",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 36,
+    "rank": 42,
     "pin": {
-      "rank": 36,
       "x": 450.2625,
       "y": 485.928125,
       "label": "North Balsero lockup",
       "kind": "Start"
-    }
+    },
+    "shortId": "9d2d50"
   },
   {
     "title": "Dive the Selkie Hole",
@@ -1197,14 +1410,14 @@
     "source": "https://www.youtube.com/watch?v=rc5mAsFNqE8",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 37,
+    "rank": 43,
     "pin": {
-      "rank": 37,
       "x": 370.5,
       "y": 427.9,
       "label": "Selkie Hole",
       "kind": "Start"
-    }
+    },
+    "shortId": "393a63"
   },
   {
     "title": "Evergreen Cabin’s locked room",
@@ -1226,14 +1439,14 @@
     "zoom": 1,
     "img": "/images/737e29af488f673aa6e6.webp",
     "id": 20,
-    "rank": 38,
+    "rank": 44,
     "pin": {
-      "rank": 38,
       "x": 236.875,
       "y": 721.6875,
       "label": "Yellow buoy west of Mile Zero Air Station",
       "kind": "Start"
-    }
+    },
+    "shortId": "0c33b6"
   },
   {
     "title": "Listen to the parrot",
@@ -1256,14 +1469,14 @@
     "source": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
     "credit": "GamesRadar+",
     "zoom": 1.09,
-    "rank": 39,
+    "rank": 45,
     "pin": {
-      "rank": 39,
       "x": 434.6,
       "y": 698.7,
       "label": "Behind Three Sheets Liquor",
       "kind": "Start"
-    }
+    },
+    "shortId": "dd738e"
   },
   {
     "title": "Pilot Pete’s last mile",
@@ -1291,14 +1504,14 @@
     "source": "https://www.youtube.com/watch?v=fRBKRPPYgAI",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 40,
+    "rank": 46,
     "pin": {
-      "rank": 40,
       "x": 487.56,
       "y": 375.57,
       "label": "Sundown Private Airfield hangar",
       "kind": "Start"
-    }
+    },
+    "shortId": "f2e474"
   },
   {
     "title": "The Capri warehouse ritual",
@@ -1322,14 +1535,14 @@
     "source": "https://www.youtube.com/watch?v=X5FUdE097VE",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 41,
+    "rank": 47,
     "pin": {
-      "rank": 41,
       "x": 305.28125,
       "y": 496.125,
       "label": "Capri warehouse",
       "kind": "Start"
-    }
+    },
+    "shortId": "ae1b79"
   },
   {
     "title": "The wreck in the tentacles",
@@ -1356,14 +1569,14 @@
     "source": "https://www.youtube.com/watch?v=qNItqa2Jth0",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 42,
+    "rank": 48,
     "pin": {
-      "rank": 42,
       "x": 544.15625,
       "y": 594.78125,
       "label": "Kraken and boat south of Gloriana Key",
       "kind": "Start"
-    }
+    },
+    "shortId": "74cab0"
   },
   {
     "title": "Sneak into La Cascara Motel",
@@ -1389,14 +1602,14 @@
     "zoom": 1,
     "img": "/images/d346fca1cf0d8d4b1d3b.jpg",
     "id": 21,
-    "rank": 43,
+    "rank": 49,
     "pin": {
-      "rank": 43,
       "x": 297.6,
       "y": 388.3,
       "label": "La Cascara Motel",
       "kind": "Start"
-    }
+    },
+    "shortId": "881bb1"
   },
   {
     "title": "Finish a Sahara shift",
@@ -1421,14 +1634,14 @@
     "source": "https://www.youtube.com/watch?v=UXzqSXubGuI",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 44,
+    "rank": 50,
     "pin": {
-      "rank": 44,
       "x": 468.28125,
       "y": 497.71875,
       "label": "Road northwest of Yasmani’s shop",
       "kind": "Search area"
-    }
+    },
+    "shortId": "622edb"
   },
   {
     "title": "The last post from SOS Island",
@@ -1448,14 +1661,46 @@
     "source": "https://www.youtube.com/watch?v=0syybHjmA9k",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 45,
+    "rank": 51,
     "pin": {
-      "rank": 45,
       "x": 284.9375,
       "y": 634.75,
       "label": "SOS phone",
       "kind": "Start"
-    }
+    },
+    "shortId": "987dae"
+  },
+  {
+    "title": "Dress like Vice City royalty",
+    "cat": "Secrets",
+    "area": "Vice Beach → Balsero",
+    "why": "Jason’s heavy Cuban link chain is hiding in a swimwear shop. Getting Lucia’s matching gold-and-diamond look involves a warehouse full of armed guards.",
+    "start": "At De’Luge Swimwear in Vice Beach, look for the watch display and try the gold Classic Cuban ($5,600) or rope chain on Jason. For Lucia, head to Leonida Carrier Warehouse in Balsero, north of VCIA. Climb the southeast ladder, drop through the roof hatch and check the garage office desk for the Crowex Octane “Midas” watch.",
+    "tags": "jewelry jewellery necklaces watches deluge accessories",
+    "links": [
+      ["Chain guide", "https://allthings.how/gta-6-chains-for-jason/"],
+      ["Watch map", "https://beebom.com/gta-6-luxury-watches-locations/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA/comments/1y190gu/anyone_know_where_to_get_jason_some_more_jewelry/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=kDxF4kksTg0"]
+    ],
+    "id": 77,
+    "collectible": true,
+    "kind": "Image",
+    "source": "https://gta6maps.wiki/gta-6-where-to-buy-jewelry/",
+    "credit": "Just Spawned In / GTA6Maps.wiki",
+    "zoom": 1,
+    "img": "/images/f6b003f5b670c22977c2.webp",
+    "pin": {
+      "x": 570.9,
+      "y": 485.2,
+      "label": "De’Luge Swimwear · Vice Beach",
+      "kind": "Start"
+    },
+    "rank": 52,
+    "shortId": "6faabb"
   },
   {
     "title": "Survive the Figure 8",
@@ -1480,14 +1725,14 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 46,
+    "rank": 53,
     "pin": {
-      "rank": 46,
       "x": 421.5,
       "y": 361.1,
       "label": "Ambrosia Raceway, oval race tent",
       "kind": "Start"
-    }
+    },
+    "shortId": "a793e1"
   },
   {
     "title": "Build a freeway jump",
@@ -1512,14 +1757,14 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 47,
+    "rank": 54,
     "pin": {
-      "rank": 47,
       "x": 294.40625,
       "y": 515.8125,
       "label": "Capri construction site",
       "kind": "Start"
-    }
+    },
+    "shortId": "96d66f"
   },
   {
     "title": "Jimmy’s five-dollar shakedown",
@@ -1547,14 +1792,14 @@
     "source": "https://www.youtube.com/watch?v=nxX5b8KsVmU",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 48,
+    "rank": 55,
     "pin": {
-      "rank": 48,
       "x": 426.25,
       "y": 712.40625,
       "label": "Key Lento bar parking lot",
       "kind": "Search area"
-    }
+    },
+    "shortId": "568855"
   },
   {
     "title": "Arthur’s smallest mount",
@@ -1582,14 +1827,14 @@
     "source": "https://beebom.com/gta-6-tiny-arthur-morgan-easter-egg/",
     "credit": "Beebom",
     "zoom": 1,
-    "rank": 49,
+    "rank": 56,
     "pin": {
-      "rank": 49,
       "x": 502.34375,
       "y": 394.75,
       "label": "Frontier Adventure Golf picnic tables",
       "kind": "Search area"
-    }
+    },
+    "shortId": "9db0ff"
   },
   {
     "title": "Yasmani’s buffalo skull chain",
@@ -1616,14 +1861,15 @@
     "source": "https://www.youtube.com/watch?v=eVA-TtaGNc4",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 50,
+    "rank": 57,
     "pin": {
-      "rank": 50,
       "x": 567.8,
       "y": 480.1,
       "label": "Casa De Empeno",
       "kind": "Start"
-    }
+    },
+    "collectible": true,
+    "shortId": "ca4b01"
   },
   {
     "title": "Find the Venomous Marshall",
@@ -1647,14 +1893,15 @@
     "img": "/images/005616145c68384f794a.jpg",
     "id": 25,
     "chaos": true,
-    "rank": 51,
+    "rank": 58,
     "pin": {
-      "rank": 51,
       "x": 419.940625,
       "y": 278.5625,
       "label": "Mount Kalaga barn",
       "kind": "Start"
-    }
+    },
+    "collectible": true,
+    "shortId": "ea2093"
   },
   {
     "title": "The invisible block",
@@ -1676,14 +1923,14 @@
     "zoom": 1,
     "img": "/images/05cb423424669038db7e.jpg",
     "id": 22,
-    "rank": 52,
+    "rank": 59,
     "pin": {
-      "rank": 52,
       "x": 384.4375,
       "y": 281.03125,
       "label": "Lawton Co. Paper Mill block",
       "kind": "Start"
-    }
+    },
+    "shortId": "5b46b2"
   },
   {
     "title": "The radar base experiment",
@@ -1706,14 +1953,14 @@
     "source": "https://www.youtube.com/watch?v=u_Wzt1WIPbs",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 53,
+    "rank": 60,
     "pin": {
-      "rank": 53,
       "x": 357.4,
       "y": 591.6,
       "label": "Mill Station Radar Base",
       "kind": "Start"
-    }
+    },
+    "shortId": "2904dd"
   },
   {
     "title": "The slowest getaway in Leonida",
@@ -1741,14 +1988,14 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 54,
+    "rank": 61,
     "pin": {
-      "rank": 54,
       "x": 529.253125,
       "y": 388.71875,
       "label": "Dwindle Wood scooter",
       "kind": "Start"
-    }
+    },
+    "shortId": "54aadb"
   },
   {
     "title": "Knock on Hammer Lady’s door",
@@ -1776,14 +2023,14 @@
     "source": "https://www.gta6zoom.com/en/encounters/gta-6-hammer-lady-hamlet-encounter/",
     "credit": "GTA6Zoom",
     "zoom": 1.09,
-    "rank": 55,
+    "rank": 62,
     "pin": {
-      "rank": 55,
       "x": 427.40625,
       "y": 611.3125,
       "label": "Hamlet motel balcony",
       "kind": "Search area"
-    }
+    },
+    "shortId": "20ba46"
   },
   {
     "title": "The influencer’s last clip",
@@ -1811,14 +2058,14 @@
     "source": "https://wikigames.net/grand-theft-auto-vi-influencer-swallowed-by-python-snake/",
     "credit": "WikiGames",
     "zoom": 1.09,
-    "rank": 56,
+    "rank": 63,
     "pin": {
-      "rank": 56,
       "x": 385.65625,
       "y": 629.9375,
       "label": "Pelican River python",
       "kind": "Start"
-    }
+    },
+    "shortId": "cc87c1"
   },
   {
     "title": "Bret’s strangest shopping list",
@@ -1850,14 +2097,14 @@
     "source": "https://www.youtube.com/watch?v=EkJII-rhMXg",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 57,
+    "rank": 64,
     "pin": {
-      "rank": 57,
       "x": 424.8,
       "y": 281.5,
       "label": "Killtelligence Provisions",
       "kind": "Start"
-    }
+    },
+    "shortId": "164eee"
   },
   {
     "title": "The second sneaker safe",
@@ -1884,14 +2131,14 @@
     "source": "https://www.youtube.com/watch?v=RFLlDuY8I-Q",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 58,
+    "rank": 65,
     "pin": {
-      "rank": 58,
       "x": 480.6,
       "y": 465.3,
       "label": "Drip Drops",
       "kind": "Start"
-    }
+    },
+    "shortId": "518db7"
   },
   {
     "title": "The waterfall party cave",
@@ -1914,14 +2161,14 @@
     "source": "https://leonidatake.com/secrets/kalaga-waterfall-secret-party-cave/",
     "credit": "Guide",
     "zoom": 1,
-    "rank": 59,
+    "rank": 66,
     "pin": {
-      "rank": 59,
       "x": 400.90625,
       "y": 306.78125,
       "label": "Party cave behind the falls",
       "kind": "Start"
-    }
+    },
+    "shortId": "dac512"
   },
   {
     "title": "Dexter’s waterfront apartment",
@@ -1945,14 +2192,14 @@
     "source": "https://beebom.com/gta-6-dexter-easter-eggs/",
     "credit": "Beebom",
     "zoom": 1,
-    "rank": 60,
+    "rank": 67,
     "pin": {
-      "rank": 60,
       "x": 556.71875,
       "y": 443.15625,
       "label": "Dexter’s apartment",
       "kind": "Start"
-    }
+    },
+    "shortId": "51c708"
   },
   {
     "title": "Tee off at Dino Golf",
@@ -1975,14 +2222,14 @@
     "zoom": 1,
     "img": "/images/4057b4971aa86c9fbef5.webp",
     "id": 23,
-    "rank": 61,
+    "rank": 68,
     "pin": {
-      "rank": 61,
       "x": 371.5,
       "y": 392.1,
       "label": "Dino Golf Challenge",
       "kind": "Start"
-    }
+    },
+    "shortId": "a565c6"
   },
   {
     "title": "Steal a wildlife camera",
@@ -2004,14 +2251,14 @@
     "zoom": 1,
     "img": "/images/66d064778ad8c04484a9.jpg",
     "id": 24,
-    "rank": 62,
+    "rank": 69,
     "pin": {
-      "rank": 62,
       "x": 428.90625,
       "y": 659.96875,
       "label": "Grassrivers Visitor Center shoreline",
       "kind": "Search area"
-    }
+    },
+    "shortId": "bbb0c2"
   },
   {
     "title": "The Wonder Whale group photo",
@@ -2032,14 +2279,14 @@
     "source": "https://www.youtube.com/watch?v=LLvjjN7Nm3Y",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 63,
+    "rank": 70,
     "pin": {
-      "rank": 63,
       "x": 420.75,
       "y": 712.6875,
       "label": "Wonder Whale rooftop",
       "kind": "Search area"
-    }
+    },
+    "shortId": "5cfd05"
   },
   {
     "title": "Crack the boatyard map",
@@ -2066,14 +2313,14 @@
     "source": "https://www.youtube.com/watch?v=EJGt_2vwQN8",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 64,
+    "rank": 71,
     "pin": {
-      "rank": 64,
       "x": 307.1,
       "y": 376.4,
       "label": "Brooks Boatworks",
       "kind": "Start"
-    }
+    },
+    "shortId": "311a28"
   },
   {
     "title": "Two hunters and one bad shot",
@@ -2095,14 +2342,14 @@
     "source": "https://www.youtube.com/watch?v=Ff57L6nv6m0",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 65,
+    "rank": 72,
     "pin": {
-      "rank": 65,
       "x": 427.2,
       "y": 632.8,
       "label": "Hunter rescue south of Hamlet",
       "kind": "Search area"
-    }
+    },
+    "shortId": "34788b"
   },
   {
     "title": "Raid Sound4Sound Studio",
@@ -2129,14 +2376,15 @@
     "source": "https://www.youtube.com/watch?v=lg-urMGYoaY",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 66,
+    "rank": 73,
     "pin": {
-      "rank": 66,
       "x": 499.8,
       "y": 452,
       "label": "Sound4Sound Studio",
       "kind": "Start"
-    }
+    },
+    "collectible": true,
+    "shortId": "e1b3e2"
   },
   {
     "title": "A swamp run at sundown",
@@ -2164,14 +2412,14 @@
     "source": "https://www.youtube.com/watch?v=hsDXyoiQGcc",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 67,
+    "rank": 74,
     "pin": {
-      "rank": 67,
       "x": 408.690625,
       "y": 464.9375,
       "label": "Big Game Airboat at Swampy Sal’s",
       "kind": "Start"
-    }
+    },
+    "shortId": "9110d7"
   },
   {
     "title": "An actual Easter egg",
@@ -2195,14 +2443,14 @@
     "source": "https://www.youtube.com/watch?v=ZHRcZCXxFDQ",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 68,
+    "rank": 75,
     "pin": {
-      "rank": 68,
       "x": 432.3125,
       "y": 585,
       "label": "Broadcast mast north of Hamlet",
       "kind": "Start"
-    }
+    },
+    "shortId": "22a102"
   },
   {
     "title": "Slip through La Perle",
@@ -2229,14 +2477,15 @@
     "source": "https://www.youtube.com/watch?v=tyP-3MR4x28",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 69,
+    "rank": 76,
     "pin": {
-      "rank": 69,
       "x": 487.5,
       "y": 458.7,
       "label": "San4San trap house",
       "kind": "Start"
-    }
+    },
+    "collectible": true,
+    "shortId": "d4160b"
   },
   {
     "title": "Borrow a fire engine",
@@ -2260,13 +2509,13 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 70,
+    "rank": 77,
     "pin": {
-      "rank": 70,
       "x": 450.8,
       "y": 675.8,
       "label": "Key Lento Fire Dept",
       "kind": "Start"
-    }
+    },
+    "shortId": "640172"
   }
 ]

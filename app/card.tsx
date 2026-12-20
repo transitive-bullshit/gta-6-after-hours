@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { memo, type CSSProperties } from 'react'
-import type { Activity } from '../lib/activities'
+import { entryKey, mapHash, type Activity } from '../lib/activities'
 
 export const external = { target: '_blank', rel: 'noopener noreferrer' }
 export const loadMap = () => import('./atlas')
@@ -10,6 +10,7 @@ export const Card = memo(function Card({
   toggle,
   preview,
   close,
+  expanded = false,
   priority = false
 }: {
   pick: Activity
@@ -17,55 +18,63 @@ export const Card = memo(function Card({
   toggle: (id: number) => void
   preview: (t: Activity) => void
   close?: () => void
+  expanded?: boolean
   priority?: boolean
 }) {
   const best = t.rank <= 5
 
   return (
-    <article id={'pick-' + t.rank} className={checked ? 'done' : ''}>
-      <button
-        className='photo'
-        onClick={() => preview(t)}
-        style={{ '--zoom': t.zoom } as CSSProperties}
-        aria-label={'Enlarge image of ' + t.title}
-      >
-        <Image
-          src={t.img}
-          alt={t.title}
-          fill
-          quality={82}
-          sizes={
-            close
-              ? '(max-width: 899px) 92vw, 410px'
-              : '(max-width: 680px) 92vw, (max-width: 990px) 45vw, (max-width: 1304px) 30vw, 386px'
-          }
-          preload={priority}
-        />
-        {!close ? (
-          <span className={'rank ' + (best ? 'best' : '')}>
-            {String(t.rank).padStart(2, '0')}
-            {best ? ' ★ TOP PICK' : ''}
-          </span>
-        ) : null}
-      </button>
-      <div className='meta'>
-        <span>{t.cat}</span>
-        {t.area}
-        {t.chance ? ' · Chance' : ''}
-      </div>
-      <h2>{t.title}</h2>
-      <p>{t.why}</p>
-      <div className='actions'>
-        <a
-          className='gopin'
-          href={'#map/' + t.rank}
-          {...external}
-          onPointerEnter={loadMap}
-          onFocus={loadMap}
-          aria-label={'Map for ' + t.title + ' (opens in new tab)'}
+    <article id={'pick-' + entryKey(t)} className={checked ? 'done' : ''}>
+      <div className='cardIntro'>
+        <button
+          className='photo'
+          onClick={() => preview(t)}
+          style={{ '--zoom': t.zoom } as CSSProperties}
+          aria-label={'Enlarge image of ' + t.title}
         >
-          Map ↗
-        </a>
+          <Image
+            src={t.img}
+            alt={t.title}
+            fill
+            quality={82}
+            sizes={
+              close
+                ? '(max-width: 899px) 92vw, 410px'
+                : '(max-width: 680px) 92vw, (max-width: 990px) 45vw, (max-width: 1304px) 30vw, 386px'
+            }
+            preload={priority}
+          />
+          {!close ? (
+            <span className={'rank ' + (best ? 'best' : '')}>
+              {String(t.rank).padStart(2, '0')}
+              {best ? ' ★ TOP PICK' : ''}
+            </span>
+          ) : null}
+        </button>
+        <div className='meta'>
+          <span>{t.cat}</span>
+          {t.area}
+          {t.chance ? ' · Chance' : ''}
+        </div>
+        <h2>{t.title}</h2>
+        <p>{t.why}</p>
+      </div>
+      <div className='actions'>
+        {!close && (
+          <a
+            className='gopin'
+            href={mapHash(t)}
+            onPointerEnter={loadMap}
+            onFocus={loadMap}
+            aria-label={'Show ' + t.title + ' on map'}
+          >
+            <svg aria-hidden='true' viewBox='0 0 20 20'>
+              <path d='M17 8c0 5-7 11-7 11S3 13 3 8a7 7 0 1 1 14 0Z' />
+              <circle cx='10' cy='8' r='2.5' />
+            </svg>
+            Map
+          </a>
+        )}
         <label className='mark'>
           <input
             type='checkbox'
@@ -85,7 +94,7 @@ export const Card = memo(function Card({
           </svg>
           <span />
         </label>
-        <details open={close ? true : undefined}>
+        <details open={close || expanded ? true : undefined}>
           <summary>Where to start</summary>
           {close ? (
             <div className='meta pinLocation'>

@@ -6,6 +6,7 @@ import {
   useCallback,
   useDeferredValue,
   useEffect,
+  useEffectEvent,
   useMemo,
   useRef,
   useState,
@@ -15,6 +16,8 @@ import {
   activities,
   filterPicks,
   parseProgress,
+  mapHash,
+  readRoute,
   type Activity
 } from '../lib/activities'
 import { Card, loadMap } from './card'
@@ -33,6 +36,7 @@ const categories = ['All', 'Story', 'Comedy', 'Mystery', 'Secrets', 'Action']
 
 const collections = [
   'All picks',
+  'Collectibles',
   'Trips',
   'Chaos',
   'Chance events',
@@ -41,15 +45,6 @@ const collections = [
 
 function scrollViews() {
   document.getElementById('views')?.scrollIntoView()
-}
-
-function readRoute() {
-  const match = /^#map(?:\/(\d+))?$/.exec(location.hash)
-
-  return {
-    map: !!match,
-    pick: activities.find((t) => t.rank === Number(match?.[1])) ?? null
-  }
 }
 
 export default function Guide({
@@ -73,6 +68,7 @@ export default function Guide({
     pick: null
   })
 
+  const main = useRef<HTMLElement>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const exclude = hide ? done : undefined
 
@@ -91,6 +87,8 @@ export default function Guide({
     setHide(false)
   }
 
+  const isVisible = useEffectEvent((pick: Activity) => items.includes(pick))
+
   useEffect(() => {
     function sync() {
       try {
@@ -105,8 +103,8 @@ export default function Guide({
     }
 
     function hashChanged() {
-      const next = readRoute()
-      if (next.pick) clear()
+      const next = readRoute(location.hash)
+      if (next.pick && !isVisible(next.pick)) clear()
       setRoute(next)
       if (next.map) requestAnimationFrame(scrollViews)
     }
@@ -146,9 +144,7 @@ export default function Guide({
     history.replaceState(
       null,
       '',
-      location.pathname +
-        location.search +
-        (map ? '#map' + (pick ? '/' + pick.rank : '') : '')
+      location.pathname + location.search + (map ? mapHash(pick) : '')
     )
   }
 
@@ -157,29 +153,29 @@ export default function Guide({
   }
 
   useEffect(() => {
-    if (route.map && !route.pick && location.hash.startsWith('#map/')) {
-      history.replaceState(null, '', '#map')
-    }
+    if (!route.map) return
+    const canonical = mapHash(route.pick)
+
+    if (location.hash !== canonical)
+      history.replaceState(history.state, '', canonical)
   }, [route])
 
   if (route.pick && !selected && deferred === query)
     setRoute({ map: route.map, pick: null })
 
   function switchMode(map: boolean) {
+    if (map === route.map) return
+
+    // Keep the browser from clamping the current scroll offset when the
+    // shorter view replaces the list, including while the map is loading.
+    const page = main.current
+
+    if (page) {
+      const top = page.getBoundingClientRect().top
+      page.style.minHeight = top < 0 ? `calc(100dvh + ${-top}px)` : ''
+    }
+
     navigate(map, selected)
-
-    requestAnimationFrame(() => {
-      const card =
-        !map && selected
-          ? document.getElementById('pick-' + selected.rank)
-          : null
-
-      if (card) {
-        const details = card.querySelector('details')
-        if (details) details.open = true
-        card.scrollIntoView({ block: 'center' })
-      } else scrollViews()
-    })
   }
 
   useEffect(() => {
@@ -204,7 +200,7 @@ export default function Guide({
           />
         </div>
       </header>
-      <main>
+      <main ref={main}>
         {hero}
         <nav>
           <div className='tabs'>
@@ -311,6 +307,7 @@ export default function Guide({
                 key={pick.id}
                 pick={pick}
                 priority={i < 3}
+                expanded={pick === selected}
                 checked={done.has(pick.id)}
                 toggle={toggle}
                 preview={preview}
