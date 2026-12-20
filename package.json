@@ -1,0 +1,66 @@
+{
+  "name": "gta-6-after-hours",
+  "version": "0.0.0",
+  "private": true,
+  "description": "An interactive post-story guide to Leonida.",
+  "license": "MIT",
+  "author": "Travis Fischer <travis@transitivebullsh.it>",
+  "repository": "https://github.com/transitive-bullshit/gta-6-after-hours",
+  "type": "module",
+  "scripts": {
+    "test": "run-s test:*",
+    "test:format": "oxfmt --check",
+    "test:lint": "oxlint",
+    "dev": "portless run next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start",
+    "import:assets": "node scripts/import-assets.mjs",
+    "test:types": "next typegen && tsc --noEmit",
+    "test:unit": "vitest run",
+    "lint": "oxlint",
+    "typecheck": "pnpm test:types",
+    "fix": "run-s fix:*",
+    "fix:format": "oxfmt",
+    "fix:lint": "oxlint --fix"
+  },
+  "dependencies": {
+    "@fontsource/big-shoulders": "^5.3.1",
+    "leaflet": "1.9.4",
+    "leaflet.markercluster": "1.5.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@fisch0920/config": "^2.5.0",
+    "@types/leaflet": "^1.9.23",
+    "@types/leaflet.markercluster": "^1.5.6",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lint-staged": "^17.6.0",
+    "npm-run-all2": "^9.0.4",
+    "oxfmt": "^0.78.0",
+    "oxlint": "^1.93.0",
+    "oxlint-tsgolint": "^7.0.2007",
+    "portless": "^0.19.0",
+    "simple-git-hooks": "^2.14.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npx lint-staged"
+  },
+  "lint-staged": {
+    "*.{ts,tsx}": [
+      "oxfmt --no-error-on-unmatched-pattern",
+      "oxlint --fix"
+    ]
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.21.0"
+}

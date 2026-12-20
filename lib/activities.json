@@ -1,0 +1,2272 @@
+[
+  {
+    "title": "President Russo’s bunker tank",
+    "area": "Downtown → Big Pine",
+    "cat": "Mystery",
+    "why": "Two buried bunkers, a recorded voice and a perfectly good Hauners Ridgway hiding under the trees. The tank is only half the reason to go.",
+    "start": "Visit Friends of Freedom in Downtown Vice City by day. Ask the stranger what really happened, then ask about Russo. Go to José’s apartment on NW 4th Avenue in Little Cuba, play the tape and check the fridge photo. Boat to Sharktooth Island north of Waning Sands. Restore power, sit at the desk, search the drawer and answer the red phone. Follow the beeping to the radio. Apply Protocol #2 from the folder to open the safe and flip the photo. The next hatch is in the woods west of Big Pine. Check the nearby tree for a keypad. Restore power, play the tapes by the red phone until you recognize the voice and hit the vehicle bay button in the control room.",
+    "links": [
+      [
+        "GTA Base",
+        "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+      ],
+      ["Beebom", "https://beebom.com/gta-6-free-tank-secret-bunker-location/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA_6/comments/1yji5on/did_anyone_else_find_president_russos_secret/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=nUXCQSuDwyM"]
+    ],
+    "video": "nUXCQSuDwyM",
+    "alternates": ["GN3y7scpMYw", "djdUW6cRWfE"],
+    "hint": "Sharktooth door 010317 · Desk safe 2975 · Big Pine tree keypad 085355",
+    "id": 26,
+    "img": "/images/7ab01f9e64bacf69f40c.jpg",
+    "kind": "Image",
+    "source": "https://beebom.com/gta-6-free-tank-secret-bunker-location/",
+    "credit": "Beebom",
+    "zoom": 1,
+    "chaos": true,
+    "hintTitle": "Reveal the three codes",
+    "tags": "underground bunker tank president Russo Ridgway free tank",
+    "rank": 1,
+    "pin": {
+      "rank": 1,
+      "x": 500.9,
+      "y": 514.4,
+      "label": "Friends of Freedom memorial",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Beers with Beelzebub and Dave",
+    "area": "Port Gellhorn",
+    "why": "Two metalheads invite you over for a beer. The evening takes a hard left into a different genre of video game. Let them take the wheel.",
+    "start": "Around midnight, look for the yellow house with a red-lit garage on Gellhorn Ave in the north of town. Drink with the guys, take the van ride and focus on the fire. This is the bonfire mushroom trip. Stay through the change of scenery.",
+    "links": [
+      [
+        "Push Square",
+        "https://www.pushsquare.com/guides/gta-6-satan-walkthrough"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=ajGGVCcDYWc"]
+    ],
+    "video": "ajGGVCcDYWc",
+    "cat": "Comedy",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=ajGGVCcDYWc",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/196a55d00feb012e5afa.jpg",
+    "id": 2,
+    "trip": true,
+    "tags": " shrooms trippy psychedelic drugs",
+    "rank": 2,
+    "pin": {
+      "rank": 2,
+      "x": 313.96875,
+      "y": 375.34375,
+      "label": "Gellhorn Avenue garage",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Gellhorn’s Missing Tourists",
+    "area": "Port Gellhorn",
+    "why": "A wall of missing-person posters turns into a detective story. Try matching the photos to the landscape yourself before opening the walkthrough.",
+    "start": "Inspect the posters outside the 24/7 store south of Delights. The motel office can be locked after the story. Start searching in the long building north of Moses’ shop.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"
+      ],
+      ["IGN video", "https://www.youtube.com/watch?v=9ghxq2sC1f0"]
+    ],
+    "video": "9ghxq2sC1f0",
+    "cat": "Mystery",
+    "credit": "Windows Central",
+    "source": "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/e4b808c21852c3300401.jpg",
+    "id": 1,
+    "rank": 3,
+    "pin": {
+      "rank": 3,
+      "x": 313.3,
+      "y": 401.6,
+      "label": "247 Port Gellhorn • poster wall",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The Hyde Island hunt",
+    "area": "Moreau River",
+    "why": "A favor for someone moving a couch and a boat trip up north lead to the same survival thriller. Go in blind. Check for the Island Poacher rifle before you leave.",
+    "start": "Take a boat from the Moreau River docks directly south of Hyde Island. Explore on foot until things change. If you die, return by boat to retry.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=hQOKLX60MB8"]
+    ],
+    "video": "hQOKLX60MB8",
+    "cat": "Action",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=Szs5TZfq6Ek",
+    "kind": "Image",
+    "zoom": 1.08,
+    "img": "/images/30efa00dd9fc19a82363.jpg",
+    "id": 4,
+    "chaos": true,
+    "rank": 4,
+    "pin": {
+      "rank": 4,
+      "x": 424.875,
+      "y": 236.65625,
+      "label": "Hyde Island landing by the gate",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Dodos Rising",
+    "area": "Vice City",
+    "why": "Giving a protester your number commits you to a surprisingly ambitious animal rescue operation. The chimp sanctuary is only the first of four jobs.",
+    "start": "Find the roadside protesters south of Vice City International Airport. Give Noah your details, then head solo to the river in northwest Southside when he calls.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=r80SUyxMaCs"]
+    ],
+    "video": "r80SUyxMaCs",
+    "cat": "Story",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=pycKcs6r2Sg",
+    "kind": "Image",
+    "zoom": 1.16,
+    "img": "/images/acf803e752564df65249.jpg",
+    "id": 3,
+    "rank": 5,
+    "pin": {
+      "rank": 5,
+      "x": 441.65625,
+      "y": 564.34375,
+      "label": "VCIA roadside protesters",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The Starlet Motel lights",
+    "area": "Port Gellhorn",
+    "why": "Stopping for a stranded car kicks off an alien mystery. The best part comes later, when your dreams start giving you puzzles.",
+    "start": "Go solo around 2–4 AM. Drive the dirt roads northwest of the Starlet Motel, east of town. Check the car with flashing lights. If it’s quiet, try another night. After the encounter, sleep at a safehouse.",
+    "links": [
+      [
+        "Games.gg",
+        "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-ufo-in-gta-6/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=TVXRxHVVOiA"]
+    ],
+    "video": "TVXRxHVVOiA",
+    "cat": "Mystery",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=TVXRxHVVOiA",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/4b565cf1ebd69b991a65.jpg",
+    "id": 6,
+    "chance": true,
+    "rank": 6,
+    "pin": {
+      "rank": 6,
+      "x": 336.28125,
+      "y": 399.53125,
+      "label": "Abandoned car northwest of the Starlet",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Project Rumba",
+    "area": "Big Pine bunker",
+    "cat": "Mystery",
+    "why": "Leave the tank parked for a minute. There’s an entire playable brainwashing experiment down here, and the same phone keeps ringing.",
+    "start": "Finish President Russo’s Bunkers. Replay the recording and check the control room for a new button. Start the program, pay attention to what changes on each loop and check beside the TV when you come back.",
+    "links": [
+      [
+        "GTA Base",
+        "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+      ],
+      [
+        "Beebom",
+        "https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=ILT_2RTUvM4"]
+    ],
+    "video": "ILT_2RTUvM4",
+    "alternates": ["L27klcNb1uc"],
+    "id": 28,
+    "img": "/images/8bb701eaf029427e068d.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=ILT_2RTUvM4",
+    "credit": "YouTube",
+    "zoom": 1,
+    "trip": true,
+    "tags": " shrooms trippy psychedelic drugs",
+    "rank": 7,
+    "pin": {
+      "rank": 7,
+      "x": 333.5625,
+      "y": 563.21875,
+      "label": "Big Pine • IAA bunker",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Six stars or bust",
+    "area": "Mile Zero Air Station",
+    "cat": "Action",
+    "why": "Start with a stunt jump. Finish with a Rhino on the run. For a second round, take the Ridgway out of Russo’s bunker and see how long you can keep it moving.",
+    "start": "Make a separate manual save first. Bring armor and a fast car to Goose Key in the southwest. Jump the fence at the southwest entrance, head for the south side of the airfield and grab a Rhino. Keep moving and take on the responding vehicles and helicopters until the sixth star lights up. Then try to get off the island by road. The timer starts at six stars. How far north can you get?",
+    "links": [
+      [
+        "Base route",
+        "https://beebom.com/how-to-get-six-star-wanted-level-in-gta-6-quickly/"
+      ],
+      [
+        "Insider Gaming",
+        "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape/"
+      ],
+      [
+        "Reddit escape",
+        "https://www.reddit.com/r/GTAVI/comments/1y9tnts/i_just_escaped_from_6_stars_no_joke/"
+      ],
+      ["Ridgway run", "https://www.youtube.com/watch?v=moianpY1O8c"],
+      ["Escape footage", "https://www.youtube.com/watch?v=PnSz77a6E0s"],
+      ["Video guide", "https://www.youtube.com/watch?v=pLpVrLShbZo"]
+    ],
+    "video": "pLpVrLShbZo",
+    "alternates": ["moianpY1O8c", "PnSz77a6E0s", "ie5B2k2Dc6A"],
+    "hint": "One player reached six stars at Capri bank, took a Thrax toward the presidential bunker and switched cars en route. They reported losing the stars inside. Treat that as a bonus challenge. Reload your separate save to undo the damage.",
+    "id": 27,
+    "img": "/images/568cd0ea94635af59784.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=moianpY1O8c",
+    "credit": "YouTube",
+    "zoom": 1,
+    "chaos": true,
+    "hintTitle": "Try the bunker escape",
+    "tags": "6 stars 6-star wanted level six star police chase Rhino",
+    "rank": 8,
+    "pin": {
+      "rank": 8,
+      "x": 286.2,
+      "y": 736,
+      "label": "Mile Zero • south fence jump",
+      "kind": "Suggested start"
+    }
+  },
+  {
+    "title": "Billy and the Thrillbillies",
+    "area": "Kelly County",
+    "why": "That mud race is an audition. Billy’s crew eventually takes the dirt bikes through a shopping mall on a jewelry heist. Leave room for a long gap between calls.",
+    "start": "Head to Thrillbilly Mud Club, buy outfits for both leads at the entrance shop and rent a Sanchez. Beat a member of Billy’s crew in the race.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=_cGPqOILWXs"],
+      ["Later mission", "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/"]
+    ],
+    "video": "_cGPqOILWXs",
+    "cat": "Story",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=_cGPqOILWXs",
+    "kind": "Image",
+    "zoom": 1.08,
+    "img": "/images/fe5796ae114b5b06e62d.jpg",
+    "id": 5,
+    "chaos": true,
+    "rank": 9,
+    "pin": {
+      "rank": 9,
+      "x": 362.6875,
+      "y": 373.28125,
+      "label": "Thrillbilly Mud Club merch stall",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Kirk’s Skunk Ape hunt",
+    "area": "Hamlet",
+    "why": "Fly a drone through the swamp at night with a man who calls his Bigfoot ‘Mr. Mangrove.’ Ask Kirk about the smell while you’re at the nest.",
+    "start": "Read the flyer at Skeeter’s bar in Hamlet, then call Kirk from your contacts. Meet him by Pelican River after dark. Keep going past the tree effigies for a third outing. The psychedelic spore sequence is late in the chain.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=eiYe8p13MPo"],
+      [
+        "Later mission",
+        "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"
+      ],
+      [
+        "Frog trip · spoilers",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bigfoot-skunk-ape-mr-mangrove/"
+      ]
+    ],
+    "video": "eiYe8p13MPo",
+    "cat": "Story",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=eiYe8p13MPo",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/161073b8eaf5f4f7018a.jpg",
+    "id": 11,
+    "trip": true,
+    "tags": "frog croaked bigfoot flies shrooms trippy psychedelic drugs",
+    "rank": 10,
+    "pin": {
+      "rank": 10,
+      "x": 430.8,
+      "y": 633.5,
+      "label": "Skeeter’s Bar",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Follow the ghost cat",
+    "area": "Grayson",
+    "why": "A missing-pet notice leads to one of the sweetest spooky stories in Leonida. Give the candle at the end a little attention before heading home.",
+    "start": "Walk Grayson’s main road past the missing-pet flyers at night. Follow the black cat, even if it vanishes. Check the graffiti-covered Benson Real Estate office near Stone Hill. If locked, follow another sighting and return another night.",
+    "cat": "Mystery",
+    "links": [
+      [
+        "Guide",
+        "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-ghost-black-cat-pet-cemetry-resurrect-gomez-easter-egg/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=HNueHsKH6_M"]
+    ],
+    "video": "HNueHsKH6_M",
+    "alternates": ["fX-EjWPfoa0"],
+    "id": 29,
+    "img": "/images/fc528f2bfc230c14d60c.jpg",
+    "kind": "Image",
+    "source": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-ghost-black-cat-pet-cemetry-resurrect-gomez-easter-egg/",
+    "credit": "Guide",
+    "zoom": 1,
+    "rank": 11,
+    "pin": {
+      "rank": 11,
+      "x": 341.1875,
+      "y": 294.03125,
+      "label": "Grayson • ghost cat street sighting",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "The Mind Maze mushroom trip",
+    "area": "Millport",
+    "why": "Somebody left a mushroom on a table. A few seconds later you’re trying to make sense of a warehouse that ignores the laws of physics. Finishing boosts stamina permanently.",
+    "start": "Go to the construction site on the southeast shore of Lake Tallaloko, just north of Millport. Enter the open orange shipping container and inspect “???” on the table.",
+    "links": [
+      ["PowerPyx", "https://www.powerpyx.com/gta-6-mushroom-easter-egg/"],
+      ["Beebom", "https://beebom.com/gta-6-mushroom-trip-side-mission/"],
+      ["Video guide", "https://www.youtube.com/watch?v=XFeMlf_cOss"]
+    ],
+    "video": "XFeMlf_cOss",
+    "cat": "Mystery",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=rhwfYZfsmFc",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/ab4ef0107c98292797e6.jpg",
+    "id": 15,
+    "trip": true,
+    "tags": " shrooms trippy psychedelic drugs",
+    "rank": 12,
+    "pin": {
+      "rank": 12,
+      "x": 467.5625,
+      "y": 291.65625,
+      "label": "Millport mushroom container",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Papa Audacity’s stunt show",
+    "area": "Ocean Beach",
+    "why": "A man in a white jumpsuit wants you to light a fuse. He also has a cryptocurrency to sell you. Say yes to the engineer if you want to see where the sales pitch goes.",
+    "start": "Find the ramp in the park at the southern tip of Ocean Beach. Talk to the stuntman, fix the canister and light the fuse. Give the engineer your details, then wait a few in-game days.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=lGAxJFIDxKk"]
+    ],
+    "video": "lGAxJFIDxKk",
+    "cat": "Comedy",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=tzOcJ3Wdd-Y",
+    "kind": "Image",
+    "zoom": 1.08,
+    "img": "/images/7edade04599a0d32d15a.jpg",
+    "id": 8,
+    "chaos": true,
+    "rank": 13,
+    "pin": {
+      "rank": 13,
+      "x": 561.0625,
+      "y": 522.90625,
+      "label": "Ocean Beach stunt ramp",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The crab lab",
+    "area": "Gullet Marsh",
+    "why": "A wrecked research station tells a short monster movie through its computer logs. Keep your hands on the controller when you log off. The encounter can vary.",
+    "start": "Boat southwest of Pelican Valley to the island with tall antennas. Restore power at the breaker behind the main building. Check the bedroom floor for a password and read the journal on the computer.",
+    "cat": "Action",
+    "links": [
+      ["Beebom", "https://beebom.com/gta-6-easter-eggs/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6unmoderated/comments/1yasn5d/giant_crab/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=zlZWbcS2QlM"]
+    ],
+    "video": "zlZWbcS2QlM",
+    "alternates": ["rzqF8rh6VwQ"],
+    "id": 31,
+    "img": "/images/5d629ddc5f51050ad3f5.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=zlZWbcS2QlM",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 14,
+    "pin": {
+      "rank": 14,
+      "x": 388.1875,
+      "y": 640.25,
+      "label": "Pelican Valley crab laboratory",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Kyle’s crop-dusting job",
+    "area": "Kelly County",
+    "why": "A pilot with a hurt hand needs someone to dust his fields. By the third job you’ll be making a very different kind of decision. Save before heading back to the farm for “Buddy?”",
+    "start": "Read the pilot flyer outside reception at the Starlet Motel. Go east to the McKittrick Farm airstrip and wait for Kyle to climb out of his plane.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=pzAIvq4jUxw"],
+      [
+        "Later mission",
+        "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+      ]
+    ],
+    "video": "pzAIvq4jUxw",
+    "cat": "Story",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=q6aTA1iNdwk",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/f7815e9c3f3645a2dd57.jpg",
+    "id": 7,
+    "rank": 15,
+    "pin": {
+      "rank": 15,
+      "x": 344.7,
+      "y": 403.8,
+      "label": "Starlet Motel reception",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "One night in old Vice City",
+    "area": "Key Lento",
+    "why": "A citywide switch puzzle opens a brief visit to the original Malibu Club. Worth the drive if you remember the 2002 game.",
+    "start": "As Jason, climb the Badger R&D tower north of Nifty Threads. Pull the lever and press the desk button. Use the guide for the 12 switches in order, without fast travel or swapping characters. After the text, visit Reactor 2 between 7 PM and 6 AM.",
+    "links": [
+      [
+        "KS Gaming Media",
+        "https://ksgamingmedia.com/gta6/guides/vice-city-portal/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=de4GLkHzOk0"],
+      [
+        "Switch map",
+        "https://www.gta6choices.com/locations/easter-eggs/vice-city-portal"
+      ]
+    ],
+    "video": "de4GLkHzOk0",
+    "cat": "Secrets",
+    "credit": "GTA6.house",
+    "source": "https://gta6.house/library/businesses/portal",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/af8eb0008ac27b392f9e.jpg",
+    "id": 16,
+    "rank": 16,
+    "pin": {
+      "rank": 16,
+      "x": 429.3,
+      "y": 700.6,
+      "label": "Badger R&D Tower",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The lighthouse argument",
+    "area": "Little Hardin Island",
+    "why": "Two ghosts, a photograph and a shipwreck. It’s easy to see the opening scene and sail straight past the rest of the story.",
+    "start": "Bring a scuba-equipped boat and go solo after 10 PM. Watch the top of St. Lucia Lighthouse from below. Check the steps, then the fireplace in the ruins on the islet northwest of you.",
+    "links": [
+      [
+        "VGC",
+        "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=IqKb-yJGroE"]
+    ],
+    "video": "IqKb-yJGroE",
+    "cat": "Mystery",
+    "credit": "VICE",
+    "source": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/16db7c290c73f5e9f2b5.jpg",
+    "id": 9,
+    "rank": 17,
+    "pin": {
+      "rank": 17,
+      "x": 533,
+      "y": 314.1,
+      "label": "St. Lucia Lighthouse",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Tootsie the runaway cow",
+    "area": "West of Ambrosia",
+    "why": "A farmer has misplaced his prize cow. Turn up the sound when you catch up to her. The choice you make here can pay off long after Kyle’s last mission.",
+    "start": "Cruise the farm roads around Howe Dairy and Emerald Springs. Stop at a pickup with the livestock ramp down. Follow the moos into the orange trees and calm the cow in the red blanket before deciding whose side you’re on.",
+    "cat": "Mystery",
+    "video": "oV4DG_Ndao8",
+    "alternates": ["1g9ndR5V3a8", "UHzhyCHbM1A", "9P4q_r9OspY"],
+    "links": [
+      ["Map", "https://gtaculture.com/map?p=random-events-tootsie-the-cow"],
+      [
+        "Dexerto",
+        "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/tootsie-the-runaway-cow/"
+      ],
+      [
+        "Reddit · spoilers",
+        "https://www.reddit.com/r/GTA6/comments/1y1yrg6/tootsie/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=oV4DG_Ndao8"]
+    ],
+    "chance": true,
+    "id": 30,
+    "img": "/images/958e7b6a1cafbbd0ea6d.jpg",
+    "kind": "Image",
+    "source": "https://beebom.com/gta-6-easter-eggs/",
+    "credit": "Beebom",
+    "zoom": 1.09,
+    "rank": 18,
+    "pin": {
+      "rank": 18,
+      "x": 386.3125,
+      "y": 407.6875,
+      "label": "Tootsie’s farm road",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Check into the Marbelle",
+    "area": "Vice City",
+    "why": "For a few minutes, Vice City feels like Silent Hill. Save the safe code for later so you get to see what happens to the skyline.",
+    "start": "Enter the hotel on NW 8th Street just west of Pizza Pete in Crosstown. Follow the door that opens upstairs. When told to leave, try it, then double back to the roof.",
+    "links": [
+      [
+        "Push Square",
+        "https://www.pushsquare.com/guides/gta-6-haunted-hotel-walkthrough"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=Teoh8IwKXVw"],
+      [
+        "Radio Times",
+        "https://www.radiotimes.com/technology/gaming/gta-6-silent-hill-easter-egg-marbelle-hotel-location/"
+      ]
+    ],
+    "video": "Teoh8IwKXVw",
+    "cat": "Mystery",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=3WXLgFgA3Bw",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/f9e88f3988dc3118d1ab.jpg",
+    "id": 12,
+    "rank": 19,
+    "pin": {
+      "rank": 19,
+      "x": 491.75,
+      "y": 490.84375,
+      "label": "Marbelle Hotel",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Drain Kalaga Reservoir",
+    "area": "Dawson Dam",
+    "why": "Operating the dam lets you redraw the shoreline. Walk the exposed lakebed and look for a meteorite and a unique pistol.",
+    "start": "Make a separate save in case you want the water back. Near the north end of the reservoir bridge, climb the generator alongside the control station. Enter the roof hatch and use the console in the last room.",
+    "cat": "Secrets",
+    "links": [
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ylugrk/unique_collectible_location/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=xdmKr8NDyto"]
+    ],
+    "video": "xdmKr8NDyto",
+    "alternates": ["zj_Kq3HnDAw", "0wxEsYBFL5c"],
+    "id": 40,
+    "img": "/images/5a8da6fdb0b185610db5.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=0wxEsYBFL5c",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 20,
+    "pin": {
+      "rank": 20,
+      "x": 421.75,
+      "y": 296.46875,
+      "label": "Dawson Dam control station",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Pull off a manure heist",
+    "area": "North of Belville",
+    "why": "The best getaway vehicle for this jewelry job might be a tractor. Watch the staff react before you even set foot inside.",
+    "start": "Find a manure spreader on a farm and hitch it to a tractor. Drive past a jewelry store with the trailer’s right side facing the windows. Start spraying and see if you can clear the shop.",
+    "links": [
+      [
+        "VICE",
+        "https://www.vice.com/en/article/5-of-the-funniest-things-weve-seen-gta-6-players-do-so-far/"
+      ],
+      ["YouTube", "https://www.youtube.com/watch?v=V5k9tKLwB9o"]
+    ],
+    "video": "V5k9tKLwB9o",
+    "cat": "Comedy",
+    "credit": "GamesRadar+",
+    "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/3cacb6e11f85356d4f40.jpg",
+    "id": 19,
+    "chaos": true,
+    "rank": 21,
+    "pin": {
+      "rank": 21,
+      "x": 481.85,
+      "y": 398.45,
+      "label": "Farmyard north of Belville",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Get rescued by Cool Dog",
+    "area": "Off the Keys",
+    "why": "Stranded in open water? Your rescuer wears sunglasses and has four legs. Stick around after landfall for an even better surprise.",
+    "start": "Take a boat well offshore, hop out and swim away from other boats. Float for a few minutes and listen for a jet ski. If it appears, climb aboard.",
+    "links": [
+      [
+        "GamesRadar+",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-ski-dog/"
+      ],
+      [
+        "Dot Esports",
+        "https://dotesports.com/gta/guides/gta-6-jet-ski-dog-location-reward"
+      ],
+      ["YouTube", "https://www.youtube.com/watch?v=DH2fZoATLrw"]
+    ],
+    "video": "DH2fZoATLrw",
+    "cat": "Secrets",
+    "credit": "GamesRadar+",
+    "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-ski-dog/",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/38a0ca80cfd46462eb91.jpg",
+    "id": 10,
+    "chance": true,
+    "rank": 22,
+    "pin": {
+      "rank": 22,
+      "x": 388.3,
+      "y": 674.5,
+      "label": "Open water • Cool Dog sighting",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "The house that figured it out",
+    "area": "Belville",
+    "why": "A house teased in a San Andreas photograph has a resident who’s spotted some suspicious patterns in everyday life. Zoom in on the conspiracy board and read the small notes.",
+    "start": "Look on the north side of Grace Avenue just east of Prosperity Street. Compare the view from across the road with the old photo, then pry up the garage door.",
+    "cat": "Mystery",
+    "links": [
+      ["Inside the house", "https://www.youtube.com/watch?v=sqNRl4gvG_I"],
+      [
+        "Guide",
+        "https://www.gfinityesports.com/article/gta-6-how-to-find-the-belvile-house-from-san-andreas-remaster"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6unmoderated/comments/1yeobjp/seems_like_a_certain_npc_started_to_notice/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=sLgAZPm9mPE"]
+    ],
+    "video": "sLgAZPm9mPE",
+    "alternates": ["qWUFurmW0C8"],
+    "id": 33,
+    "img": "/images/b0fc6a5cec698284a8ca.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=sqNRl4gvG_I",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 23,
+    "pin": {
+      "rank": 23,
+      "x": 465.1875,
+      "y": 418.84375,
+      "label": "Grace Avenue garage",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Kenton’s Maritime Dispute",
+    "area": "Key Lento",
+    "why": "The purple treasure chests hide a proper adventure. A few medallions lead to a downed plane, a cargo ship and a reason to get very good at swimming.",
+    "start": "As Jason, finish every find at three purple chest sites. The Island Dreams dive doesn’t count. Check Progress → Contacts → Kenton Rees for cleared wrecks. Take his call, complete Check In With Kenton, then return to his shop when he calls again.",
+    "cat": "Story",
+    "video": "UGUvQMJ4u7k",
+    "alternates": ["emorh6LJ6Gg", "D72fK1Z6jEw"],
+    "links": [
+      [
+        "Dive sites",
+        "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+      ],
+      [
+        "Maritime Dispute",
+        "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=UGUvQMJ4u7k"]
+    ],
+    "chance": false,
+    "id": 54,
+    "img": "/images/5ffa71136d831e471bed.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=UGUvQMJ4u7k",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 24,
+    "pin": {
+      "rank": 24,
+      "x": 431.625,
+      "y": 724.53125,
+      "label": "Urca de Cinco Torres • first dive",
+      "kind": "Suggested start"
+    }
+  },
+  {
+    "title": "Meet the dumpster lawyer",
+    "area": "North Bayside",
+    "why": "Somebody in a suit needs a favor. His choice of office is the first joke in a running gag that spans several neighborhoods.",
+    "start": "Walk around the Chapter 3 safehouse and listen for a voice coming from a dumpster. Bring medication and choose Give Pills. If you’ve met him already, check the guide for his other stops.",
+    "links": [
+      [
+        "Into Indie Games",
+        "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-dumpster-lawyer-locations-k17-mcd-pistol/"
+      ],
+      ["YouTube", "https://www.youtube.com/watch?v=oLEHR3-xQg0"]
+    ],
+    "video": "oLEHR3-xQg0",
+    "cat": "Comedy",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=qQ5ZTn7YbRk",
+    "kind": "Image",
+    "zoom": 1.08,
+    "img": "/images/7e41a98536f9914c2469.jpg",
+    "id": 18,
+    "chance": true,
+    "rank": 25,
+    "pin": {
+      "rank": 25,
+      "x": 501.03125,
+      "y": 469.46875,
+      "label": "Dumpster northeast of Bayside Apartments",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Take The Vault on the road",
+    "area": "Vice City",
+    "cat": "Secrets",
+    "why": "The club hides an entire radio station in a poster. Unlock it, steal something with a good stereo and take the long way down the beach.",
+    "start": "Find The Vault just west of NINE1NINE. Go up the entrance stairs and look left of the ticket booth for the red gas mask poster reading “Our Secret Is Safe.” Scan it with WAiNK, then check the radio wheel in a car.",
+    "links": [
+      [
+        "GamesRadar+",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ym726n/secret_radio_the_vault/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=ePqou_SNBZU"]
+    ],
+    "video": "ePqou_SNBZU",
+    "alternates": ["tT7aN7UpnlQ"],
+    "id": 32,
+    "img": "/images/eca8cf0d6eaf0ed9bde9.jpg",
+    "kind": "Image",
+    "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+    "credit": "GamesRadar+",
+    "zoom": 1,
+    "rank": 26,
+    "pin": {
+      "rank": 26,
+      "x": 487.71875,
+      "y": 496.96875,
+      "label": "The Vault poster",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The Final Flush",
+    "area": "Watson Bay",
+    "why": "A bathroom poster leads to breakfast with a toilet conspiracy theorist. Dr. Merle gives directions from the passenger seat, so turn up the dialogue. There’s a permanent stamina boost in it.",
+    "start": "Scan a No Flusher poster at the campground on the east side of Watson Bay. Reply TRUTH to the text, then go solo to Frank’s Waffles in Tequesta.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=IestpXKg0eg"]
+    ],
+    "video": "IestpXKg0eg",
+    "cat": "Comedy",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=OYXSATyCHIY",
+    "kind": "Image",
+    "zoom": 1.16,
+    "img": "/images/952fd028b7addffad93f.jpg",
+    "id": 13,
+    "rank": 27,
+    "pin": {
+      "rank": 27,
+      "x": 392.8125,
+      "y": 595.125,
+      "label": "NoFlushers poster near Watson Bay",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The wrong elevator",
+    "area": "West Ocean Beach",
+    "why": "A red balloon, an out-of-order sign and an awful lot of floors between you and the roof. This is a short, sharp horror gag. Expect a jump scare.",
+    "start": "Try the Haymarket Building between 10 PM and 2 AM. If the left elevator is out of order and you hear music, call the neighboring lift and ride it to the roof.",
+    "cat": "Mystery",
+    "links": [
+      [
+        "Guide",
+        "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=Rjv6QvoWq_A"]
+    ],
+    "video": "Rjv6QvoWq_A",
+    "alternates": ["VchgkkDvEW0"],
+    "id": 37,
+    "img": "/images/cf22dc7a9d16a9019f28.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=Rjv6QvoWq_A",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 28,
+    "pin": {
+      "rank": 28,
+      "x": 550.96875,
+      "y": 494.1875,
+      "label": "Haymarket Building, second lift",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Jump a moving freight train",
+    "area": "Leonida rail lines",
+    "why": "One player parachuted onto a freight train and left with jewelry. Try to stick the landing and get the cargo open before your ride leaves town.",
+    "start": "Look for a freight train carrying an orange SCOOP container. Bring an angle grinder and a parachute. Aim for an open car and work your way to the lock. Cargo varies, so check the train first.",
+    "cat": "Action",
+    "links": [
+      ["Leonida List", "https://leonidalist.com/en/guides/rob-a-cargo-train"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/videogames/comments/1y601wd/robbing_a_cargo_train_in_gta_6/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=2Pjat7lPwps"]
+    ],
+    "video": "2Pjat7lPwps",
+    "alternates": ["PNEG4i6sxh0"],
+    "id": 39,
+    "img": "/images/51ef935b225718157342.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=2Pjat7lPwps",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "chaos": true,
+    "rank": 29,
+    "pin": {
+      "rank": 29,
+      "x": 305.9,
+      "y": 399.5,
+      "label": "Port Gellhorn train station",
+      "kind": "Suggested start"
+    }
+  },
+  {
+    "title": "Caleb’s revenge",
+    "area": "Frogswater",
+    "cat": "Comedy",
+    "why": "That tractor weaving across the road has a very upset former employee at the wheel. Leave the radio on afterward. Players have heard news coverage of the mess.",
+    "start": "Drive from the Starlet Motel toward Frogswater. Stop for Caleb’s tractor and offer to drive. At Stacey’s house, put the right side of the spreader toward the building and hold RB. This is a separate event from the jewelry heist.",
+    "links": [
+      [
+        "Insider Gaming",
+        "https://insider-gaming.com/how-to-find-complete-tractor-revenge-encounter-in-gta-6/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ygf5wm/have_you_guys_found_any_less_obvious_easter_eggs/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=0pcMPyNOTDo"]
+    ],
+    "video": "0pcMPyNOTDo",
+    "alternates": ["TFJF48_PG80"],
+    "chance": true,
+    "id": 42,
+    "img": "/images/9caf117a81bc116a63b1.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=0pcMPyNOTDo",
+    "credit": "YouTube",
+    "zoom": 1,
+    "chaos": true,
+    "rank": 30,
+    "pin": {
+      "rank": 30,
+      "x": 363.28125,
+      "y": 401.9375,
+      "label": "Road east of the Starlet Motel",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Retest Freddie’s Defenses",
+    "area": "Lake Leonida",
+    "why": "A doomsday prepper takes your break-in as constructive criticism. The real fun is going back to see how he’s patched the hole you used last time.",
+    "start": "Find the unmarked compound on the north shore. On its east side, use the loader to push the lone ground-level container aside. Watch for red lights and listen for beeps.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=-tgcXZl40J0"]
+    ],
+    "video": "-tgcXZl40J0",
+    "cat": "Action",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=FUYuWqYZrqU",
+    "kind": "Image",
+    "zoom": 1.08,
+    "img": "/images/6558000de6091f279c19.jpg",
+    "id": 14,
+    "rank": 31,
+    "pin": {
+      "rank": 31,
+      "x": 435.721875,
+      "y": 342.4375,
+      "label": "Freddie’s compound",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Andy’s Cellerica initiation",
+    "area": "Belville",
+    "why": "An old friend has a new house and a business opportunity involving ‘Manifesticks.’ Stick with the three delivery runs to see how far Lucia gets sucked into the vape pyramid scheme.",
+    "start": "Switch to Lucia and check Andy’s texts for her Belville address. Start Climbing the Cellerichain at her house and return after each delivery.",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=fCpJx_9p4YY"]
+    ],
+    "video": "fCpJx_9p4YY",
+    "cat": "Story",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=fCpJx_9p4YY",
+    "kind": "Image",
+    "zoom": 1.16,
+    "img": "/images/9c531fd4cadc398b6c2b.jpg",
+    "id": 17,
+    "rank": 32,
+    "pin": {
+      "rank": 32,
+      "x": 467.08,
+      "y": 418.54,
+      "label": "Andy’s house, Belville",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The merman’s photo shoot",
+    "area": "Shoeless Keys",
+    "why": "Somewhere out there a grown man in a glittery tail needs a production assistant. Getting the shot earns a permanent Focus boost.",
+    "start": "Take a jet ski west of Key Lento to the island with the abandoned piano. Search the southeast beach on foot. If the merman is working, take the spray bottle and help him stay camera-ready. Try again after another activity if the sand is empty.",
+    "cat": "Comedy",
+    "video": "muzyJjfJRQs",
+    "alternates": ["X6oAZlK6qAk", "1dCRw2JHno8"],
+    "links": [
+      [
+        "Hold To Reset",
+        "https://holdtoreset.com/where-to-find-the-merman-in-gta-6/"
+      ],
+      ["GTA Scoop", "https://gtascoop.com/guides/gta-6-random-encounters/"],
+      ["Gameplay", "https://www.youtube.com/watch?v=muzyJjfJRQs"]
+    ],
+    "chance": true,
+    "id": 35,
+    "img": "/images/f6b522fd7cfc4aa33061.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=1dCRw2JHno8",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 33,
+    "pin": {
+      "rank": 33,
+      "x": 388.96875,
+      "y": 682.59375,
+      "label": "Merman beach encounter",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "The van that growls",
+    "area": "Cottonmouth Lake",
+    "why": "Two strangers want a push out of the mud. You can be a good neighbor in seconds, or investigate why they’re so anxious about those back doors.",
+    "start": "Look for a bogged-down Rumpo on Bushwack Road near the lake. Another reported spot is south of Maroon Key. Circle the van before you push it and decide whether you want to let a tiger out.",
+    "cat": "Action",
+    "video": "IrBj5o6jTuE",
+    "alternates": ["P61J4HkRLNE", "2btjSkiY60E"],
+    "links": [
+      [
+        "GTA Dojo",
+        "https://gtadojo.com/guides/where-to-find-the-van-stuck-in-mud"
+      ],
+      [
+        "NerdsChalk",
+        "https://nerdschalk.com/find-free-tiger-bushwack-rd-gta-6/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6unmoderated/comments/1yg6o0v/im_not_playing_the_same_game_as_some_of_these/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=IrBj5o6jTuE"],
+      ["Van location", "https://www.youtube.com/watch?v=j3s_2tHPOgQ"]
+    ],
+    "chance": true,
+    "id": 41,
+    "img": "/images/f433fe5eef67accbe668.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=j3s_2tHPOgQ",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "chaos": true,
+    "rank": 34,
+    "pin": {
+      "rank": 34,
+      "x": 420.7,
+      "y": 667.3,
+      "label": "Road east of Cottonmouth Lake",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "The Gliding Man files",
+    "area": "Mount Kalaga",
+    "why": "The people staffing the fire towers left a trail of increasingly strange log entries. Read them as a backcountry horror story. A final solution remains unconfirmed.",
+    "start": "Climb Stone Hills fire tower and check the purple note for the shed combination. Read the logbook inside, especially the last pages. Visit Switchback and compare what you read with what’s left of Morena.",
+    "cat": "Mystery",
+    "links": [
+      [
+        "Guide",
+        "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6unmoderated/comments/1y35g30/gliding_man_mt_kalaga_mystery_everything_i_found/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=2RJRe_rhijI"]
+    ],
+    "video": "2RJRe_rhijI",
+    "alternates": ["nP5JuoHx124"],
+    "id": 43,
+    "img": "/images/8e1997cb07d451bf8c6b.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=nP5JuoHx124",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 35,
+    "pin": {
+      "rank": 35,
+      "x": 379.1875,
+      "y": 307.59375,
+      "label": "Stone Hills watchtower",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Tyrone’s pink smoke trail",
+    "area": "Vice City",
+    "why": "The trail of backyard labs leads to a proper finale, Spin on This. The fun is spotting a working lab from the street and finding evidence before the place burns.",
+    "start": "Ask Tyrone or Dook for lab locations. In the purple search zones, watch for pink smoke. At the garage on the north edge of the Balsero zone, inspect the paper just inside on the left before destroying the equipment.",
+    "cat": "Story",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yneoy1/cant_find_last_kitty_litter_location_anywhere/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=YD7ZZ2mMCJo"]
+    ],
+    "video": "YD7ZZ2mMCJo",
+    "alternates": ["TRjyikBXAfM"],
+    "id": 49,
+    "img": "/images/3a193ae83f319663cda9.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=YD7ZZ2mMCJo",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 36,
+    "pin": {
+      "rank": 36,
+      "x": 450.2625,
+      "y": 485.928125,
+      "label": "North Balsero lockup",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Dive the Selkie Hole",
+    "area": "Emerald Springs",
+    "cat": "Secrets",
+    "why": "The ducks and the boardwalk make it look like a swimming hole. Below them, a narrow crack opens into a whole system of underwater rooms.",
+    "start": "Take the forest track west of Emerald Springs to the Dangerous Cave sign. Look in the dive shack for scuba gear and a light. Swim down into the spring and follow one wall so you can retrace your route.",
+    "links": [
+      ["Dive map", "https://allthings.how/gta-6-cave-diving-location/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yg1m7k/what_is_everyones_favorite_passive_free_roam/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=w-8wNHu0USw"]
+    ],
+    "video": "w-8wNHu0USw",
+    "alternates": ["y9QmvQCIa5o"],
+    "id": 36,
+    "img": "/images/78dfd1434164b74b74ae.jpg",
+    "kind": "Cave view",
+    "source": "https://www.youtube.com/watch?v=rc5mAsFNqE8",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 37,
+    "pin": {
+      "rank": 37,
+      "x": 370.5,
+      "y": 427.9,
+      "label": "Selkie Hole",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Evergreen Cabin’s locked room",
+    "area": "Lake Tallaloko",
+    "why": "A submerged lab and a convenience store turn out to have something in common. The room they lead to has a ritual setup and a unique knife.",
+    "start": "Dive at the yellow buoy west of Mile Zero Air Station with scuba gear. Photograph Zanda Burg’s email at the BURG computer, then Marcus Fielding’s in the back of Poppers in Watson Bay. Take both clues to the lake’s west shore.",
+    "links": [
+      [
+        "VGC",
+        "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=lFoow0O2drk"]
+    ],
+    "video": "lFoow0O2drk",
+    "cat": "Secrets",
+    "credit": "GTA6VC",
+    "source": "https://gta6vcity.com/en/guides/gta6-tallaloko-secret-room/",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/737e29af488f673aa6e6.webp",
+    "id": 20,
+    "rank": 38,
+    "pin": {
+      "rank": 38,
+      "x": 236.875,
+      "y": 721.6875,
+      "label": "Yellow buoy west of Mile Zero Air Station",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Listen to the parrot",
+    "area": "Key Lento",
+    "why": "The best informant in the Keys lives in a cage. Turn up the volume and see if you can find the cash just by following its directions.",
+    "start": "Go to Three Sheets Liquor Store. Follow the squawking around the back into the Exotic Animals Front. Let the parrot finish talking before you start opening things.",
+    "cat": "Comedy",
+    "links": [
+      [
+        "GamesRadar+",
+        "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=eKKFgjyMwEE"]
+    ],
+    "video": "eKKFgjyMwEE",
+    "alternates": ["_HSpZQeaDfo"],
+    "id": 34,
+    "img": "/images/a052282b810645eb77e6.jpg",
+    "kind": "Image",
+    "source": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
+    "credit": "GamesRadar+",
+    "zoom": 1.09,
+    "rank": 39,
+    "pin": {
+      "rank": 39,
+      "x": 434.6,
+      "y": 698.7,
+      "label": "Behind Three Sheets Liquor",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Pilot Pete’s last mile",
+    "area": "Sundown Private Airfield",
+    "why": "Give Pete two flights. After a solo recovery run, you get the full experience of flying with somebody else telling you how to do it.",
+    "start": "As Jason, look for Recover Pete’s Plane at the Leonard County airfield. Check the hangar’s red door and the rifle on the table before takeoff. Follow up with Backseat Pilot at Wild Hog Airfield.",
+    "cat": "Story",
+    "video": "fRBKRPPYgAI",
+    "alternates": ["0vjFT-6M8-4", "Q3Ux4zE59iY", "ID5wapRzpBU"],
+    "links": [
+      [
+        "First flight",
+        "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/"
+      ],
+      [
+        "Second flight",
+        "https://www.powerpyx.com/gta-6-the-last-mile-backseat-pilot-deliver-packages-walkthrough/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=fRBKRPPYgAI"]
+    ],
+    "chance": false,
+    "id": 65,
+    "img": "/images/6e96f59c8cab418d13a1.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=fRBKRPPYgAI",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 40,
+    "pin": {
+      "rank": 40,
+      "x": 487.56,
+      "y": 375.57,
+      "label": "Sundown Private Airfield hangar",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The Capri warehouse ritual",
+    "area": "Capri",
+    "why": "A horror puzzle with instructions left out in plain sight. Turn the sound up for the aftermath. This one involves graphic violence.",
+    "start": "Look by the tracks northwest of Tortoise Lake for an abandoned warehouse. Read the book by the pentagram. Place a dead in-game character inside the star and use one of the nearby Molotovs.",
+    "cat": "Mystery",
+    "links": [
+      ["Beebom", "https://beebom.com/gta-6-easter-eggs/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yoe3c8/capri_ritual_bugged/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=X5FUdE097VE"]
+    ],
+    "video": "X5FUdE097VE",
+    "alternates": ["S24yOE8Z4tU"],
+    "id": 53,
+    "img": "/images/d7bf9782c17f2d82a982.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=X5FUdE097VE",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 41,
+    "pin": {
+      "rank": 41,
+      "x": 305.28125,
+      "y": 496.125,
+      "label": "Capri warehouse",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The wreck in the tentacles",
+    "area": "Gloriana Key",
+    "why": "A giant sea creature has an entire ship in its grip. Swim a wide circle to take in the scale, then get close enough to see what the tentacles are made of.",
+    "start": "Take scuba gear and a boat southeast from Gloriana Key into deep water. Use the guide map before diving because there’s no surface marker. Watch for sharks.",
+    "cat": "Secrets",
+    "links": [
+      [
+        "Guide",
+        "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTAVIMystery/comments/1ynkx2z/sea_monster/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=qNItqa2Jth0"]
+    ],
+    "video": "qNItqa2Jth0",
+    "alternates": ["wKOQFRz_DUI"],
+    "id": 45,
+    "img": "/images/42dae869fec73caf4bfd.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=qNItqa2Jth0",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 42,
+    "pin": {
+      "rank": 42,
+      "x": 544.15625,
+      "y": 594.78125,
+      "label": "Kraken and boat south of Gloriana Key",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Sneak into La Cascara Motel",
+    "area": "Port Gellhorn",
+    "why": "Try taking the top-floor loot without killing anyone or raising the alarm. The motel’s stairwells and working lights make it a surprisingly good stealth puzzle.",
+    "start": "Approach the motel from the southwest after dark. Climb past the metal door to the yellow-lit landing. Use a suppressed shot on a light to lure a guard out, then slip in from the side.",
+    "links": [
+      [
+        "VULKK",
+        "https://vulkk.com/2026/11/29/how-to-rob-la-cascara-hotel-without-being-spotted-in-gta-6/"
+      ],
+      [
+        "PC Gamer",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-la-cascara-motel-safe-code/"
+      ],
+      ["YouTube", "https://www.youtube.com/watch?v=ymUlidVy-5c"]
+    ],
+    "video": "ymUlidVy-5c",
+    "cat": "Action",
+    "credit": "PC Gamer",
+    "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-la-cascara-motel-safe-code/",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/d346fca1cf0d8d4b1d3b.jpg",
+    "id": 21,
+    "rank": 43,
+    "pin": {
+      "rank": 43,
+      "x": 297.6,
+      "y": 388.3,
+      "label": "La Cascara Motel",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Finish a Sahara shift",
+    "area": "Vice City",
+    "why": "A stranded courier has three parcels left. Each doorstep is its own little disaster, including a porch pirate with impeccable timing.",
+    "start": "Watch for a wrecked Sahara truck on the interstate near Yasmani’s shop. Pull over, inspect the damage and offer to finish the route. Save your sprint for Southside and keep quiet at Peacock Bay.",
+    "cat": "Story",
+    "video": "UXzqSXubGuI",
+    "alternates": [],
+    "links": [
+      ["GTA Scoop", "https://gtascoop.com/guides/gta-6-random-encounters/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6unmoderated/comments/1y2pkkc/sahara_delivery/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=UXzqSXubGuI"]
+    ],
+    "chance": true,
+    "id": 46,
+    "img": "/images/c2903c14bee6072bbf3a.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=UXzqSXubGuI",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 44,
+    "pin": {
+      "rank": 44,
+      "x": 468.28125,
+      "y": 497.71875,
+      "label": "Road northwest of Yasmani’s shop",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "The last post from SOS Island",
+    "area": "Leonida Bay",
+    "why": "The beach spells out two very different requests for help. A phone recording turns a throwaway sight gag into an unsettling little mystery.",
+    "start": "Head west from Watson Bay by boat. Search for a tiny sandy island with palms and giant letters made of debris. Walk the letters until you find a phone and play the clip.",
+    "cat": "Mystery",
+    "links": [
+      ["Guide", "https://gtaculture.com/guides/gta-6-sos-island"],
+      ["Video guide", "https://www.youtube.com/watch?v=S82FFGaR4-c"]
+    ],
+    "video": "S82FFGaR4-c",
+    "alternates": ["0syybHjmA9k"],
+    "id": 50,
+    "img": "/images/b516db65cd7d8477a2ea.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=0syybHjmA9k",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 45,
+    "pin": {
+      "rank": 45,
+      "x": 284.9375,
+      "y": 634.75,
+      "label": "SOS phone",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Survive the Figure 8",
+    "area": "Ambrosia",
+    "cat": "Action",
+    "why": "The first demolition race teaches you to take a corner. The second sends everyone through the same intersection twice a lap. Try finishing with both headlights.",
+    "start": "Find the checkered tent at Ambrosia Raceway beside US-35 on the north side of town. Rent a stock car, finish the Oval, then return to the organizer and select Figure 8.",
+    "links": [
+      ["Race guide", "https://allthings.how/gta-6-demolition-derby/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yg1m7k/what_is_everyones_favorite_passive_free_roam/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=4udwRnNKGk8"]
+    ],
+    "video": "4udwRnNKGk8",
+    "alternates": ["MKQ94yIX0BE"],
+    "id": 52,
+    "img": "/images/461ba1dd4bebfc13fbfe.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=4udwRnNKGk8",
+    "credit": "YouTube",
+    "zoom": 1,
+    "chaos": true,
+    "rank": 46,
+    "pin": {
+      "rank": 46,
+      "x": 421.5,
+      "y": 361.1,
+      "label": "Ambrosia Raceway, oval race tent",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Build a freeway jump",
+    "area": "Capri",
+    "cat": "Comedy",
+    "why": "Players have turned rush hour into a stunt show with a bulldozer and a barrier. The spectators get the better view, so step back for the first attempt.",
+    "start": "Grab the bulldozer by the yellow SCOOP container at the construction site inland from the long pier. Try nudging a loose barrier into the path of traffic, then angle the blade like a ramp. Watch how different drivers react.",
+    "links": [
+      ["Dozer location", "https://alcasthq.com/gta-6-pixel-elegy/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ym2lbg/what_are_your_favorite_pranks_to_pull_on_npcs_in/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=Y7NysezQqmw"]
+    ],
+    "video": "Y7NysezQqmw",
+    "alternates": ["x65E1QpWvsQ"],
+    "id": 56,
+    "img": "/images/76ca0c1ac5277c2adf09.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=Y7NysezQqmw",
+    "credit": "YouTube",
+    "zoom": 1,
+    "chaos": true,
+    "rank": 47,
+    "pin": {
+      "rank": 47,
+      "x": 294.40625,
+      "y": 515.8125,
+      "label": "Capri construction site",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Jimmy’s five-dollar shakedown",
+    "area": "Key Lento",
+    "why": "What starts as a speargun holdup turns into a negotiation with a very drunk sailor. The best part happens after he walks away.",
+    "start": "Between 2 and 4 AM, check the waterfront bar parking lots southwest of Jason’s house. Let Jimmy finish his demand, refuse the first price and settle for $5. Follow him on foot and watch where he puts the speargun.",
+    "cat": "Comedy",
+    "video": "nxX5b8KsVmU",
+    "alternates": ["QIRCe76YrDk"],
+    "links": [
+      [
+        "GTA Base",
+        "https://www.gtabase.com/gta-6/characters/jimmy-the-drunk-sailor"
+      ],
+      [
+        "Dexerto",
+        "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/jimmy-the-drunken-sailor/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=nxX5b8KsVmU"]
+    ],
+    "chance": true,
+    "id": 38,
+    "img": "/images/c243f0a398dcb60ee8b2.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=nxX5b8KsVmU",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 48,
+    "pin": {
+      "rank": 48,
+      "x": 426.25,
+      "y": 712.40625,
+      "label": "Key Lento bar parking lot",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Arthur’s smallest mount",
+    "area": "Waning Sands",
+    "why": "A tiny outlaw on a very patient Chihuahua makes for a perfect Red Dead photo. Petting the dog as Jason can give you a Focus boost.",
+    "start": "Go to Frontier Adventure Golf in southern Waning Sands. Walk around the green picnic tables, look down and use your phone camera to zoom in on the rider.",
+    "cat": "Comedy",
+    "links": [
+      ["Beebom", "https://beebom.com/gta-6-tiny-arthur-morgan-easter-egg/"],
+      [
+        "Guide",
+        "https://www.gtaboom.com/gta-6-rodeo-chihuahua-arthur-morgan-doll-location-8ec7/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ye7chh/all_known_rdr_references_in_gta_6_so_far/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=nyYe_tG0tVM"]
+    ],
+    "video": "nyYe_tG0tVM",
+    "alternates": ["jdxLkyCXaOc", "dsYVeyu3xoQ"],
+    "id": 47,
+    "img": "/images/2eb255129f07565be352.jpg",
+    "kind": "Image",
+    "source": "https://beebom.com/gta-6-tiny-arthur-morgan-easter-egg/",
+    "credit": "Beebom",
+    "zoom": 1,
+    "rank": 49,
+    "pin": {
+      "rank": 49,
+      "x": 502.34375,
+      "y": 394.75,
+      "label": "Frontier Adventure Golf picnic tables",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Yasmani’s buffalo skull chain",
+    "area": "Vice City",
+    "why": "A tiny jewelry store changes how you can approach practically every locked shop in town. Deliver the first piece early and try the next job with your new tool.",
+    "start": "Track Yasmani’s Jewelry Jobs and start at Casa De Empeno. Check the office safe in the back for the chain. Take it straight to Yasmani for the Snap Gun. If you already own it, check his later bank tips in Little Cuba.",
+    "cat": "Action",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+      ],
+      [
+        "Bank jobs",
+        "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=eVA-TtaGNc4"]
+    ],
+    "video": "eVA-TtaGNc4",
+    "alternates": ["2s4JufdNNHw"],
+    "id": 63,
+    "img": "/images/abb49ce4a05d9b716632.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=eVA-TtaGNc4",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 50,
+    "pin": {
+      "rank": 50,
+      "x": 567.8,
+      "y": 480.1,
+      "label": "Casa De Empeno",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Find the Venomous Marshall",
+    "area": "Mount Kalaga",
+    "why": "A custom monster truck is tucked into an unassuming barn. The fun part is picking your own route back down the mountain.",
+    "start": "Use the Leonida Motor Club map to find the timber barn in Mount Kalaga National Park. Walk inside and look for the green lettering behind the cab. Try making it back to town without touching asphalt.",
+    "links": [
+      [
+        "Leonida Motor Club",
+        "https://leonidamotorclub.com/gta-6/cars/venomous-marshall/"
+      ],
+      ["GTA Base", "https://www.gtabase.com/gta-6/vehicles/venomous-marshall"],
+      ["YouTube", "https://www.youtube.com/watch?v=CYnZMifpULQ"]
+    ],
+    "video": "CYnZMifpULQ",
+    "cat": "Action",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=EFz1i3psjHA",
+    "kind": "Image",
+    "zoom": 1.08,
+    "img": "/images/005616145c68384f794a.jpg",
+    "id": 25,
+    "chaos": true,
+    "rank": 51,
+    "pin": {
+      "rank": 51,
+      "x": 419.940625,
+      "y": 278.5625,
+      "label": "Mount Kalaga barn",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The invisible block",
+    "area": "Moreau",
+    "why": "A tiny platforming puzzle tucked inside a ruined paper mill. The punchline is a pair of matching caps for Jason and Lucia.",
+    "start": "Search the riverside brick ruins at Lawton Co. Paper Mill for a blue tarp. Use the bong, look up through the smoke, then climb the rubble and jump into the block from below.",
+    "links": [
+      [
+        "VGC",
+        "https://www.videogameschronicle.com/guide/gta-6-where-to-find-the-mario-luigi-hats/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=DZOWP0LFyjg"]
+    ],
+    "video": "DZOWP0LFyjg",
+    "cat": "Secrets",
+    "credit": "ComicBook",
+    "source": "https://comicbook.com/gaming/feature/how-to-find-the-invisible-block-in-gta-6-unlock-the-mario-luigi-hats/",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/05cb423424669038db7e.jpg",
+    "id": 22,
+    "rank": 52,
+    "pin": {
+      "rank": 52,
+      "x": 384.4375,
+      "y": 281.03125,
+      "label": "Lawton Co. Paper Mill block",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The radar base experiment",
+    "area": "Grassrivers",
+    "why": "The map counts two valuables here. The real prize is a third item that permanently increases your maximum health.",
+    "start": "Find Mill Station Radar Base just north of Watson Bay. Try whistling from the pink room to lure the armored guards in one at a time. Look for the Experimental Drug before you leave.",
+    "cat": "Action",
+    "links": [
+      [
+        "VULKK",
+        "https://vulkk.com/2026/12/19/how-to-rob-mill-station-radar-base-and-get-a-maximum-health-upgrade-in-gta-6/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=u_Wzt1WIPbs"]
+    ],
+    "video": "u_Wzt1WIPbs",
+    "alternates": ["U104fLTA8Dc"],
+    "id": 55,
+    "img": "/images/687420e6898bf3d602c5.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=u_Wzt1WIPbs",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 53,
+    "pin": {
+      "rank": 53,
+      "x": 357.4,
+      "y": 591.6,
+      "label": "Mill Station Radar Base",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The slowest getaway in Leonida",
+    "area": "Vinewood Beach",
+    "cat": "Comedy",
+    "why": "A Reddit player tried to survive a three-star chase on a mobility scooter. My pick for the attempt is a custom lowrider with gold wheels.",
+    "start": "Look for the Lowrider Boomazoom parked at Dwindle Wood in Waning Sands. Bring it to a spot you know well, pick up three stars and try to lose them without switching rides.",
+    "links": [
+      [
+        "Scooter map",
+        "https://gtatown.com/locations/maibatsu-lowrider-boomazoom"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yoxque/what_do_you_prefer_to_do_on_gta6_outside_of/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=reIX2rr_KhI"]
+    ],
+    "video": "reIX2rr_KhI",
+    "alternates": [],
+    "id": 48,
+    "img": "/images/7e890df73c59703c102d.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=reIX2rr_KhI",
+    "credit": "YouTube",
+    "zoom": 1,
+    "chaos": true,
+    "rank": 54,
+    "pin": {
+      "rank": 54,
+      "x": 529.253125,
+      "y": 388.71875,
+      "label": "Dwindle Wood scooter",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Knock on Hammer Lady’s door",
+    "area": "Hamlet",
+    "why": "Remember the woman wielding two hammers in the first trailer? You can get into an argument with her from the street. See how far up the stairs she lets you get.",
+    "start": "Find the faded pink apartments just east of the oval track in northern Hamlet, near the checkered water tower. Check the upper walkway. Answer her from below before heading upstairs. She isn’t always outside.",
+    "cat": "Comedy",
+    "video": "bbmNaRmYZzs",
+    "alternates": ["dV99BG_T7Nc"],
+    "links": [
+      [
+        "Magic Game World",
+        "https://www.magicgameworld.com/gta-6-hammer-lady-pink-hamlet-balcony/"
+      ],
+      [
+        "GTA6Zoom",
+        "https://www.gta6zoom.com/en/encounters/gta-6-hammer-lady-hamlet-encounter/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=bbmNaRmYZzs"]
+    ],
+    "chance": true,
+    "id": 51,
+    "img": "/images/fe29b6219a3b1564490f.webp",
+    "kind": "Image",
+    "source": "https://www.gta6zoom.com/en/encounters/gta-6-hammer-lady-hamlet-encounter/",
+    "credit": "GTA6Zoom",
+    "zoom": 1.09,
+    "rank": 55,
+    "pin": {
+      "rank": 55,
+      "x": 427.40625,
+      "y": 611.3125,
+      "label": "Hamlet motel balcony",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "The influencer’s last clip",
+    "area": "Pelican River",
+    "why": "The important detail at this grisly swamp scene is small enough to miss from a boat. A phone in the grass has the other half of the story.",
+    "start": "Search the marsh immediately south of the Pelican River. Pull up near the giant python, get out and look around the grass for the phone. Play the recording before you leave.",
+    "cat": "Mystery",
+    "video": "EzPvva86yKk",
+    "alternates": ["8pjF5ib_n9M", "38q2c0crYyo", "RClHAtDWAqU"],
+    "links": [
+      [
+        "Digital Nexus",
+        "https://digitalnexus.pl/en/gta-6/python-swamp-influencer-phone/"
+      ],
+      [
+        "WikiGames",
+        "https://wikigames.net/grand-theft-auto-vi-influencer-swallowed-by-python-snake/"
+      ],
+      ["Gameplay", "https://www.youtube.com/watch?v=EzPvva86yKk"]
+    ],
+    "chance": true,
+    "id": 57,
+    "img": "/images/9497b93a9821e7c8a77b.jpg",
+    "kind": "Image",
+    "source": "https://wikigames.net/grand-theft-auto-vi-influencer-swallowed-by-python-snake/",
+    "credit": "WikiGames",
+    "zoom": 1.09,
+    "rank": 56,
+    "pin": {
+      "rank": 56,
+      "x": 385.65625,
+      "y": 629.9375,
+      "label": "Pelican River python",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Bret’s strangest shopping list",
+    "area": "Lummox County",
+    "why": "A deer hunt turns into 15 increasingly odd wildlife assignments. See how far you get before you need a field guide. Cane toads make the list surprisingly early.",
+    "start": "Play solo as Jason. Find Bret Vogel’s text and start Veteran Hunted. Bring a pickup for the first target deck so you can carry both deer. If Bret goes quiet, save solo and reload.",
+    "cat": "Story",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/"
+      ],
+      [
+        "Target decks",
+        "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ymytvk/i_hate_bret_with_my_life/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=kmjoV5bPFHc"],
+      ["Meet Bret", "https://www.youtube.com/watch?v=EkJII-rhMXg"]
+    ],
+    "video": "kmjoV5bPFHc",
+    "alternates": ["fLnYD-Lxhfo"],
+    "id": 59,
+    "img": "/images/1ea93fc05457d883457c.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=EkJII-rhMXg",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 57,
+    "pin": {
+      "rank": 57,
+      "x": 424.8,
+      "y": 281.5,
+      "label": "Killtelligence Provisions",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The second sneaker safe",
+    "area": "La Perle",
+    "why": "A robbery inside a sneaker shop turns into a two-building scavenger hunt. Getting the cash out of the first safe is only half the trick.",
+    "start": "Go behind Drip Drops and open the back door with the Snap Gun if you have it. Inspect the paper at the bottom of the safe by the doors. Walk back outside and try the kitchen of the open apartment opposite.",
+    "cat": "Secrets",
+    "links": [
+      [
+        "Mobalytics",
+        "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-illegal-sneaker-trade-robbery"
+      ],
+      [
+        "GTA6.house",
+        "https://gta6.house/library/activities/illegal-sneaker-trade"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=RFLlDuY8I-Q"]
+    ],
+    "video": "RFLlDuY8I-Q",
+    "alternates": ["FvPtJFFkcXI"],
+    "id": 44,
+    "img": "/images/c7d4a2c7825fb46d8779.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=RFLlDuY8I-Q",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 58,
+    "pin": {
+      "rank": 58,
+      "x": 480.6,
+      "y": 465.3,
+      "label": "Drip Drops",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "The waterfall party cave",
+    "area": "Mount Kalaga",
+    "why": "Someone went to impressive lengths to keep this party private. There’s a contraband flamingo tucked away inside for anyone still hunting them.",
+    "start": "Southwest of Kalaga Reservoir, find the wooden footbridge beside the falls. Drop into the water and wade behind the curtain of water toward the lights.",
+    "cat": "Secrets",
+    "links": [
+      [
+        "Guide",
+        "https://leonidatake.com/secrets/kalaga-waterfall-secret-party-cave/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=MUERW01Se80"]
+    ],
+    "video": "MUERW01Se80",
+    "alternates": [],
+    "id": 58,
+    "img": "/images/81b98bf73d35df4fd640.jpg",
+    "kind": "Image",
+    "source": "https://leonidatake.com/secrets/kalaga-waterfall-secret-party-cave/",
+    "credit": "Guide",
+    "zoom": 1,
+    "rank": 59,
+    "pin": {
+      "rank": 59,
+      "x": 400.90625,
+      "y": 306.78125,
+      "label": "Party cave behind the falls",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Dexter’s waterfront apartment",
+    "area": "Washington Island",
+    "why": "The name of the apartment complex is a clue all by itself. Fans of the show will recognize what’s on the roof long before they’ve inspected every tool.",
+    "start": "Look for Trinity Apartments along the waterfront. Compare the balconies from the water, then climb to the rooftop. Check the docks below for a second reference.",
+    "cat": "Secrets",
+    "links": [
+      ["Beebom", "https://beebom.com/gta-6-dexter-easter-eggs/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/Dexter/comments/1xzkneh/dexters_apartment_in_gta_vi/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=zqUnHFDN5wg"]
+    ],
+    "video": "zqUnHFDN5wg",
+    "alternates": ["1Rr0GCl_YFg"],
+    "id": 60,
+    "img": "/images/c116eb3dfde918558944.jpg",
+    "kind": "Image",
+    "source": "https://beebom.com/gta-6-dexter-easter-eggs/",
+    "credit": "Beebom",
+    "zoom": 1,
+    "rank": 60,
+    "pin": {
+      "rank": 60,
+      "x": 556.71875,
+      "y": 443.15625,
+      "label": "Dexter’s apartment",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Tee off at Dino Golf",
+    "area": "Kelly County",
+    "why": "The ticket booth is deserted and the putters are lying in the dirt. You can still play a round among the dinosaurs.",
+    "start": "Head south of Thrillbilly Mud Club to Dino Golf Challenge. Pick up a discarded Mini Putter and walk onto a tee to start a hole. Some players report the putter is missing after the story.",
+    "links": [
+      ["GTA Base", "https://www.gtabase.com/side-missions/gta-6/mini-golf"],
+      [
+        "Insider Gaming",
+        "https://insider-gaming.com/mini-golf-locations-gta-6/"
+      ],
+      ["YouTube", "https://www.youtube.com/watch?v=ECG64DQHmZg"]
+    ],
+    "video": "ECG64DQHmZg",
+    "cat": "Action",
+    "credit": "CozyGG",
+    "source": "https://www.cozygg.com/gta-6-dino-golf-guide/",
+    "kind": "Illustration",
+    "zoom": 1,
+    "img": "/images/4057b4971aa86c9fbef5.webp",
+    "id": 23,
+    "rank": 61,
+    "pin": {
+      "rank": 61,
+      "x": 371.5,
+      "y": 392.1,
+      "label": "Dino Golf Challenge",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Steal a wildlife camera",
+    "area": "Shoeless Keys",
+    "why": "That photographer’s camera is usable. Take it on the road and see how close you can get to a gator from the comfort of the opposite bank.",
+    "start": "Look along the water by the wildlife observation building near the marina. Knock a photographer into the shallows and KO them before they put the camera away. Use LB to pick it up. Move the photographer if it’s hidden.",
+    "links": [
+      [
+        "Digital Camera World",
+        "https://www.digitalcameraworld.com/cameras/dslr-cameras/im-a-camera-expert-and-heres-how-i-got-the-hidden-dslr-in-gta-vi-but-is-it-actually-a-sony-alpha"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=V-yOAFd-Fl4"]
+    ],
+    "video": "V-yOAFd-Fl4",
+    "cat": "Secrets",
+    "credit": "Digital Camera World",
+    "source": "https://www.digitalcameraworld.com/cameras/dslr-cameras/im-a-camera-expert-and-heres-how-i-got-the-hidden-dslr-in-gta-vi-but-is-it-actually-a-sony-alpha",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/66d064778ad8c04484a9.jpg",
+    "id": 24,
+    "rank": 62,
+    "pin": {
+      "rank": 62,
+      "x": 428.90625,
+      "y": 659.96875,
+      "label": "Grassrivers Visitor Center shoreline",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "The Wonder Whale group photo",
+    "area": "Key Lento",
+    "why": "Three tourists have climbed a giant whale for the perfect vacation photo. Keep the camera out a little longer than they ask. You might recognize a local.",
+    "start": "Pass the Wonder Whale souvenir shop on Sunbelt Highway slowly. If you hear shouting from above, look up at the whale on the roof. Frame the whole group in your phone camera and take their picture.",
+    "cat": "Comedy",
+    "video": "LLvjjN7Nm3Y",
+    "alternates": [],
+    "links": [
+      ["GTA Scoop", "https://gtascoop.com/guides/gta-6-random-encounters/"],
+      ["Gameplay", "https://www.youtube.com/watch?v=LLvjjN7Nm3Y"]
+    ],
+    "chance": true,
+    "id": 61,
+    "img": "/images/06be6c24c2675ae07e04.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=LLvjjN7Nm3Y",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 63,
+    "pin": {
+      "rank": 63,
+      "x": 420.75,
+      "y": 712.6875,
+      "label": "Wonder Whale rooftop",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Crack the boatyard map",
+    "area": "Port Gellhorn",
+    "why": "One office holds the combinations for three separate robberies. Photograph the wall and see if you recognize the other two locations.",
+    "start": "At Brooks Boatworks, take the outside stairs on the east side of the yard. Look for the pickup and drop-off map. Cross to the main building and take the back stairs to test one of the numbers upstairs.",
+    "cat": "Secrets",
+    "links": [
+      [
+        "All Things How",
+        "https://allthings.how/gta-6-brooks-boatworks-safe-code/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6_playbook/comments/1ynqp8d/guides_the_richest_gang_hideouts_in_gta_6/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=EJGt_2vwQN8"]
+    ],
+    "video": "EJGt_2vwQN8",
+    "alternates": ["RpcwymsRG74"],
+    "id": 66,
+    "img": "/images/f1dee8978cc15ac34b22.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=EJGt_2vwQN8",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 64,
+    "pin": {
+      "rank": 64,
+      "x": 307.1,
+      "y": 376.4,
+      "label": "Brooks Boatworks",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Two hunters and one bad shot",
+    "area": "Grassrivers",
+    "why": "A hunting trip has gone badly wrong. You get an impromptu ambulance run and a chance to take home a Hunter’s Laird 350.",
+    "start": "Take the dirt roads south from Hamlet toward Grassrivers. Stop for two hunters calling for help. Load the wounded one into the pickup and head straight to the emergency entrance. Southern Watson Bay has a reported deer-costume variation.",
+    "cat": "Action",
+    "video": "Ff57L6nv6m0",
+    "alternates": ["AAZk25Ncoxs"],
+    "links": [
+      ["GTA Scoop", "https://gtascoop.com/guides/gta-6-random-encounters/"],
+      ["GTA Culture", "https://gtaculture.com/map/random-events"],
+      ["Gameplay", "https://www.youtube.com/watch?v=Ff57L6nv6m0"]
+    ],
+    "chance": true,
+    "id": 67,
+    "img": "/images/357f20d44dff985dc8bb.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=Ff57L6nv6m0",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 65,
+    "pin": {
+      "rank": 65,
+      "x": 427.2,
+      "y": 632.8,
+      "label": "Hunter rescue south of Hamlet",
+      "kind": "Search area"
+    }
+  },
+  {
+    "title": "Raid Sound4Sound Studio",
+    "area": "Stockyard",
+    "why": "A music studio with a gold getaway car makes a pretty good shopping trip. The photo shoot has a bonus stash that’s easy to walk past.",
+    "start": "Find the compound behind the electronic gate in Stockyard. Check the table near the photography setup for jewelry. The three main targets are the safe, the San4San K17 and the Bourbon Windsor.",
+    "cat": "Action",
+    "links": [
+      [
+        "Insider Gaming",
+        "https://insider-gaming.com/gta-6-sound4sound-studio-all-key-valuables/"
+      ],
+      [
+        "Mobalytics",
+        "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-sound4sound-studio-robbery"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=lg-urMGYoaY"]
+    ],
+    "video": "lg-urMGYoaY",
+    "alternates": ["Zx9svvD6avo"],
+    "id": 68,
+    "img": "/images/86e3c7bc7673932c6180.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=lg-urMGYoaY",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 66,
+    "pin": {
+      "rank": 66,
+      "x": 499.8,
+      "y": 452,
+      "label": "Sound4Sound Studio",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "A swamp run at sundown",
+    "area": "Buckskin Swamp",
+    "cat": "Secrets",
+    "why": "A player suggestion for a night off. Cut the engine in the reeds and listen, then see how far you can follow the waterways without opening the map.",
+    "start": "Look by Swampy Sal’s for the Big Game Airboat, or try the viewing platform in Buckskin Swamp. Head out just before dusk and stick to the little channels. Switch to first person for the narrow stretches.",
+    "links": [
+      ["Boat location", "https://www.youtube.com/watch?v=hsDXyoiQGcc"],
+      [
+        "Airboat locations",
+        "https://gtatown.com/answers/where-to-find-an-airboat"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yg1m7k/what_is_everyones_favorite_passive_free_roam/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=jeQB-qd7K1g"]
+    ],
+    "video": "jeQB-qd7K1g",
+    "alternates": ["kKPMXRzv7q8"],
+    "id": 62,
+    "img": "/images/271299ef425d6e63ede9.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=hsDXyoiQGcc",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 67,
+    "pin": {
+      "rank": 67,
+      "x": 408.690625,
+      "y": 464.9375,
+      "label": "Big Game Airboat at Swampy Sal’s",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "An actual Easter egg",
+    "area": "Bluegrass",
+    "why": "Rockstar rewards a painfully long climb with the most literal joke imaginable. The item in the nest doubles as a throwable.",
+    "start": "Climb the tall red-and-white broadcast mast north of Hamlet in South Vice-Dale County. Check the nest at the very top. On Xbox, use Y to pick up an egg and LT and RT to aim and throw.",
+    "cat": "Comedy",
+    "links": [
+      ["Beebom", "https://beebom.com/gta-6-easter-eggs/"],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yducaa/i_thought_the_egg_was_useless_so_i_chucked_it_lol/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=ZHRcZCXxFDQ"]
+    ],
+    "video": "ZHRcZCXxFDQ",
+    "alternates": ["s42uQUmMuRo"],
+    "id": 64,
+    "img": "/images/a705d763a7ffc6549476.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=ZHRcZCXxFDQ",
+    "credit": "YouTube",
+    "zoom": 1,
+    "rank": 68,
+    "pin": {
+      "rank": 68,
+      "x": 432.3125,
+      "y": 585,
+      "label": "Broadcast mast north of Hamlet",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Slip through La Perle",
+    "area": "La Perle",
+    "why": "A player favorite for a self-imposed challenge. Get both valuables without starting a fight in a house where people are constantly coming and going.",
+    "start": "Filter the map to Robberies → Illegal Operations in central La Perle. Find the San4San trap house and approach from the side. Watch the traffic before moving in. Look for the Chromium W-10 and the Charred Toros.",
+    "cat": "Action",
+    "links": [
+      [
+        "Insider Gaming",
+        "https://insider-gaming.com/gta-6-la-perle-trap-house-all-key-valuables/"
+      ],
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1yk75k6/whats_your_favorite_and_least_favorite/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=amG7Xp4xESw"]
+    ],
+    "video": "amG7Xp4xESw",
+    "alternates": ["tyP-3MR4x28"],
+    "id": 70,
+    "img": "/images/11918c125138d4a2052b.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=tyP-3MR4x28",
+    "credit": "YouTube",
+    "zoom": 1.09,
+    "rank": 69,
+    "pin": {
+      "rank": 69,
+      "x": 487.5,
+      "y": 458.7,
+      "label": "San4San trap house",
+      "kind": "Start"
+    }
+  },
+  {
+    "title": "Borrow a fire engine",
+    "area": "Leonida Keys",
+    "cat": "Comedy",
+    "why": "The hose works. Try a friendly car wash at the lights, then see how many drivers stay put for the rinse cycle.",
+    "start": "Visit the fire station near Jason’s first house and take a truck with a water cannon. Park at a busy intersection and aim the hose from the driver’s seat.",
+    "links": [
+      [
+        "Reddit",
+        "https://www.reddit.com/r/GTA6/comments/1ym2lbg/what_are_your_favorite_pranks_to_pull_on_npcs_in/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=GTaNpoRoSWs"]
+    ],
+    "video": "GTaNpoRoSWs",
+    "alternates": ["xQgA_GerfGU"],
+    "id": 69,
+    "img": "/images/b80a226484aae31a8c1f.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=GTaNpoRoSWs",
+    "credit": "YouTube",
+    "zoom": 1,
+    "chaos": true,
+    "rank": 70,
+    "pin": {
+      "rank": 70,
+      "x": 450.8,
+      "y": 675.8,
+      "label": "Key Lento Fire Dept",
+      "kind": "Start"
+    }
+  }
+]
