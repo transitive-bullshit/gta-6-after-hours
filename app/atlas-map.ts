@@ -1,5 +1,5 @@
 import L from 'leaflet'
-import { activities } from '../lib/activities'
+import { mappedActivities } from '../lib/activities'
 import { landmarkIcon } from './landmark-icon'
 import {
   overviewFrame,
@@ -10,8 +10,8 @@ import {
 } from '../lib/map-scale'
 import { attachTiles } from './tile-layer'
 import 'leaflet.markercluster'
-import type { Activity } from '../lib/activities'
-import { findPlace, places, shortTitles } from '../lib/places'
+import type { MappedActivity as Activity } from '../lib/activities'
+import { findPlace, places } from '../lib/places'
 
 const point = (t: Activity): L.LatLngTuple => [-t.pin.y / 4, t.pin.x / 4]
 
@@ -201,7 +201,7 @@ function iconFor(t: Activity, done: boolean, selected: boolean) {
     selected ? 'chosen' : ''
   ].join(' ')
 
-  el.textContent = shortTitles[t.id] ?? t.title
+  el.textContent = t.shortTitle
 
   return L.divIcon({
     className: 'activityPin',
@@ -354,7 +354,7 @@ export function createAtlas(
   const draw = createNames(world, names)
 
   const pins = new Map<
-    number,
+    string,
     { pin: L.Marker; checked: boolean; chosen: boolean }
   >()
 
@@ -417,7 +417,7 @@ export function createAtlas(
   function fit() {
     if (
       place?.[1] === 'state' ||
-      (!place && visible.length === activities.length)
+      (!place && visible.length === mappedActivities.length)
     )
       showOverview()
     else if (place) {
@@ -488,13 +488,13 @@ export function createAtlas(
     update(
       items: Activity[],
       current: Activity | null,
-      done: Set<number>,
+      done: Set<string>,
       query: string
     ) {
       const nextPlace = findPlace(query)
       const placeChanged = nextPlace !== place
       place = nextPlace
-      const token = items.map((t) => t.id).join(',')
+      const token = items.map((t) => t.shortId).join(',')
       const changed = token !== signature
       const selectionChanged = selected !== current
       selected = current
@@ -512,10 +512,10 @@ export function createAtlas(
       }
 
       for (const t of items) {
-        const checked = done.has(t.id),
-          chosen = t.id === selected?.id
+        const checked = done.has(t.shortId),
+          chosen = t.shortId === selected?.shortId
 
-        const entry = pins.get(t.id)
+        const entry = pins.get(t.shortId)
 
         if (entry && entry.checked === checked && entry.chosen === chosen)
           continue
@@ -537,7 +537,7 @@ export function createAtlas(
         }
 
         pin.setZIndexOffset(chosen ? 1000 : 0)
-        pins.set(t.id, { pin, checked, chosen })
+        pins.set(t.shortId, { pin, checked, chosen })
       }
 
       if (changed)

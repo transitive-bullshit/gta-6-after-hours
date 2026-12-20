@@ -1,6 +1,5 @@
 import geography from './labels.json'
 import { landmarks, type LandmarkIcon } from './landmarks'
-import titles from './short-titles.json'
 
 type Place = [string, string, number, number, LandmarkIcon?]
 
@@ -22,4 +21,3 @@ for (const [name, icon, x, y, aliases] of landmarks) {
 }
 
 export const findPlace = (query: string) => names.get(normalize(query))
-export const shortTitles: Record<string, string> = titles

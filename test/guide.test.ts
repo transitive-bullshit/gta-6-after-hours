@@ -1,8 +1,9 @@
-import { findPlace, shortTitles } from '../lib/places'
+import { findPlace } from '../lib/places'
 import { expect, it } from 'vitest'
 import {
   activities,
   filterPicks,
+  mappedActivities,
   parseProgress,
   entryKey,
   mapHash,
@@ -11,16 +12,30 @@ import {
 import { overview, tileUrl } from '../lib/tiles'
 import { planTiles } from '../app/prefetch'
 
-it('keeps stable checklist IDs independent of rank', () => {
-  expect(new Set(activities.map((p) => p.id)).size).toBe(77)
-  const done = parseProgress('[26,26,-5]')
-  expect([...done]).toEqual([26])
+it('gives every activity a unique short ID', () => {
+  const ids = new Set<string>()
+
+  for (const pick of activities) {
+    expect(pick).not.toHaveProperty('id')
+    expect(pick.shortId).toMatch(/^[a-f0-9]{6}$/)
+
+    expect(ids).not.toContain(pick.shortId)
+    ids.add(pick.shortId)
+  }
+})
+
+it('stores only known short IDs and hides completed picks regardless of rank', () => {
+  const done = parseProgress('["cb9feb","cb9feb","74cab0","unknown",26]')
+  expect(done).toEqual(new Set(['cb9feb', '74cab0']))
+  expect(parseProgress(JSON.stringify([...done]))).toEqual(done)
 
   expect(filterPicks('All', 'All picks', '', done)).toHaveLength(
-    activities.length - 1
+    activities.length - 2
   )
 
-  expect(filterPicks('All', 'Chaos', 'bunker')[0]?.id).toBe(26)
+  const bunker = filterPicks('All', 'Chaos', 'bunker')[0]
+  expect(bunker?.shortId).toBe('cb9feb')
+  expect(filterPicks('All', 'Chaos', 'bunker', done)).not.toContain(bunker)
   expect(parseProgress('invalid').size).toBe(0)
 })
 
@@ -31,6 +46,8 @@ it('includes local images, sources and every map level', () => {
     expect(p.rank).toBe(i + 1)
     expect(p.img).toMatch(/^\/images\/[a-f0-9]{20}\.(jpg|webp)$/)
     expect(p.links.length).toBeGreaterThan(0)
+
+    if (!p.pin) continue
 
     for (let z = 1; z <= 8; z++) {
       const unit = 2048 / 2 ** z
@@ -60,50 +77,56 @@ it('deduplicates queued tiles and skips visible and warmed images', () => {
 it('distinguishes VCIA from Dodos Rising and names every marker', () => {
   expect(findPlace(' vcia ')?.slice(2)).toEqual([-133.2515625, 107.4328125])
   expect(filterPicks('All', 'All picks', 'VCIA')[0]?.title).toBe('Dodos Rising')
-  for (const { id } of activities) expect(shortTitles[id]).toMatch(/[a-z]/i)
-})
-
-it('keeps bookmarked map links stable across ranking changes', () => {
-  // Original public /#map/1 through /#map/77 bookmarks, in URL order.
-  const originalIds = [
-    26, 2, 1, 4, 3, 6, 28, 27, 5, 11, 29, 15, 8, 31, 7, 16, 9, 30, 12, 40, 19,
-    10, 33, 54, 18, 32, 13, 37, 39, 42, 14, 17, 35, 41, 43, 49, 36, 20, 34, 65,
-    53, 45, 21, 46, 50, 52, 56, 38, 47, 63, 25, 22, 55, 48, 51, 57, 59, 44, 58,
-    60, 23, 24, 61, 66, 67, 68, 62, 64, 70, 69, 71, 72, 73, 74, 75, 76, 77
-  ]
-
-  expect(
-    originalIds.map((_, i) => readRoute('#map/' + (i + 1)).pick?.id)
-  ).toEqual(originalIds)
+  for (const pick of mappedActivities) expect(pick.shortTitle).toMatch(/[a-z]/i)
 })
 
 it('filters for new and existing collectible hunts', () => {
   const picks = filterPicks('All', 'Collectibles', '')
 
-  expect(picks.map((p) => p.id).sort((a, b) => a - b)).toEqual([
-    25, 40, 54, 63, 68, 70, 71, 72, 73, 74, 75, 76, 77
+  expect(picks.map((p) => p.shortId).sort()).toEqual([
+    '05ae78',
+    '249f68',
+    '6faabb',
+    '70ae56',
+    'b35c95',
+    'ca4b01',
+    'cc4d70',
+    'd4160b',
+    'e1b3e2',
+    'ea2093',
+    'ed2396',
+    'f50809',
+    'fd00e0'
   ])
 
-  expect(filterPicks('All', 'Collectibles', 'Midas')[0]?.id).toBe(77)
+  expect(filterPicks('All', 'Collectibles', 'Midas')[0]?.shortId).toBe('6faabb')
 })
 
 it('uses unique short-name links independent of rankings', () => {
-  expect(new Set(activities.map((t) => t.shortId)).size).toBe(activities.length)
   expect(new Set(activities.map((t) => t.slug)).size).toBe(activities.length)
 
   for (const pick of activities) {
     expect(pick.slug).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
-    expect(pick.shortId).toMatch(/^[a-f0-9]{6}$/)
     expect(entryKey({ ...pick, rank: 999 })).toBe(entryKey(pick))
-    expect(readRoute(mapHash(pick)).pick).toBe(pick)
+    expect(readRoute(mapHash(pick)).pick).toBe(pick.pin ? pick : null)
   }
 })
 
-it('resolves the original Kraken bookmark and renamed links to the same card', () => {
-  const kraken = readRoute('#map/42').pick
+it('resolves map links by short ID only', () => {
+  const kraken = readRoute('#map/kraken-wreck-74cab0').pick
   expect(mapHash(kraken)).toBe('#map/kraken-wreck-74cab0')
   expect(readRoute('#map/old-name-74cab0').pick).toBe(kraken)
   expect(readRoute('#map')).toEqual({ map: true, pick: null })
-  expect(readRoute('#map/999')).toEqual({ map: true, pick: null })
+  expect(readRoute('#map/42')).toEqual({ map: false, pick: null })
   expect(readRoute('')).toEqual({ map: false, pick: null })
+})
+
+it('keeps the cheat sheet searchable and checkable without a map location', () => {
+  const [cheats] = filterPicks('All', 'All picks', 'cheat codes')
+  expect(cheats?.shortId).toBe('df8bfb')
+  expect(cheats?.pin).toBeNull()
+  expect(mappedActivities).toHaveLength(77)
+  expect(parseProgress('["df8bfb"]').has('df8bfb')).toBe(true)
+  expect(cheats?.codes?.[0]).toEqual({ name: '$250,000', sequence: '↑→↓←↑←↓→' })
+  expect(readRoute('#map/cheat-codes-' + cheats?.shortId).pick).toBeNull()
 })

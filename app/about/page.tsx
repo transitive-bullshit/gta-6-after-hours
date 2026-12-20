@@ -114,7 +114,7 @@ export default function About() {
           </p>
           <ol>
             {activities.map((t) => (
-              <li key={t.id}>
+              <li key={t.shortId}>
                 <span>{t.title}</span>
                 <a href={t.source} target='_blank' rel='noopener noreferrer'>
                   {t.kind} via {t.credit} ↗

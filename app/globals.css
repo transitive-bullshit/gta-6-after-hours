@@ -145,22 +145,84 @@ nav {
   font-weight: 600;
   border-radius: 30px;
 }
-.tabs button[aria-pressed='true'],
-.tabs button:hover {
+.tabs button[aria-pressed='true'] {
   color: white;
   background: #231e36;
   border-color: #231e36;
 }
-.tools {
-  gap: 16px;
-  font-size: 14px;
+.tabs button,
+.tools label,
+.tools select,
+.tools input[type='search'] {
+  min-block-size: 2.625rem;
 }
-input[type='search'] {
+.tools {
+  gap: 0.625rem;
+  font-size: 0.875rem;
+  flex: 1 1 29rem;
+  justify-content: space-between;
+}
+.searchField {
+  position: relative;
+  flex: 1 1 13rem;
+  min-inline-size: 0;
+}
+.searchField svg {
+  position: absolute;
+  inset-inline-start: 0.75rem;
+  inset-block: 0;
+  margin-block: auto;
+  inline-size: 1.125rem;
+  fill: none;
+  stroke: #675e65;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+.tools select,
+.searchField input {
+  font: inherit;
+  color: inherit;
   background: #fffdf6;
   border: 1px solid #bbb5aa;
   border-radius: 6px;
-  padding: 9px;
-  width: 195px;
+  padding-inline: 0.625rem;
+}
+.searchField input {
+  inline-size: 100%;
+  padding-inline-start: 2.375rem;
+}
+.searchField input::placeholder {
+  color: #675e65;
+}
+.tools label {
+  white-space: nowrap;
+}
+.tools input[type='checkbox'] {
+  margin: 0;
+}
+@media (32rem <= width <= 990px) {
+  .tabs button {
+    padding: 7px min(2vw, 12px);
+  }
+}
+@media (width < 32rem) {
+  .tools {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    font-size: 1rem;
+  }
+  .searchField {
+    grid-column: 1/-1;
+  }
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    inline-size: 100%;
+  }
+  .tabs button {
+    padding-inline: 0.25rem;
+  }
 }
 label {
   display: flex;
@@ -197,13 +259,15 @@ article {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.25s;
-}
-.photo img {
   transform: scale(var(--zoom));
 }
-.photo:hover img {
-  transform: scale(calc(var(--zoom) * 1.025));
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .photo img {
+    transition: transform 200ms ease-out;
+  }
+  .photo:hover img {
+    transform: scale(calc(var(--zoom) * 1.025));
+  }
 }
 .photo {
   cursor: zoom-in;
@@ -255,34 +319,90 @@ dialog button {
   color: #231e36;
 }
 .actions {
-  position: relative;
+  container-type: inline-size;
+  display: grid;
+  align-items: start;
+  gap: 0.625rem;
+  font-size: 0.875rem;
 }
 .actions > details {
   margin: 0;
+  min-inline-size: 0;
 }
 .actions summary {
-  min-height: 42px;
   justify-content: flex-start;
-  gap: 9px;
+  gap: 0.375rem;
   width: fit-content;
-  max-width: calc(100% - 125px);
+}
+.actions > details > summary {
+  min-block-size: 2.75rem;
+  font-size: inherit;
+}
+.actionTools {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  justify-self: end;
+}
+/* Keep the native disclosure full width while its summary shares a row with the tools. */
+@supports selector(details::details-content) and
+  (grid-template-columns: subgrid) {
+  .actions {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .actions > details {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+  .actions > details::details-content {
+    grid-column: 1/-1;
+  }
+  .actionTools {
+    grid-area: 1/2;
+    z-index: 1;
+  }
+}
+.gopin {
+  color: #076860;
+  gap: 0.25em;
+  min-block-size: 2.75rem;
+  text-decoration: none;
+  font-weight: 650;
 }
 .mark {
-  position: absolute;
-  right: 0;
-  top: 1px;
-  display: inline-flex;
-  gap: 8px;
-  padding: 0 11px;
-  height: 40px;
-  align-items: center;
-  font-size: 14px;
+  position: relative;
+  gap: 0.5em;
+  padding-inline: 0.75em;
+  min-block-size: 2.75rem;
   font-weight: 650;
   border-radius: 7px;
   border: 1px solid #bcb4aa;
   background: #fffcf5;
   line-height: 1;
   user-select: none;
+  white-space: nowrap;
+  justify-content: center;
+  min-inline-size: 8.75em;
+}
+@container (width < 21rem) {
+  .actions > details > summary,
+  .actionTools {
+    font-size: 0.8125rem;
+  }
+  .actionTools {
+    gap: 0.625em;
+  }
+  .mark {
+    padding-inline: 0.5em;
+    min-inline-size: 8.25em;
+  }
+}
+@container (width < 18.5rem) {
+  .gopin svg {
+    display: none;
+  }
 }
 .mark input {
   position: absolute;
@@ -303,13 +423,8 @@ dialog button {
   background: white;
   color: transparent;
 }
-.mark:hover,
-.mark:focus-within {
-  border-color: #076860;
-  color: #076860;
-}
-.mark:focus-within {
-  outline: 2px solid #07776a;
+.mark:has(:focus-visible) {
+  outline: 3px solid #128178;
   outline-offset: 2px;
 }
 .done .mark {
@@ -322,25 +437,34 @@ dialog button {
   background: #087565;
   border-color: #087565;
 }
-.mark span:after {
-  content: 'Mark done';
+.cheats {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eee8dc;
+  font-size: 14px;
+  font-weight: 700;
 }
-.done .mark span:after {
-  content: 'Done';
+.cheats > div + div {
+  margin-top: 10px;
 }
-.tools select {
-  font: inherit;
-  background: #fffdf6;
-  color: inherit;
-  padding: 8px 6px;
-  border: 1px solid #bbb5aa;
-  border-radius: 6px;
+.cheats dd {
+  margin: 4px 0 0;
 }
-.tools {
-  gap: 10px;
+.cheats span[aria-hidden] {
+  display: flex;
+  gap: 3px;
 }
-.tools input[type='search'] {
-  width: 183px;
+.cheats kbd {
+  flex: 0 1 27px;
+  text-align: center;
+  background: #fffcf5;
+  border: 1px solid #c5bfb6;
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  font:
+    bold 17px/1.5 system-ui,
+    sans-serif;
 }
 .hint {
   margin: 12px 0;
@@ -404,9 +528,31 @@ summary:after {
 details[open] summary:after {
   content: '−';
 }
-summary:hover,
 a {
   color: #a82646;
+}
+@media (hover: hover) and (pointer: fine) {
+  .tabs button[aria-pressed='false']:hover,
+  .switch button[aria-pressed='false']:hover {
+    background: color-mix(in oklch, currentColor 8%, transparent);
+  }
+  .mark:hover {
+    border-color: #076860;
+    color: #076860;
+  }
+  summary:hover {
+    color: #a82646;
+  }
+  .gopin:hover,
+  .refs a:hover {
+    text-decoration: underline;
+  }
+}
+.tabs button:active,
+.switch button:active,
+.mark:active,
+summary:active {
+  opacity: 0.75;
 }
 details p {
   margin: 12px 0;
@@ -416,9 +562,7 @@ details p {
   text-decoration: none;
   font-size: 13px;
 }
-.refs a:hover {
-  text-decoration: underline;
-}
+
 .foot {
   margin: 40px 0;
   padding: 22px 0;
@@ -430,6 +574,7 @@ details p {
 #clear {
   text-decoration: underline;
 }
+.tools :focus-visible,
 button:focus-visible,
 summary:focus-visible,
 a:focus-visible {
@@ -438,7 +583,7 @@ a:focus-visible {
 }
 @media (max-width: 990px) {
   .grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .hero svg {
     width: 34%;
@@ -446,13 +591,10 @@ a:focus-visible {
   .hero p {
     font-size: 15px;
   }
-  .tabs button {
-    padding: 7px 12px;
-  }
 }
 @media (max-width: 680px) {
   .grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 24px;
   }
   header {
@@ -489,45 +631,11 @@ a:focus-visible {
     max-width: 100%;
     font-size: 15px;
   }
-  .tabs button {
-    font-size: 13px;
-    padding: 7px 10px;
-  }
-  .tools {
-    width: 100%;
-    justify-content: space-between;
-  }
-  .tools input[type='search'] {
-    flex: 1;
-    min-width: 0;
-    width: 0;
-  }
   h2 {
     font-size: 25px;
   }
   .foot {
     gap: 20px;
-  }
-}
-@media (max-width: 680px) {
-  .tools {
-    gap: 8px;
-    font-size: 13px;
-  }
-  .tools select {
-    max-width: 118px;
-  }
-  .tools input[type='search'] {
-    min-width: 106px;
-  }
-  .tools label {
-    gap: 2px;
-  }
-  .tools {
-    flex-wrap: wrap;
-  }
-  .actions summary {
-    min-height: 44px;
   }
 }
 [hidden] {
@@ -597,26 +705,6 @@ a:focus-visible {
   border-color: #087565;
   color: #076860;
   background: #def2e7;
-}
-.actions > details > summary {
-  gap: 5px;
-}
-.gopin {
-  position: absolute;
-  top: 0;
-  right: 124px;
-  height: 42px;
-  gap: 4px;
-  font-size: 14px;
-  text-decoration: none;
-  font-weight: 650;
-}
-.gopin:hover {
-  text-decoration: underline;
-}
-.gopin svg {
-  width: 16px;
-  height: 18px;
 }
 .grid {
   margin-top: 0;
@@ -887,51 +975,11 @@ a:focus-visible {
     padding: 6px 8px;
     font-size: 11px;
   }
-  .gopin {
-    right: 119px;
-  }
-}
-@media (max-width: 1080px) {
-  .actions > details > summary {
-    font-size: 13px;
-  }
-  .gopin {
-    font-size: 13px;
-    right: 112px;
-  }
-  .mark {
-    padding: 0 8px;
-    font-size: 13px;
-  }
 }
 @media (max-width: 360px) {
   .maptools button,
   .switch button {
     padding: 6px;
-  }
-  .gopin svg {
-    display: none;
-  }
-  .mark {
-    font-size: 12px;
-  }
-  .gopin {
-    right: 103px;
-  }
-}
-.gopin {
-  color: #076860;
-  right: 128px;
-}
-.actions > details > summary {
-  max-width: calc(100% - 178px);
-}
-@media (max-width: 1080px) {
-  .gopin {
-    right: 113px;
-  }
-  .actions > details > summary {
-    max-width: calc(100% - 161px);
   }
 }
 #picked p {
@@ -939,28 +987,6 @@ a:focus-visible {
 }
 #leonida .leaflet-tile {
   max-width: none !important;
-}
-.gopin {
-  right: 138px;
-}
-.actions > details > summary {
-  max-width: calc(100% - 190px);
-}
-@media (max-width: 1080px) {
-  .gopin {
-    right: 124px;
-  }
-  .actions > details > summary {
-    max-width: calc(100% - 172px);
-  }
-}
-@media (max-width: 360px) {
-  .gopin {
-    right: 115px;
-  }
-  .actions > details > summary {
-    max-width: calc(100% - 158px);
-  }
 }
 #picked article {
   min-width: 0;
@@ -987,9 +1013,6 @@ a:focus-visible {
 }
 #picked .photo {
   flex-shrink: 0;
-}
-#picked .mark {
-  right: 1px;
 }
 @media (min-width: 900px) {
   #atlas.withPick {

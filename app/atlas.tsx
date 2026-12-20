@@ -1,6 +1,6 @@
 'use client'
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
-import type { Activity } from '../lib/activities'
+import type { MappedActivity as Activity } from '../lib/activities'
 import { findPlace } from '../lib/places'
 import { createAtlas } from './atlas-map'
 
@@ -8,7 +8,7 @@ interface Props {
   query: string
   items: Activity[]
   selected: Activity | null
-  done: Set<number>
+  done: Set<string>
   onSelect: (pick: Activity | null) => void
   children: ReactNode
 }

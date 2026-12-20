@@ -15,6 +15,7 @@ import {
 import {
   activities,
   filterPicks,
+  hasPin,
   parseProgress,
   mapHash,
   readRoute,
@@ -31,7 +32,7 @@ const Atlas = dynamic(loadMap, {
   )
 })
 
-const key = 'leonida-progress-v2'
+const key = 'leonida-progress-v3'
 const categories = ['All', 'Story', 'Comedy', 'Mystery', 'Secrets', 'Action']
 
 const collections = [
@@ -59,7 +60,7 @@ export default function Guide({
   const [query, setQuery] = useState('')
   const deferred = useDeferredValue(query)
   const [hide, setHide] = useState(false)
-  const [done, setDone] = useState(() => new Set<number>())
+  const [done, setDone] = useState(() => new Set<string>())
   const [failed, setFailed] = useState(false)
   const [photo, preview] = useState<Activity | null>(null)
 
@@ -77,8 +78,15 @@ export default function Guide({
     [category, collection, deferred, exclude]
   )
 
+  const mapItems = useMemo(() => items.filter(hasPin), [items])
+  const count = route.map ? mapItems.length : items.length
+  const listOnly = items.length - count
   const place = route.map ? findPlace(deferred) : undefined
-  const selected = route.pick && items.includes(route.pick) ? route.pick : null
+
+  const selected =
+    route.pick && hasPin(route.pick) && items.includes(route.pick)
+      ? route.pick
+      : null
 
   function clear() {
     setCategory('All')
@@ -92,11 +100,7 @@ export default function Guide({
   useEffect(() => {
     function sync() {
       try {
-        setDone(
-          parseProgress(
-            localStorage.getItem(key) ?? localStorage.getItem('leonida-25-v1')
-          )
-        )
+        setDone(parseProgress(localStorage.getItem(key)))
       } catch {
         setFailed(true)
       }
@@ -121,7 +125,7 @@ export default function Guide({
   }, [])
 
   const toggle = useCallback(
-    (id: number) => {
+    (id: string) => {
       const next = new Set(done)
 
       if (next.has(id)) next.delete(id)
@@ -202,7 +206,7 @@ export default function Guide({
       </header>
       <main ref={main}>
         {hero}
-        <nav>
+        <nav aria-label='Guide filters'>
           <div className='tabs'>
             {categories.map((c) => (
               <button
@@ -215,6 +219,22 @@ export default function Guide({
             ))}
           </div>
           <div className='tools'>
+            <div className='searchField'>
+              <svg viewBox='0 0 20 20' aria-hidden='true'>
+                <circle cx='8.5' cy='8.5' r='6' />
+                <path d='m13 13 5 5' />
+              </svg>
+              <input
+                type='search'
+                placeholder='Search the guide…'
+                aria-label='Search the guide'
+                value={query}
+                onChange={(e) => {
+                  if (route.map && route.pick) choose(null)
+                  setQuery(e.target.value)
+                }}
+              />
+            </div>
             <select
               value={collection}
               onChange={(e) => setCollection(e.target.value)}
@@ -224,16 +244,6 @@ export default function Guide({
                 <option key={c}>{c}</option>
               ))}
             </select>
-            <input
-              type='search'
-              placeholder='Search places, people…'
-              aria-label='Search the guide'
-              value={query}
-              onChange={(e) => {
-                if (route.map && route.pick) choose(null)
-                setQuery(e.target.value)
-              }}
-            />
             <label>
               <input
                 type='checkbox'
@@ -267,16 +277,16 @@ export default function Guide({
           {route.map ? (
             <Atlas
               query={deferred}
-              items={items}
+              items={mapItems}
               selected={selected}
               done={done}
               onSelect={choose}
             >
               {selected ? (
                 <Card
-                  key={selected.id}
+                  key={selected.shortId}
                   pick={selected}
-                  checked={done.has(selected.id)}
+                  checked={done.has(selected.shortId)}
                   toggle={toggle}
                   preview={preview}
                   close={() => choose(null)}
@@ -290,30 +300,38 @@ export default function Guide({
           <p role='status'>Session only · storage unavailable</p>
         ) : null}
         <span role='status' className='sr'>
-          {place
-            ? 'Map location ' +
-              place[0] +
-              ', ' +
-              items.length +
-              ' matching activities'
-            : items.length === activities.length
-              ? ''
-              : items.length + ' matches'}
+          {place ? 'Map location ' + place[0] + '. ' : ''}
+          {place || items.length !== activities.length
+            ? count +
+              (count === 1 ? ' match' : ' matches') +
+              (route.map ? ' on the map' : '')
+            : ''}
+          {listOnly && items.length !== activities.length
+            ? '. ' + listOnly + ' more in List view.'
+            : ''}
         </span>
         {!route.map ? (
           <div className='grid'>
             {items.map((pick, i) => (
               <Card
-                key={pick.id}
+                key={pick.shortId}
                 pick={pick}
                 priority={i < 3}
                 expanded={pick === selected}
-                checked={done.has(pick.id)}
+                checked={done.has(pick.shortId)}
                 toggle={toggle}
                 preview={preview}
               />
             ))}
           </div>
+        ) : null}
+        {route.map && items.length > 0 && !mapItems.length && !place ? (
+          <p>
+            This activity works anywhere.{' '}
+            <button id='clear' onClick={() => switchMode(false)}>
+              View in List
+            </button>
+          </p>
         ) : null}
         {!items.length && !place ? (
           <p>

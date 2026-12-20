@@ -34,8 +34,18 @@ const existing = JSON.parse(
   readFileSync(join(root, 'lib/activities.json'), 'utf8')
 )
 
-const byId = new Map(existing.map((pick) => [pick.id, pick]))
-const reserved = new Set(existing.map((pick) => pick.shortId))
+const byShortId = new Map(existing.map((pick) => [pick.shortId, pick]))
+const reserved = new Set(byShortId.keys())
+const imported = new Set()
+
+for (const { shortId } of activities) {
+  if (shortId == null) continue
+
+  if (typeof shortId !== 'string' || !/^[a-f0-9]{6}$/.test(shortId))
+    throw new Error('Invalid short ID: ' + shortId)
+
+  reserved.add(shortId)
+}
 
 function newShortId() {
   let id
@@ -88,12 +98,26 @@ for (const pick of activities) {
   }
 
   delete pick.search
-  delete pick.shortTitle
-  const previous = byId.get(pick.id)
-  pick.shortId = previous?.shortId ?? newShortId()
-  delete pick.pin.id
-  delete pick.pin.rank
-  delete pick.pin.source
+  delete pick.id
+
+  const previous = pick.shortId
+    ? byShortId.get(pick.shortId)
+    : (existing.find((entry) => entry.title === pick.title) ??
+      existing.find((entry) => entry.img === pick.img))
+
+  pick.shortId ??= previous?.shortId ?? newShortId()
+  pick.shortTitle ??= previous?.shortTitle ?? pick.title
+
+  if (imported.has(pick.shortId))
+    throw new Error('Duplicate short ID: ' + pick.shortId)
+
+  imported.add(pick.shortId)
+
+  if (pick.pin) {
+    delete pick.pin.id
+    delete pick.pin.rank
+    delete pick.pin.source
+  }
 }
 
 function digest(bytes) {
