@@ -854,11 +854,6 @@ a:focus-visible {
     sans-serif;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.04em;
-  box-shadow:
-    0 0 0 1.5px white,
-    3px -3px 0 1px var(--blip-ink),
-    3px -3px 0 2.5px white,
-    0 3px 5px #0006;
 }
 @media (hover: hover) and (pointer: fine) {
   .activityPin:hover .dot,
@@ -972,11 +967,10 @@ a:focus-visible {
   box-sizing: border-box;
   border-width: 2px;
   background: var(--group);
-  box-shadow: 2px -2px var(--blip-ink);
+  box-shadow: none;
 }
 .legend span:nth-child(n + 2)::before {
   background: var(--activity);
-  box-shadow: none;
 }
 .legend span:nth-child(3)::before {
   background: var(--area);
