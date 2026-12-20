@@ -50,8 +50,14 @@ function scrollViews() {
 
 export default function Guide({
   hero,
+  navigation,
+  scope,
+  mapFirst,
   children
 }: {
+  navigation: ReactNode
+  scope?: string[]
+  mapFirst: boolean
   hero: ReactNode
   children: ReactNode
 }) {
@@ -64,8 +70,12 @@ export default function Guide({
   const [failed, setFailed] = useState(false)
   const [photo, preview] = useState<PhotoPreview | null>(null)
 
-  const [route, setRoute] = useState<{ map: boolean; pick: Activity | null }>({
-    map: false,
+  const [route, setRoute] = useState<{
+    map: boolean
+    pick: Activity | null
+    ready?: boolean
+  }>({
+    map: mapFirst,
     pick: null
   })
 
@@ -73,9 +83,29 @@ export default function Guide({
   const dialog = useRef<HTMLDialogElement>(null)
   const exclude = hide ? done : undefined
 
+  const catalog = useMemo(
+    () =>
+      scope ? activities.filter((t) => scope.includes(t.shortId)) : activities,
+    [scope]
+  )
+
+  const choices = useMemo(
+    () => ({
+      categories: categories.filter(
+        (c) => c === 'All' || catalog.some((t) => t.cat === c)
+      ),
+      collections: collections.filter((c) => {
+        if (c === 'All picks') return true
+        const size = filterPicks('All', c, '', undefined, catalog).length
+        return size > 0 && size < catalog.length
+      })
+    }),
+    [catalog]
+  )
+
   const items = useMemo(
-    () => filterPicks(category, collection, deferred, exclude),
-    [category, collection, deferred, exclude]
+    () => filterPicks(category, collection, deferred, exclude, catalog),
+    [category, collection, deferred, exclude, catalog]
   )
 
   const mapItems = useMemo(() => items.filter(hasPin), [items])
@@ -109,7 +139,13 @@ export default function Guide({
     function hashChanged() {
       const next = readRoute(location.hash)
       if (next.pick && !isVisible(next.pick)) clear()
-      setRoute(next)
+
+      setRoute({
+        ...next,
+        map: next.map || (mapFirst && !location.hash),
+        ready: true
+      })
+
       if (next.map) requestAnimationFrame(scrollViews)
     }
 
@@ -122,7 +158,7 @@ export default function Guide({
       window.removeEventListener('hashchange', hashChanged)
       window.removeEventListener('storage', sync)
     }
-  }, [])
+  }, [mapFirst])
 
   const toggle = useCallback(
     (id: string) => {
@@ -143,13 +179,14 @@ export default function Guide({
   )
 
   function navigate(map: boolean, pick: Activity | null) {
-    setRoute({ map, pick })
+    setRoute({ map, pick, ready: true })
 
-    history.replaceState(
-      null,
-      '',
-      location.pathname + location.search + (map ? mapHash(pick) : '')
-    )
+    if (!map)
+      history.replaceState(
+        null,
+        '',
+        location.pathname + location.search + (mapFirst ? '#list' : '')
+      )
   }
 
   function choose(t: Activity | null) {
@@ -158,14 +195,20 @@ export default function Guide({
 
   useEffect(() => {
     if (!route.map) return
-    const canonical = mapHash(route.pick)
+    const canonical = mapFirst && !route.pick ? '' : mapHash(route.pick)
+    // Leave incoming deep links intact until the first hash read has run.
+    if (!route.ready) return
 
     if (location.hash !== canonical)
-      history.replaceState(history.state, '', canonical)
-  }, [route])
+      history.replaceState(
+        history.state,
+        '',
+        location.pathname + location.search + canonical
+      )
+  }, [route, mapFirst])
 
   if (route.pick && !selected && deferred === query)
-    setRoute({ map: route.map, pick: null })
+    setRoute({ map: route.map, pick: null, ready: true })
 
   function switchMode(map: boolean) {
     if (map === route.map) return
@@ -189,10 +232,11 @@ export default function Guide({
   return (
     <>
       <header>
-        <div className='logo'>
+        <a href='/' className='logo' aria-label='Leonida After Hours home'>
           <i>VI</i>
           <b>GTA VI</b>
-        </div>
+        </a>
+        {navigation}
         <div className='progress'>
           <b aria-live='polite'>
             {done.size} / {activities.length} done
@@ -208,7 +252,7 @@ export default function Guide({
         {hero}
         <nav aria-label='Guide filters'>
           <div className='tabs'>
-            {categories.map((c) => (
+            {choices.categories.map((c) => (
               <button
                 key={c}
                 aria-pressed={category === c}
@@ -240,7 +284,7 @@ export default function Guide({
               onChange={(e) => setCollection(e.target.value)}
               aria-label='Collection'
             >
-              {collections.map((c) => (
+              {choices.collections.map((c) => (
                 <option key={c}>{c}</option>
               ))}
             </select>
@@ -300,12 +344,12 @@ export default function Guide({
         ) : null}
         <span role='status' className='sr'>
           {place ? 'Map location ' + place[0] + '. ' : ''}
-          {place || items.length !== activities.length
+          {place || items.length !== catalog.length
             ? count +
               (count === 1 ? ' match' : ' matches') +
               (route.map ? ' on the map' : '')
             : ''}
-          {listOnly && items.length !== activities.length
+          {listOnly && items.length !== catalog.length
             ? '. ' + listOnly + ' more in List view.'
             : ''}
         </span>
@@ -315,6 +359,7 @@ export default function Guide({
               <Card
                 key={pick.shortId}
                 pick={pick}
+                rank={catalog.indexOf(pick) + 1}
                 listIndex={i < 3 ? i : undefined}
                 expanded={pick === selected}
                 checked={done.has(pick.shortId)}
@@ -336,7 +381,7 @@ export default function Guide({
           <p>
             No matches.{' '}
             <button id='clear' onClick={clear}>
-              Show all {activities.length}
+              Show all {catalog.length}
             </button>
           </p>
         ) : null}

@@ -90,11 +90,12 @@ export function filterPicks(
   category: string,
   collection: string,
   query: string,
-  exclude?: Set<string>
+  exclude?: Set<string>,
+  catalog = activities
 ) {
   const needle = normalize(query)
 
-  return activities.filter((t) => {
+  return catalog.filter((t) => {
     if (
       exclude?.has(t.shortId) ||
       (category !== 'All' && category !== t.cat) ||

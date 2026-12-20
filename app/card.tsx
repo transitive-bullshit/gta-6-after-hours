@@ -13,6 +13,7 @@ export const external = { target: '_blank', rel: 'noopener noreferrer' }
 export const loadMap = () => import('./atlas')
 export const Card = memo(function Card({
   pick: t,
+  rank = t.rank,
   checked,
   toggle,
   preview,
@@ -21,6 +22,7 @@ export const Card = memo(function Card({
   listIndex
 }: {
   pick: Activity
+  rank?: number
   checked: boolean
   toggle: (id: string) => void
   preview: (photo: PhotoPreview) => void
@@ -28,7 +30,7 @@ export const Card = memo(function Card({
   expanded?: boolean
   listIndex?: number
 }) {
-  const best = t.rank <= 5
+  const best = rank <= 5
 
   return (
     <article id={'pick-' + entryKey(t)} className={checked ? 'done' : ''}>
@@ -53,7 +55,7 @@ export const Card = memo(function Card({
           />
           {!close ? (
             <span className={'rank ' + (best ? 'best' : '')}>
-              {String(t.rank).padStart(2, '0')}
+              {String(rank).padStart(2, '0')}
               {best ? ' ★ TOP PICK' : ''}
             </span>
           ) : null}

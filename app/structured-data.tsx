@@ -1,9 +1,11 @@
-import { activities, entryKey } from '../lib/activities'
+import { guidePicks } from './topics'
+import { entryKey } from '../lib/activities'
 import socialImage from '../lib/social-image.json'
 import { author, origin, pages, siteName } from './site'
 
 export function structuredData(page: keyof typeof pages) {
   const { title, description, url } = pages[page]
+  const picks = page === 'about' ? [] : guidePicks(page)
   const website = pages.guide.url + '#website'
   const creator = pages.about.url + '#author'
 
@@ -20,7 +22,12 @@ export function structuredData(page: keyof typeof pages) {
         inLanguage: 'en'
       },
       {
-        '@type': page === 'guide' ? 'CollectionPage' : 'AboutPage',
+        '@type':
+          page === 'about'
+            ? 'AboutPage'
+            : page === 'map'
+              ? 'WebPage'
+              : 'CollectionPage',
         '@id': url + '#webpage',
         url,
         name: title,
@@ -29,19 +36,23 @@ export function structuredData(page: keyof typeof pages) {
         isPartOf: { '@id': website },
         author: { '@id': creator },
         image: origin + socialImage.url,
-        ...(page === 'guide'
+        ...(page !== 'about'
           ? {
               about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' },
-              mainEntity: {
-                '@type': 'ItemList',
-                numberOfItems: activities.length,
-                itemListElement: activities.map((pick) => ({
-                  '@type': 'ListItem',
-                  position: pick.rank,
-                  name: pick.title,
-                  url: pages.guide.url + '#pick-' + entryKey(pick)
-                }))
-              }
+              ...(page === 'map'
+                ? { mainEntity: { '@type': 'Map', name: title } }
+                : {
+                    mainEntity: {
+                      '@type': 'ItemList',
+                      numberOfItems: picks.length,
+                      itemListElement: picks.map((pick, i) => ({
+                        '@type': 'ListItem',
+                        position: i + 1,
+                        name: pick.title,
+                        url: url + '#pick-' + entryKey(pick)
+                      }))
+                    }
+                  })
             }
           : { about: { '@id': website } })
       }

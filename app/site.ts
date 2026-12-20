@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import socialImage from '../lib/social-image.json'
-import { description } from './description'
+import { activities } from '../lib/activities'
+import { topics, topicSlugs, type GuideKey } from './topics'
 
 export const origin = 'https://gta-6-after-hours.transitivebullsh.it'
 export const siteName = 'Leonida After Hours'
@@ -9,8 +10,28 @@ export const author = {
   url: 'https://x.com/transitive_bs'
 }
 
-export const pages = {
-  guide: { url: origin + '/', title: siteName + ' · GTA VI', description },
+type PageInfo = { url: string; title: string; description: string }
+
+const topicPages = Object.fromEntries(
+  topicSlugs.map((slug) => {
+    const { title, description } = topics[slug]
+    return [slug, { title, description, url: origin + '/' + slug }]
+  })
+) as Record<keyof typeof topics, PageInfo>
+
+export const pages: Record<GuideKey | 'about', PageInfo> = {
+  ...topicPages,
+  guide: {
+    url: origin + '/',
+    title:
+      'GTA 6: What to Do After the Main Story | ' +
+      activities.length +
+      ' Ranked Picks',
+    description:
+      'Finished GTA 6? Find ' +
+      activities.length +
+      ' of the best side quests, easter eggs and activities in Leonida, with an interactive map, spoiler-light directions and a personal checklist.'
+  },
   about: {
     url: origin + '/about',
     title: 'About & credits · ' + siteName,

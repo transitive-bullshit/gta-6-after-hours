@@ -16,7 +16,7 @@ export default function About() {
           <i>VI</i>
           <b>Leonida After Hours</b>
         </Link>
-        <Link href='/#map'>Map</Link>
+        <Link href='/map'>Map</Link>
       </header>
       <main className='about'>
         <h1 className={titleFont.className}>

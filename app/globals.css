@@ -1157,3 +1157,115 @@ details:not([open]) > summary:after {
   overflow: hidden;
   clip-path: inset(50%);
 }
+
+header a.logo,
+.guideLinks a {
+  color: inherit;
+  text-decoration: none;
+}
+.guideLinks {
+  font-weight: 650;
+  font-size: 14px;
+}
+.wideLinks {
+  display: flex;
+  gap: clamp(16px, 2.1vw, 32px);
+}
+.guideLinks a,
+.guideLinks button {
+  display: block;
+  padding-block: 12px;
+}
+.guideLinks a:is(:hover, [aria-current]) {
+  color: #a82646;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+.guideLinks button {
+  display: none;
+}
+#guideMenu {
+  inset: 56px 0 auto;
+  width: min(92%, 340px);
+  background: #faf6eb;
+  border: 1px solid #afa99f;
+  border-radius: 12px;
+  color: inherit;
+  padding: 6px 20px;
+  box-shadow: 0 10px 40px #231e3626;
+}
+.topicHero h1 {
+  font-size: min(6.6vw, 86px);
+}
+.guideNotes {
+  margin-top: 48px;
+  border-top: 1px solid #afa99f;
+  padding-top: 24px;
+}
+.guideNotes p,
+.guideNotes ul {
+  max-width: 70ch;
+  color: #514a55;
+  line-height: 1.6;
+}
+.guideNotes p + p {
+  margin-top: 12px;
+}
+.guideNotes details {
+  border-top: 1px solid #ded9d0;
+}
+.guideNotes details:first-of-type {
+  margin-top: 20px;
+}
+.guideNotes summary {
+  font-size: 16px;
+  padding: 10px 0;
+}
+.guideNotes details p {
+  margin: 0 0 16px;
+}
+.guideNotes li {
+  margin-block: 8px;
+}
+@media (max-width: 960px) {
+  .wideLinks {
+    display: none;
+  }
+  .guideLinks button {
+    display: block;
+  }
+}
+@media (max-width: 680px) {
+  .topicHero h1 {
+    font-size: 10.2vw;
+  }
+}
+@media (max-width: 355px) {
+  header:has(.guideLinks) .logo b {
+    display: none;
+  }
+}
+::view-transition-old(root) {
+  display: none;
+}
+::view-transition-new(root) {
+  animation: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-new(.guide-title) {
+    animation: guide-enter 160ms ease-out;
+  }
+  @keyframes guide-enter {
+    from {
+      opacity: 0.45;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation: none !important;
+  }
+}
