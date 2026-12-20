@@ -1,17 +1,21 @@
-import { description } from './description'
+import { author, origin, siteName } from './site'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import 'leaflet/dist/leaflet.css'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Leonida After Hours · GTA VI',
-  description
+  metadataBase: new URL(origin),
+  applicationName: siteName,
+  authors: [author]
 }
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
     <html lang='en'>
+      <head>
+        <link rel='describedby' href='/llms.txt' />
+      </head>
       <body>{children}</body>
     </html>
   )

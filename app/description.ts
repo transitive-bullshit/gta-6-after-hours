@@ -1,2 +1,2 @@
 export const description =
-  "All of GTA 6's best side quests that are worth checking out after you've finished the main story."
+  'All the best GTA 6 side quests, easter eggs, and activities to check out after you finish the main story.'

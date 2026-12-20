@@ -1,3 +1,4 @@
+import { activityIcon } from './activity-icon'
 import L from 'leaflet'
 import { mappedActivities } from '../lib/activities'
 import { landmarkIcon } from './landmark-icon'
@@ -79,18 +80,6 @@ function createNames(world: AtlasMap, layer: HTMLElement) {
       } else individual.push({ node, x, y })
     })
 
-    for (const { node, x, y } of individual) {
-      const flip = rects.some(
-        ([left, top, right, bottom]) =>
-          x + 49 > left && x - 49 < right && y > top && y - 45 < bottom
-      )
-
-      node.classList.toggle('below', flip)
-      rects.push([x - 49, flip ? y : y - 45, x + 49, flip ? y + 45 : y])
-    }
-
-    if (layer.hidden) return
-
     rects.push([0, 0, 58, 102]) // Keep names clear of the zoom controls.
     const detail = zoomDetail(z, world.overviewZoom)
 
@@ -103,6 +92,63 @@ function createNames(world: AtlasMap, layer: HTMLElement) {
         legend.offsetLeft + legend.offsetWidth + 4,
         h
       ])
+    }
+
+    // Reserve the icons first. Try each caption above, below and on either side.
+    const captions = individual.map(({ node, x, y }) => {
+      const caption = node.querySelector<HTMLElement>('.dot span')!
+      const selected = !!node.querySelector('.chosen')
+      const radius = selected ? 23 : 18
+      rects.push([x - radius, y - radius, x + radius, y + radius])
+
+      return {
+        node,
+        x,
+        y,
+        selected,
+        radius,
+        rx: caption.offsetWidth / 2 + 3,
+        ry: caption.offsetHeight / 2 + 3
+      }
+    })
+
+    captions.sort((a, b) => Number(b.selected) - Number(a.selected))
+
+    for (const { node, x, y, rx, ry, radius } of captions) {
+      const offsets = [
+        [0, -radius - ry],
+        [0, radius + ry],
+        [radius + rx, 0],
+        [-radius - rx, 0]
+      ] as const
+
+      const offset =
+        x >= 0 &&
+        x <= w &&
+        y >= 0 &&
+        y <= h &&
+        offsets.find(([dx, dy]) => {
+          const cx = x + dx,
+            cy = y + dy
+
+          return (
+            cx >= rx &&
+            cx <= w - rx &&
+            cy >= ry &&
+            cy <= h - ry &&
+            !rects.some(
+              ([l, t, r, b]) =>
+                cx + rx > l && cx - rx < r && cy + ry > t && cy - ry < b
+            )
+          )
+        })
+
+      node.classList.toggle('compact', !offset)
+      if (!offset) continue
+      const [dx, dy] = offset
+      node.style.setProperty('--caption-x', dx + 'px')
+      node.style.setProperty('--caption-y', dy + 'px')
+      rects.push([x + dx - rx, y + dy - ry, x + dx + rx, y + dy + ry])
     }
 
     const candidates = entries.filter(
@@ -201,12 +247,13 @@ function iconFor(t: Activity, done: boolean, selected: boolean) {
     selected ? 'chosen' : ''
   ].join(' ')
 
-  el.textContent = t.shortTitle
+  const caption = document.createElement('span')
+  caption.textContent = t.shortTitle
+  el.append(activityIcon(t, done), caption)
 
   return L.divIcon({
     className: 'activityPin',
-    iconSize: [94, 42],
-    iconAnchor: [47, 42],
+    iconSize: [40, 40],
     html: el
   })
 }
@@ -305,7 +352,8 @@ class AtlasMap extends L.Map {
 export function createAtlas(
   container: HTMLElement,
   names: HTMLElement,
-  select: (item: Activity | null) => void
+  select: (item: Activity | null) => void,
+  setCanReset: (enabled: boolean) => void
 ) {
   let frame = overviewFrame(container.clientWidth, container.clientHeight)
 
@@ -342,7 +390,7 @@ export function createAtlas(
     iconCreateFunction: (c) =>
       L.divIcon({
         className: 'groupPin',
-        iconSize: [38, 38],
+        iconSize: [44, 44],
         html: '<span class=bubble>' + c.getChildCount() + '</span>'
       })
   }).addTo(world)
@@ -358,7 +406,21 @@ export function createAtlas(
     { pin: L.Marker; checked: boolean; chosen: boolean }
   >()
 
+  // Leaflet may constrain the requested center to maxBounds. Compare with
+  // the actual fitted view until the map size or the results change.
+  let fitted: { center: L.LatLng; zoom: number } | undefined
+
   function refresh() {
+    const target = fitted ?? resetView()
+
+    const moved =
+      target &&
+      (Math.abs(world.getZoom() - target.zoom) > 1e-6 ||
+        world
+          .latLngToContainerPoint(target.center)
+          .distanceTo(world.getSize().divideBy(2)) > 1)
+
+    setCanReset(Boolean(selected || moved))
     draw(place?.[0] ?? '', true)
   }
 
@@ -396,6 +458,7 @@ export function createAtlas(
 
     const next = overviewFrame(width, height)
     const atOverview = world.getZoom() <= frame.zoom + 0.001
+    if (!world.getSize().equals(L.point(width, height))) fitted = undefined
     world.invalidateSize({ animate: false })
     if (next.zoom === frame.zoom && next.center[0] === frame.center[0]) return
     wheel.stop()
@@ -414,33 +477,59 @@ export function createAtlas(
     document.getElementById('views')?.scrollIntoView({ block: 'start' })
   }
 
-  function fit() {
+  const paddingTopLeft = L.point(111, 66)
+  const paddingBottomRight = L.point(62, 76)
+
+  function resetView() {
     if (
       place?.[1] === 'state' ||
       (!place && visible.length === mappedActivities.length)
     )
-      showOverview()
-    else if (place) {
+      return frame
+
+    if (place) {
       const [, kind, lat, lng] = place
 
-      world.setView(
-        [lat, lng],
+      const zoom =
         kind === 'story'
           ? maxTileLevel
           : kind === 'county'
             ? 3
             : kind === 'city' || kind === 'town'
               ? 4
-              : 5,
-        { animate: false }
-      )
-    } else if (visible.length)
-      world.fitBounds(visible.map(point), {
-        paddingTopLeft: [111, 66],
-        paddingBottomRight: [62, 76],
-        maxZoom: 7,
-        animate: false
-      })
+              : 5
+
+      return { center: L.latLng(lat, lng), zoom }
+    }
+
+    if (!visible.length) return null
+
+    // In CRS.Simple the projected midpoint is the bounds center. Offset it
+    // for the same asymmetric padding used when opening a cluster.
+    const bounds = L.latLngBounds(visible.map(point))
+
+    const zoom = Math.min(
+      7,
+      world.getBoundsZoom(bounds, false, paddingTopLeft.add(paddingBottomRight))
+    )
+
+    if (zoom <= frame.zoom + 1e-6) return frame
+    const offset = paddingBottomRight.subtract(paddingTopLeft).divideBy(2)
+
+    const center = world.unproject(
+      world.project(bounds.getCenter(), zoom).add(offset),
+      zoom
+    )
+
+    return { center, zoom }
+  }
+
+  function fit() {
+    const target = resetView()
+    if (!target) return
+    world.setView(target.center, target.zoom, { animate: false })
+    fitted = { center: world.getCenter(), zoom: world.getZoom() }
+    refresh()
   }
 
   let pendingFit: (() => void) | undefined
@@ -468,8 +557,8 @@ export function createAtlas(
       const before = Math.round(world.getZoom())
 
       world.fitBounds(bounds, {
-        paddingTopLeft: [111, 66],
-        paddingBottomRight: [62, 76],
+        paddingTopLeft,
+        paddingBottomRight,
         maxZoom: 7,
         animate: false
       })
@@ -499,6 +588,8 @@ export function createAtlas(
       const selectionChanged = selected !== current
       selected = current
       visible = items
+
+      if (changed || placeChanged) fitted = undefined
 
       if (changed || selectionChanged || placeChanged) {
         wheel.stop()

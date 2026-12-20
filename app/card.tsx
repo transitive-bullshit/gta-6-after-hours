@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import { ResultImage, type PhotoPreview } from './result-image'
 import { memo, type CSSProperties } from 'react'
 import { entryKey, mapHash, type Activity } from '../lib/activities'
 
@@ -18,15 +18,15 @@ export const Card = memo(function Card({
   preview,
   close,
   expanded = false,
-  priority = false
+  listIndex
 }: {
   pick: Activity
   checked: boolean
   toggle: (id: string) => void
-  preview: (t: Activity) => void
+  preview: (photo: PhotoPreview) => void
   close?: () => void
   expanded?: boolean
-  priority?: boolean
+  listIndex?: number
 }) {
   const best = t.rank <= 5
 
@@ -35,21 +35,21 @@ export const Card = memo(function Card({
       <div className='cardIntro'>
         <button
           className='photo'
-          onClick={() => preview(t)}
+          onClick={(event) => {
+            const image = event.currentTarget.querySelector('img')
+
+            preview({
+              pick: t,
+              thumbnail: image?.naturalWidth ? image.currentSrc : ''
+            })
+          }}
           style={{ '--zoom': t.zoom } as CSSProperties}
           aria-label={'Enlarge image of ' + t.title}
         >
-          <Image
-            src={t.img}
-            alt={t.title}
-            fill
-            quality={82}
-            sizes={
-              close
-                ? '(max-width: 899px) 92vw, 410px'
-                : '(max-width: 680px) 92vw, (max-width: 990px) 45vw, (max-width: 1304px) 30vw, 386px'
-            }
-            preload={priority}
+          <ResultImage
+            pick={t}
+            mode={close ? 'map' : 'list'}
+            index={listIndex}
           />
           {!close ? (
             <span className={'rank ' + (best ? 'best' : '')}>

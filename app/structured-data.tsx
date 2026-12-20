@@ -1,0 +1,61 @@
+import { activities, entryKey } from '../lib/activities'
+import socialImage from '../lib/social-image.json'
+import { author, origin, pages, siteName } from './site'
+
+export function structuredData(page: keyof typeof pages) {
+  const { title, description, url } = pages[page]
+  const website = pages.guide.url + '#website'
+  const creator = pages.about.url + '#author'
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'Person', '@id': creator, ...author },
+      {
+        '@type': 'WebSite',
+        '@id': website,
+        name: siteName,
+        url: pages.guide.url,
+        author: { '@id': creator },
+        inLanguage: 'en'
+      },
+      {
+        '@type': page === 'guide' ? 'CollectionPage' : 'AboutPage',
+        '@id': url + '#webpage',
+        url,
+        name: title,
+        description,
+        inLanguage: 'en',
+        isPartOf: { '@id': website },
+        author: { '@id': creator },
+        image: origin + socialImage.url,
+        ...(page === 'guide'
+          ? {
+              about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' },
+              mainEntity: {
+                '@type': 'ItemList',
+                numberOfItems: activities.length,
+                itemListElement: activities.map((pick) => ({
+                  '@type': 'ListItem',
+                  position: pick.rank,
+                  name: pick.title,
+                  url: pages.guide.url + '#pick-' + entryKey(pick)
+                }))
+              }
+            }
+          : { about: { '@id': website } })
+      }
+    ]
+  }
+}
+
+export function StructuredData({ page }: { page: keyof typeof pages }) {
+  return (
+    <script
+      type='application/ld+json'
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(structuredData(page)).replace(/</g, '\\u003c')
+      }}
+    />
+  )
+}

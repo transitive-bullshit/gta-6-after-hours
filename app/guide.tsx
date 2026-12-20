@@ -1,7 +1,7 @@
 'use client'
 import { findPlace } from '../lib/places'
 import dynamic from 'next/dynamic'
-import Image from 'next/image'
+import { LightboxImage, type PhotoPreview } from './result-image'
 import {
   useCallback,
   useDeferredValue,
@@ -62,7 +62,7 @@ export default function Guide({
   const [hide, setHide] = useState(false)
   const [done, setDone] = useState(() => new Set<string>())
   const [failed, setFailed] = useState(false)
-  const [photo, preview] = useState<Activity | null>(null)
+  const [photo, preview] = useState<PhotoPreview | null>(null)
 
   const [route, setRoute] = useState<{ map: boolean; pick: Activity | null }>({
     map: false,
@@ -290,7 +290,6 @@ export default function Guide({
                   toggle={toggle}
                   preview={preview}
                   close={() => choose(null)}
-                  priority
                 />
               ) : null}
             </Atlas>
@@ -316,7 +315,7 @@ export default function Guide({
               <Card
                 key={pick.shortId}
                 pick={pick}
-                priority={i < 3}
+                listIndex={i < 3 ? i : undefined}
                 expanded={pick === selected}
                 checked={done.has(pick.shortId)}
                 toggle={toggle}
@@ -353,18 +352,9 @@ export default function Guide({
       >
         {photo ? (
           <>
-            <div className='preview'>
-              <Image
-                src={photo.img}
-                alt={photo.title}
-                sizes='94vw'
-                fill
-                quality={90}
-                loading='eager'
-              />
-            </div>
+            <LightboxImage key={photo.pick.img} {...photo} />
             <div>
-              <span>{photo.title}</span>
+              <span>{photo.pick.title}</span>
               <button aria-label='Close image'>×</button>
             </div>
           </>

@@ -1,7 +1,6 @@
 'use client'
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import type { MappedActivity as Activity } from '../lib/activities'
-import { findPlace } from '../lib/places'
 import { createAtlas } from './atlas-map'
 
 interface Props {
@@ -26,7 +25,7 @@ export default function Atlas({
   const panel = useRef<HTMLDivElement>(null)
   const atlas = useRef<ReturnType<typeof createAtlas> | null>(null)
   const choose = useRef(onSelect)
-  const [labels, setLabels] = useState(true)
+  const [canReset, setCanReset] = useState(false)
 
   useLayoutEffect(() => {
     choose.current = onSelect
@@ -35,8 +34,11 @@ export default function Atlas({
   useLayoutEffect(() => {
     if (!container.current || !names.current) return
 
-    const map = createAtlas(container.current, names.current, (t) =>
-      choose.current(t)
+    const map = createAtlas(
+      container.current,
+      names.current,
+      (t) => choose.current(t),
+      setCanReset
     )
 
     atlas.current = map
@@ -49,7 +51,7 @@ export default function Atlas({
 
   useLayoutEffect(() => {
     atlas.current?.update(items, selected, done, query)
-  }, [items, selected, done, labels, query])
+  }, [items, selected, done, query])
 
   useLayoutEffect(() => {
     if (panel.current) panel.current.scrollTop = 0
@@ -58,15 +60,12 @@ export default function Atlas({
   return (
     <>
       <div className='maptools'>
-        <button id='fit' onClick={() => atlas.current?.fitPins()}>
-          Reset
-        </button>
         <button
-          id='labels'
-          aria-pressed={labels}
-          onClick={() => setLabels((value) => !value)}
+          id='fit'
+          disabled={!canReset}
+          onClick={() => atlas.current?.fitPins()}
         >
-          Names
+          Reset
         </button>
       </div>
       <section
@@ -82,13 +81,7 @@ export default function Atlas({
             aria-label='Interactive map of Leonida'
             tabIndex={0}
           />
-          <div
-            ref={names}
-            id='names'
-            aria-hidden='true'
-            data-muted={!labels}
-            hidden={!labels && !findPlace(query)}
-          />
+          <div ref={names} id='names' aria-hidden='true' />
           <div className='legend'>
             <span>Group</span>
             <span>Activity</span>

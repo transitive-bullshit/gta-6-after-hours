@@ -1,13 +1,16 @@
+import { pageMetadata } from '../site'
+import { StructuredData } from '../structured-data'
 import Link from 'next/link'
 import { activities } from '../../lib/activities'
 import { titleFont } from '../title-font'
 import './about.css'
 
-export const metadata = { title: 'About & credits · Leonida After Hours' }
+export const metadata = pageMetadata('about')
 
 export default function About() {
   return (
     <>
+      <StructuredData page='about' />
       <header>
         <Link href='/' className='logo'>
           <i>VI</i>
@@ -22,6 +25,24 @@ export default function About() {
         <p>
           Leonida After Hours is an unofficial guide to {activities.length}{' '}
           things to do after the GTA VI credits roll. Compiled in December 2026.
+        </p>
+        <p>
+          Created by{' '}
+          <a
+            href='https://x.com/transitive_bs'
+            target='_blank'
+            rel='noopener noreferrer'
+          >
+            Travis Fischer
+          </a>{' '}
+          ·{' '}
+          <a
+            href='https://github.com/transitive-bullshit/gta-6-after-hours'
+            target='_blank'
+            rel='noopener noreferrer'
+          >
+            GitHub repository
+          </a>
         </p>
         <section>
           <h2>Map</h2>
