@@ -177,3 +177,28 @@ it('finds each S-tier mission under its questline without duplicating progress',
     }
   }
 })
+
+it('indexes related keywords for every activity', () => {
+  for (const pick of activities) {
+    expect(pick.tags.trim()).not.toBe('')
+    expect(filterPicks('All', 'All picks', pick.tags)).toContain(pick)
+  }
+})
+
+it.each([
+  ['UFO', 'f08176'],
+  ['aliens', 'f08176'],
+  ['flying saucer', 'f08176'],
+  ['The Starlet Motel lights', 'f08176'],
+  ['giant squid', '74cab0'],
+  ['time travel', '79e686'],
+  ['Sasquatch', '4c2559']
+])('finds the right activity when searching for %s', (query, id) => {
+  expect(filterPicks('All', 'All picks', query)[0]?.shortId).toBe(id)
+})
+
+it('keeps old motel links pointing at the UFO marker', () => {
+  const pick = readRoute('#map/motel-lights-f08176').pick
+  expect(pick?.shortTitle).toContain('UFO')
+  expect(mapHash(pick)).toBe('#map/ufo-abduction-f08176')
+})

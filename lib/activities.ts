@@ -18,7 +18,7 @@ export interface Activity {
   credit: string
   img: string
   zoom: number
-  tags?: string
+  tags: string
   collectible?: boolean
   sTier?: boolean
   trip?: boolean

@@ -92,11 +92,11 @@ export const topics = {
     heading: ['GTA 6 Random', 'Encounters'],
     title: 'GTA 6 Random Encounters | Where and When to Find Them',
     description:
-      'Find GTA 6 chance events, including the Starlet Motel lights and the growling van. Check locations, time windows and clues before heading out.',
+      'Find GTA 6 chance events, including the Starlet Motel UFO abduction and the growling van. Check locations, time windows and clues before heading out.',
     intro:
       'These encounters can be easy to drive past. A pin gives you a place to look, but the time of day and who’s riding with you can matter.',
     advice: 'If the road is empty',
-    tip: 'For the Starlet Motel lights, drive solo on the dirt roads northwest of the motel between 2 and 4 AM. Try another night if the car doesn’t appear. For the stranded van, check Bushwack Road first, then the area south of Maroon Key.',
+    tip: 'For the Starlet Motel UFO abduction, drive solo on the dirt roads northwest of the motel between 2 and 4 AM. Try another night if the car doesn’t appear. For the stranded van, check Bushwack Road first, then the area south of Maroon Key.',
     ids: activities.filter((t) => t.chance).map((t) => t.shortId)
   },
   map: {

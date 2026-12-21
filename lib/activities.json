@@ -27,7 +27,7 @@
     "zoom": 1,
     "chaos": true,
     "hintTitle": "Reveal the three codes",
-    "tags": "underground bunker tank president Russo Ridgway free tank",
+    "tags": "underground bunker tank president Russo Ridgway free tank secret military base armored vehicle keypad combination safe codes",
     "rank": 1,
     "pin": {
       "x": 500.9,
@@ -59,7 +59,7 @@
     "zoom": 1,
     "img": "/images/196a55d00feb012e5afa.jpg",
     "trip": true,
-    "tags": "shrooms trippy psychedelic drugs Defeat Satan Circles of Hell",
+    "tags": "shrooms trippy psychedelic drugs Defeat Satan Circles of Hell devil demon satanists metalheads hell ritual DOOM boss fight",
     "rank": 2,
     "pin": {
       "x": 313.96875,
@@ -100,14 +100,14 @@
     "shortId": "238665",
     "shortTitle": "Missing tourists",
     "sTier": true,
-    "tags": "Missing Persons"
+    "tags": "Missing Persons disappearances missing people posters cold case detective Alvan West"
   },
   {
     "title": "Hyde Island’s Saw-style kidnapping",
     "area": "Moreau River",
     "why": "You wake up in a shipping container. A stranger on a TV gives a little speech about natural selection. Then the door opens and you’re the prey.",
     "start": "Go solo as Jason or Lucia. Take a boat from the Moreau River docks south of Hyde Island, land by the gate and explore on foot. You can also get here by helping a woman load a couch into a truck in Vice City. If you die, return by boat to retry. Check for the hunter’s Island Poacher FF-50 rifle before you leave.",
-    "tags": "evolution manhunt Jigsaw kidnapped sofa lady Hyde Island hunt Manhunt (Hyde Island) Manhunt on Hyde Island",
+    "tags": "evolution manhunt Jigsaw kidnapped sofa lady Hyde Island hunt Manhunt (Hyde Island) Manhunt on Hyde Island Saw movie human hunting explosive collar survival game sniper rifle",
     "chance": true,
     "links": [
       [
@@ -166,10 +166,11 @@
       "kind": "Start"
     },
     "shortId": "bbd4bd",
-    "shortTitle": "Dodos Rising"
+    "shortTitle": "Dodos Rising",
+    "tags": "Dodo Rise Noah animal rights activists monkeys chimpanzee rescue Bring Out the Chimp"
   },
   {
-    "title": "UFO abduction by the Starlet Motel",
+    "title": "The Starlet Motel UFO abduction",
     "area": "Port Gellhorn",
     "why": "Stopping for a stranded car kicks off an alien mystery. The best part comes later, when your dreams start giving you puzzles.",
     "start": "Go solo around 2–4 AM. Drive the dirt roads northwest of the Starlet Motel, east of town. Check the car with flashing lights. If it’s quiet, try another night. After the encounter, sleep at a safehouse.",
@@ -196,8 +197,8 @@
       "kind": "Search area"
     },
     "shortId": "f08176",
-    "shortTitle": "Motel lights",
-    "tags": "The Starlet Motel lights alien encounter",
+    "shortTitle": "UFO abduction",
+    "tags": "The Starlet Motel lights alien encounter aliens alien abduction flying saucer UFO sighting UFOs spaceship extraterrestrial close encounter strange lights UFO abduction by the Starlet Motel",
     "sTier": true
   },
   {
@@ -206,7 +207,7 @@
     "area": "Hamlet",
     "why": "Somebody built a wrestling ring in the backyard, complete with bleachers and a man called The Gentrifier who takes his finishing move very seriously. Win and you can take his mask.",
     "start": "On Grisette Avenue just east of Boone Speedway, walk around the east side of the white and green house. Save before you knock on the trailer left of the ring. Keep knocking until The Gentrifier answers. After the fight, go inside and pick up the luchador mask from the table at the far end. It’s easy to walk away without it.",
-    "tags": "backyard wrestling lucha libre luchadore face masks costume",
+    "tags": "backyard wrestling lucha libre luchadore face masks costume wrestler luchador masked fighter wrestling ring backyard fight",
     "links": [
       [
         "VICE",
@@ -259,7 +260,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "trip": true,
-    "tags": " shrooms trippy psychedelic drugs",
+    "tags": "shrooms trippy psychedelic drugs mind control brainwash time loop ringing telephone secret bunker experiment",
     "rank": 8,
     "pin": {
       "x": 333.5625,
@@ -304,7 +305,7 @@
     "zoom": 1,
     "chaos": true,
     "hintTitle": "Try the bunker escape",
-    "tags": "6 stars 6-star wanted level six star police chase Rhino",
+    "tags": "6 stars 6-star wanted level six star police chase Rhino maximum wanted level military base army tank cops rampage",
     "rank": 9,
     "pin": {
       "x": 286.2,
@@ -359,7 +360,7 @@
     "shortTitle": "Thrillbillies",
     "hintTitle": "Unlock Mall Rats and The Impaler",
     "hint": "Wait for Billy’s next call, then go solo behind the Malibu in Ocean Beach for Mall Rats. Afterward, give Billy a few days to call again. Reply to Wyman’s text to mark The Impaler at the Ambrosia police impound. Look for the black-and-white cruiser at the back. A few days later, Billy texts you about Hometown Heroes back at the mud club.",
-    "tags": "Mall Rats The Impaler Hometown Heroes Billy’s Thrillbillies",
+    "tags": "Mall Rats The Impaler Hometown Heroes Billy’s Thrillbillies dirt bikes motocross mud racing mall heist jewelry robbery biker gang",
     "sTier": true
   },
   {
@@ -394,7 +395,7 @@
     "zoom": 1,
     "img": "/images/161073b8eaf5f4f7018a.jpg",
     "trip": true,
-    "tags": "frog croaked bigfoot flies shrooms trippy psychedelic drugs Help Kirk Find Mr. Mangrove",
+    "tags": "frog croaked bigfoot flies shrooms trippy psychedelic drugs Help Kirk Find Mr. Mangrove sasquatch swamp monster cryptid big foot drone hunt tree carvings",
     "rank": 11,
     "pin": {
       "x": 430.8,
@@ -434,7 +435,8 @@
       "kind": "Search area"
     },
     "shortId": "0bbc72",
-    "shortTitle": "Ghost cat"
+    "shortTitle": "Ghost cat",
+    "tags": "haunted kitten black cat missing pet lost cat paranormal candle"
   },
   {
     "title": "No Paws Clause",
@@ -444,7 +446,7 @@
     "cat": "Comedy",
     "why": "A fox in trouble needs a getaway driver. Give Chase a ride and you’ll have to decide how much a very furry submachine gun is worth to you.",
     "start": "After 9 PM, look for police surrounding a man in a fox suit. Try southwest of Bayside Apartments or northeast of Vice Vinyl. Offer him a ride as soon as you approach. Wait too long and you can lose the mission for good.",
-    "tags": "Furry Police Raid Chase Apex Furry DW-9",
+    "tags": "Furry Police Raid Chase Apex Furry DW-9 furries fox costume animal suit secret weapon unique SMG getaway driver",
     "video": "rnohbcd7uz8",
     "links": [
       [
@@ -474,7 +476,7 @@
     "chaos": true,
     "why": "A lifted pickup in stars and stripes with a winch and a ridiculous amount of muscle. Upgrade it to 7.5 strength, then see how far you can drag an ATM off-road.",
     "start": "Look for June Warehouse near US-9 and Glenwood Avenue in southern Port Gellhorn. Slip through the gap in the east fence and check along the warehouse wall. Watch for guards. If the truck is missing, come back later. Take it to Moses and register it for $5,550 before you start wrenching.",
-    "tags": "cars vehicle truck Vapid 4x4 towing offroad customization",
+    "tags": "cars vehicle truck Vapid 4x4 towing offroad customization pickup truck tow truck off-road muscle truck custom vehicles",
     "links": [
       [
         "GTA Base",
@@ -524,7 +526,7 @@
     "zoom": 1,
     "img": "/images/ab4ef0107c98292797e6.jpg",
     "trip": true,
-    "tags": " shrooms trippy psychedelic drugs",
+    "tags": "shrooms trippy psychedelic drugs magic mushrooms hallucinations impossible warehouse puzzle permanent stamina boost",
     "rank": 15,
     "pin": {
       "x": 467.5625,
@@ -572,7 +574,7 @@
     },
     "shortId": "21210c",
     "shortTitle": "Stunt show",
-    "tags": "The Unknown Stuntman The Audacity AudaCity Stunts Quit Your Job, Sell Your House"
+    "tags": "The Unknown Stuntman The Audacity AudaCity Stunts Quit Your Job, Sell Your House stuntman jumps motorcycle stunts crypto scam DacityCoin launch party"
   },
   {
     "title": "The crab lab",
@@ -603,7 +605,8 @@
       "kind": "Start"
     },
     "shortId": "8e5731",
-    "shortTitle": "Crab lab"
+    "shortTitle": "Crab lab",
+    "tags": "giant crab mutant crustacean monster laboratory horror jump scare"
   },
   {
     "title": "Kyle’s crop-dusting job",
@@ -643,7 +646,8 @@
     "shortTitle": "Crop dusting",
     "sTier": true,
     "hintTitle": "Continue Kyle’s story",
-    "hint": "After Check Out McKittrick Farm, give Kyle about a day to text you. For Collect Chemicals for Kyle, talk to the woman at the gate and inspect the van. His call for Buddy? can take weeks in game."
+    "hint": "After Check Out McKittrick Farm, give Kyle about a day to text you. For Collect Chemicals for Kyle, talk to the woman at the gate and inspect the van. His call for Buddy? can take weeks in game.",
+    "tags": "crop duster cropdusting farmer strawberries plane flying missions Buddy"
   },
   {
     "title": "Try the cheat codes",
@@ -673,7 +677,7 @@
       }
     ],
     "hint": "These four unlock when you finish the story. Some other codes require extra challenges. Check Progress → Cheats to see what’s still locked and how to unlock it.",
-    "tags": "cheat codes money cash 250k $250000 D-pad Xbox PS5",
+    "tags": "cheat codes money cash 250k $250000 D-pad Xbox PS5 unlimited money money cheat phone cheats button combinations controller PlayStation",
     "links": [
       ["PowerPyx", "https://www.powerpyx.com/gta-6-all-cheats/"],
       ["Money guide", "https://gta6land.com/en/guides/gta-6-money-cheat"]
@@ -717,7 +721,8 @@
       "kind": "Start"
     },
     "shortId": "79e686",
-    "shortTitle": "Old Vice City"
+    "shortTitle": "Old Vice City",
+    "tags": "time travel portal GTA Vice City 2002 retro nightclub switch locations nostalgia"
   },
   {
     "title": "Yago’s street races",
@@ -727,7 +732,7 @@
     "cat": "Action",
     "why": "Your first opponent becomes your student. By the time he challenges you on the freeway, you might regret teaching him so well.",
     "start": "As Jason, check Manuel’s group chat after Dealer’s Choice. Go to the Hit ’N’ Run VC meet in Salton and rent a car. Finish Bumper to Bumper, then give Yago a few in-game days to text. Ask Santiago for Freeway Run when the invitation arrives.",
-    "tags": "Join a Street Race Mentor Yago Race Against Yago Brother to Brother Back Up Yago",
+    "tags": "Join a Street Race Mentor Yago Race Against Yago Brother to Brother Back Up Yago street racing freeway race car meet racing missions Hit N Run",
     "video": "AR1DusbxiM8",
     "links": [
       [
@@ -780,7 +785,8 @@
       "kind": "Start"
     },
     "shortId": "1208ec",
-    "shortTitle": "Lighthouse"
+    "shortTitle": "Lighthouse",
+    "tags": "haunted lighthouse ghost couple spirits ship wreck photo mystery"
   },
   {
     "title": "The Rainbow Rolex heist",
@@ -788,7 +794,7 @@
     "area": "Casanova Island",
     "why": "Walk past a driveway full of luxury cars for something small enough to slip on Jason’s wrist. The Crowex Octane “Kaleidoscope” has a gold case and a whole rainbow of sapphires around the dial.",
     "start": "Head to the villa on the north side of Casanova Island. Follow the passage beside the driveway to the rear glass door. Go upstairs, take the bedroom on the left and check the bedside table. Look under Watches in Jason’s wardrobe to put it on.",
-    "tags": "jewelry jewellery Daytona luxury watches",
+    "tags": "jewelry jewellery Daytona luxury watches luxury watch rare wristwatch diamond watch rainbow Daytona jewelry store robbery",
     "links": [
       [
         "Beebom",
@@ -850,7 +856,8 @@
       "kind": "Search area"
     },
     "shortId": "c2749d",
-    "shortTitle": "Tootsie"
+    "shortTitle": "Tootsie",
+    "tags": "missing cow lost cow cattle livestock farmer animal rescue"
   },
   {
     "title": "Check into the Marbelle",
@@ -885,7 +892,8 @@
       "kind": "Start"
     },
     "shortId": "b86540",
-    "shortTitle": "Marbelle"
+    "shortTitle": "Marbelle",
+    "tags": "haunted hotel Silent Hill horror safe combination hotel code ghosts"
   },
   {
     "title": "Drain Kalaga Reservoir",
@@ -916,7 +924,8 @@
     },
     "collectible": true,
     "shortId": "fd00e0",
-    "shortTitle": "Drain Kalaga"
+    "shortTitle": "Drain Kalaga",
+    "tags": "drain the lake floodgates underwater secrets meteor space rock rare gun"
   },
   {
     "title": "Pull off a manure heist",
@@ -946,7 +955,8 @@
       "kind": "Search area"
     },
     "shortId": "35c3ef",
-    "shortTitle": "Manure heist"
+    "shortTitle": "Manure heist",
+    "tags": "poop tractor fertilizer spreader jewelry robbery farm equipment prank"
   },
   {
     "title": "Get rescued by Cool Dog",
@@ -980,7 +990,8 @@
       "kind": "Search area"
     },
     "shortId": "e909f3",
-    "shortTitle": "Cool Dog"
+    "shortTitle": "Cool Dog",
+    "tags": "dog rescue swimming drowning ocean sunglasses stranded at sea"
   },
   {
     "title": "Take the Drifter Elegy sideways",
@@ -988,7 +999,7 @@
     "area": "Port Gellhorn",
     "why": "This single-seat take on a ’90s Skyline has a special drift chassis. Try linking two corners in one long slide before taking it into Vice City.",
     "start": "Walk behind the buildings at Gellhorn International Raceway. Find the pair of yellow garage doors and open the left one. Take the Annis Drifter Elegy for a spin in the lot, then head to Moses with $14,250 to register it and unlock customization.",
-    "tags": "cars vehicle Nissan Skyline GT-R racing drift tuning",
+    "tags": "cars vehicle Nissan Skyline GT-R racing drift tuning drift car drifting drift build sports car GTR street racing",
     "links": [
       ["GTA Base", "https://www.gtabase.com/gta-6/vehicles/drifter-elegy"],
       [
@@ -1025,7 +1036,7 @@
     "cat": "Action",
     "why": "Seven drops in a seaplane before 2 PM, or a firefight at a rural airstrip before the evening run? Pete lets you pick the order.",
     "start": "Finish Backseat Pilot as Jason and wait for Pete’s call. Take off from Avery Allen & Co., land on the water near the supplier and steer clear of the red circles. For the Southpoint Airfield run, grab the bag at the supplier’s field and finish by 8 PM. Watch for a final text a couple of days after both runs.",
-    "tags": "Pilot Pete’s Deliveries (Avery Allen) Pete’s Deliveries (Southpoint) Stormy Weather",
+    "tags": "Pilot Pete’s Deliveries (Avery Allen) Pete’s Deliveries (Southpoint) Stormy Weather seaplane smuggling plane deliveries package drops flying missions airstrip",
     "links": [
       [
         "PowerPyx",
@@ -1081,7 +1092,8 @@
       "kind": "Start"
     },
     "shortId": "17e043",
-    "shortTitle": "Smart house"
+    "shortTitle": "Smart house",
+    "tags": "simulation theory NPC knows game fourth wall conspiracy theorist GTA San Andreas"
   },
   {
     "title": "Kenton’s Maritime Dispute",
@@ -1117,7 +1129,8 @@
     },
     "collectible": true,
     "shortId": "b35c95",
-    "shortTitle": "Maritime dispute"
+    "shortTitle": "Maritime dispute",
+    "tags": "sunken treasure treasure hunt shipwreck scuba diving underwater collectibles medallions"
   },
   {
     "title": "Meet the dumpster lawyer",
@@ -1147,7 +1160,8 @@
       "kind": "Search area"
     },
     "shortId": "bea064",
-    "shortTitle": "Dumpster lawyer"
+    "shortTitle": "Dumpster lawyer",
+    "tags": "trash can garbage bin attorney suit pills medicine homeless man"
   },
   {
     "title": "Take The Vault on the road",
@@ -1181,7 +1195,8 @@
       "kind": "Start"
     },
     "shortId": "5b63c1",
-    "shortTitle": "The Vault"
+    "shortTitle": "The Vault",
+    "tags": "secret radio station nightclub gas mask poster music car stereo"
   },
   {
     "title": "The Final Flush",
@@ -1211,7 +1226,8 @@
     },
     "shortId": "e7dc10",
     "shortTitle": "Final Flush",
-    "sTier": true
+    "sTier": true,
+    "tags": "toilet cult conspiracy No Flushers bathroom stamina upgrade Dr Merle"
   },
   {
     "title": "Give Jason a hockey mask",
@@ -1219,7 +1235,7 @@
     "area": "Port Gellhorn",
     "why": "For $13 you can turn Jason into the other Jason. Add a dark jacket and a machete, then head into the swamp at night for your own slasher movie.",
     "start": "Go to Bargain World in southern Port Gellhorn. Under Sports Masks, try Cracked Earth ($13), Metallic Stars ($16) or Wings of Flame ($19). While you’re there, look for Assorted Thrift Rings. Cycle through the wear styles to change which fingers get rings.",
-    "tags": "jewelry jewellery accessories face masks horror Friday the 13th",
+    "tags": "jewelry jewellery accessories face masks horror Friday the 13th Jason Voorhees slasher mask rings sports masks cheap outfits",
     "links": [
       ["Store map", "https://wasted.guide/places/bargain-world/"],
       [
@@ -1272,7 +1288,8 @@
       "kind": "Start"
     },
     "shortId": "303030",
-    "shortTitle": "Wrong elevator"
+    "shortTitle": "Wrong elevator",
+    "tags": "Pennywise IT clown red balloon haunted lift jumpscare scary elevator"
   },
   {
     "title": "Randy’s Wish List",
@@ -1282,7 +1299,7 @@
     "cat": "Action",
     "why": "Stealing a supercar is the easy part. Now you’ve got a tracker ticking down, a bonus for spotless paint and a very tempting gas station just before the finish.",
     "start": "After Clonin’ Keys, Makin’ Gs, open Map → Robberies → Randy’s Wish List. Ask Randy at the showroom for a lead or find the cars yourself. The three hexagonal showrooms in northeast Southside are worth checking. Repair any dents just north of Randy’s before delivery.",
-    "tags": "Randy’s wishlist high-end cars key cloner Raul Tempesta Delivery Day",
+    "tags": "Randy’s wishlist high-end cars key cloner Raul Tempesta Delivery Day exotic cars supercars car theft chop shop stolen vehicles showroom",
     "video": "GT6LgdBkUs0",
     "links": [
       [
@@ -1334,7 +1351,8 @@
       "kind": "Suggested start"
     },
     "shortId": "cef3f1",
-    "shortTitle": "Freight train"
+    "shortTitle": "Freight train",
+    "tags": "train robbery train heist cargo loot parachuting stunt jump"
   },
   {
     "title": "Caleb’s revenge",
@@ -1370,7 +1388,8 @@
       "kind": "Search area"
     },
     "shortId": "3752b8",
-    "shortTitle": "Caleb’s revenge"
+    "shortTitle": "Caleb’s revenge",
+    "tags": "tractor revenge manure spreader poop prank disgruntled employee"
   },
   {
     "title": "Freddie’s bunker",
@@ -1400,7 +1419,7 @@
     },
     "shortId": "1bb17c",
     "shortTitle": "Freddie’s base",
-    "tags": "Retest Freddie’s Defenses"
+    "tags": "Retest Freddie’s Defenses Freddy bunker doomsday prepper traps explosives shipping container infiltration"
   },
   {
     "title": "Andy’s Cellerica initiation",
@@ -1448,7 +1467,7 @@
     "shortTitle": "Cellerica",
     "hintTitle": "Continue the Cellerica story",
     "hint": "Keep playing as Lucia between messages. After Andy texts, sit on the bench at the Belville campus for Peach! Wait for Cecilia to send you after a van in northern Vice City for Read the Label. Her next message sends you back to the Paper Boys warehouse in Belville for Puff Puff Pass.",
-    "tags": "Peach! Read the Label Puff Puff Pass Cecilia Andy’s Cellerica Jobs",
+    "tags": "Peach! Read the Label Puff Puff Pass Cecilia Andy’s Cellerica Jobs pyramid scheme MLM vape cult e-cigarettes initiation fee Lucia missions",
     "sTier": true
   },
   {
@@ -1457,7 +1476,7 @@
     "area": "Waxman Island",
     "why": "A crew of car thieves left a pearlescent purple hypercar in a shipping container. The best part of this raid is picking your getaway car.",
     "start": "Go to Chatfield Storage & Logistics by the Pay ’n’ Spray on western Waxman Island. Climb the stretch of fence without barbed wire. Open the gate with the button by the guard booth, then check the open container near the dock. Register the Progen Emerus for $29,900 at Moses’s garage and take it to Euroform Automotive.",
-    "tags": "cars vehicle supercar McLaren Senna customization",
+    "tags": "cars vehicle supercar McLaren Senna customization purple supercar secret car container rare vehicle promotional car",
     "links": [
       [
         "GTA Base",
@@ -1519,7 +1538,8 @@
       "kind": "Search area"
     },
     "shortId": "8fd29d",
-    "shortTitle": "Merman"
+    "shortTitle": "Merman",
+    "tags": "mermaid beach photoshoot camera model permanent focus upgrade"
   },
   {
     "title": "The van that growls",
@@ -1560,7 +1580,8 @@
       "kind": "Search area"
     },
     "shortId": "fbc806",
-    "shortTitle": "Growling van"
+    "shortTitle": "Growling van",
+    "tags": "trapped tiger stuck van animal rescue big cat Rumpo mud"
   },
   {
     "title": "The Gliding Man files",
@@ -1594,7 +1615,8 @@
       "kind": "Start"
     },
     "shortId": "90e2b2",
-    "shortTitle": "Gliding Man"
+    "shortTitle": "Gliding Man",
+    "tags": "fire lookout towers forest ranger logbooks codes unsolved horror mystery"
   },
   {
     "title": "Tyrone’s pink smoke trail",
@@ -1628,7 +1650,8 @@
       "kind": "Start"
     },
     "shortId": "9d2d50",
-    "shortTitle": "Pink smoke"
+    "shortTitle": "Pink smoke",
+    "tags": "drug labs pink smoke drug bust stash houses Spin on This robbery tips"
   },
   {
     "title": "Dive the Selkie Hole",
@@ -1659,7 +1682,8 @@
       "kind": "Start"
     },
     "shortId": "393a63",
-    "shortTitle": "Selkie Hole"
+    "shortTitle": "Selkie Hole",
+    "tags": "underwater cave scuba diving caverns sinkhole tunnels swimming"
   },
   {
     "title": "Evergreen Cabin’s locked room",
@@ -1688,7 +1712,8 @@
       "kind": "Start"
     },
     "shortId": "0c33b6",
-    "shortTitle": "Evergreen Cabin"
+    "shortTitle": "Evergreen Cabin",
+    "tags": "secret room underwater lab ritual knife rare melee weapon hidden cabin"
   },
   {
     "title": "Listen to the parrot",
@@ -1718,7 +1743,8 @@
       "kind": "Start"
     },
     "shortId": "dd738e",
-    "shortTitle": "Talkative parrot"
+    "shortTitle": "Talkative parrot",
+    "tags": "talking bird hidden money treasure cash stash exotic pets"
   },
   {
     "title": "Pilot Pete’s last mile",
@@ -1754,7 +1780,7 @@
     },
     "shortId": "f2e474",
     "shortTitle": "Pilot Pete",
-    "tags": "The Last Mile Passing the Torch Recover Pete’s Plane"
+    "tags": "The Last Mile Passing the Torch Recover Pete’s Plane plane recovery flying lessons pilot missions hangar airplane packages"
   },
   {
     "title": "The Capri warehouse ritual",
@@ -1785,7 +1811,8 @@
       "kind": "Start"
     },
     "shortId": "ae1b79",
-    "shortTitle": "Capri ritual"
+    "shortTitle": "Capri ritual",
+    "tags": "occult cult sacrifice satanic ritual scary warehouse horror puzzle"
   },
   {
     "title": "The wreck in the tentacles",
@@ -1819,7 +1846,8 @@
       "kind": "Start"
     },
     "shortId": "74cab0",
-    "shortTitle": "Kraken wreck"
+    "shortTitle": "Kraken wreck",
+    "tags": "giant squid octopus sea monster sunken ship shipwreck underwater diving"
   },
   {
     "title": "Sneak into La Cascara Motel",
@@ -1852,7 +1880,8 @@
       "kind": "Start"
     },
     "shortId": "881bb1",
-    "shortTitle": "La Cascara"
+    "shortTitle": "La Cascara",
+    "tags": "hotel robbery stealth heist sneak thief silent takedown loot"
   },
   {
     "title": "Finish a Sahara shift",
@@ -1884,7 +1913,8 @@
       "kind": "Search area"
     },
     "shortId": "622edb",
-    "shortTitle": "Sahara shift"
+    "shortTitle": "Sahara shift",
+    "tags": "delivery driver courier packages parcels porch thief Amazon"
   },
   {
     "title": "The last post from SOS Island",
@@ -1911,7 +1941,8 @@
       "kind": "Start"
     },
     "shortId": "987dae",
-    "shortTitle": "SOS Island"
+    "shortTitle": "SOS Island",
+    "tags": "castaway deserted island stranded beach phone recording distress signal"
   },
   {
     "title": "Dress like Vice City royalty",
@@ -1919,7 +1950,7 @@
     "area": "Vice Beach → Balsero",
     "why": "Jason’s heavy Cuban link chain is hiding in a swimwear shop. Getting Lucia’s matching gold-and-diamond look involves a warehouse full of armed guards.",
     "start": "At De’Luge Swimwear in Vice Beach, look for the watch display and try the gold Classic Cuban ($5,600) or rope chain on Jason. For Lucia, head to Leonida Carrier Warehouse in Balsero, north of VCIA. Climb the southeast ladder, drop through the roof hatch and check the garage office desk for the Crowex Octane “Midas” watch.",
-    "tags": "jewelry jewellery necklaces watches deluge accessories",
+    "tags": "jewelry jewellery necklaces watches deluge accessories bling gold necklace chains luxury jewelry shop jewellery store fashion",
     "links": [
       ["Chain guide", "https://allthings.how/gta-6-chains-for-jason/"],
       ["Watch map", "https://beebom.com/gta-6-luxury-watches-locations/"],
@@ -1975,7 +2006,8 @@
       "kind": "Start"
     },
     "shortId": "a793e1",
-    "shortTitle": "Figure 8"
+    "shortTitle": "Figure 8",
+    "tags": "demolition derby figure eight stock cars race track crashes oval racing"
   },
   {
     "title": "Build a freeway jump",
@@ -2007,7 +2039,8 @@
       "kind": "Start"
     },
     "shortId": "96d66f",
-    "shortTitle": "Freeway jump"
+    "shortTitle": "Freeway jump",
+    "tags": "highway ramp traffic pileup car jump bulldozer stunt construction"
   },
   {
     "title": "Jimmy’s five-dollar shakedown",
@@ -2042,7 +2075,8 @@
       "kind": "Search area"
     },
     "shortId": "568855",
-    "shortTitle": "Jimmy’s hustle"
+    "shortTitle": "Jimmy’s hustle",
+    "tags": "drunk sailor mugging speargun five dollars robbery bar parking lot"
   },
   {
     "title": "Arthur’s smallest mount",
@@ -2077,7 +2111,8 @@
       "kind": "Search area"
     },
     "shortId": "9db0ff",
-    "shortTitle": "Arthur’s mount"
+    "shortTitle": "Arthur’s mount",
+    "tags": "RDR2 Red Dead Redemption Arthur Morgan cowboy tiny horse dog Chihuahua"
   },
   {
     "title": "Yasmani’s buffalo skull chain",
@@ -2112,7 +2147,8 @@
     },
     "collectible": true,
     "shortId": "ca4b01",
-    "shortTitle": "Buffalo skull"
+    "shortTitle": "Buffalo skull",
+    "tags": "lockpick snap gun jewelry jobs jewellery heist necklace pawn shop"
   },
   {
     "title": "Find the Venomous Marshall",
@@ -2144,7 +2180,8 @@
     },
     "collectible": true,
     "shortId": "ea2093",
-    "shortTitle": "Venomous Marshall"
+    "shortTitle": "Venomous Marshall",
+    "tags": "monster truck barn find secret vehicle off road mountain climbing"
   },
   {
     "title": "The invisible block",
@@ -2173,7 +2210,8 @@
       "kind": "Start"
     },
     "shortId": "5b46b2",
-    "shortTitle": "Invisible block"
+    "shortTitle": "Invisible block",
+    "tags": "Super Mario Bros Luigi hats matching outfits hidden block bong weed"
   },
   {
     "title": "Bad Driver!",
@@ -2183,7 +2221,7 @@
     "cat": "Story",
     "why": "Missable in Chapter 4. Andrea wants payback for a botched getaway. Catch Felipe and decide whether you’d rather have $20,000 or a classic Impaler.",
     "start": "Use a Chapter 4 save after Party Hard and before Power Play. This one closes permanently at Power Play. When Andrea calls, head to the marked bar in Millport and walk toward the back. Chase Felipe into the woods. Spare him to unlock Collect Felipe’s Gift.",
-    "tags": "Find Felipe Andrea chapter 4 missable",
+    "tags": "Find Felipe Andrea chapter 4 missable getaway driver classic car reward Impaler revenge Felipe’s gift",
     "video": "d9YmUEgITlI",
     "links": [
       [
@@ -2233,7 +2271,8 @@
       "kind": "Start"
     },
     "shortId": "2904dd",
-    "shortTitle": "Radar base"
+    "shortTitle": "Radar base",
+    "tags": "military base experimental drug permanent health boost max health upgrade"
   },
   {
     "title": "The slowest getaway in Leonida",
@@ -2268,7 +2307,8 @@
       "kind": "Start"
     },
     "shortId": "54aadb",
-    "shortTitle": "Slow getaway"
+    "shortTitle": "Slow getaway",
+    "tags": "mobility scooter electric wheelchair police pursuit lowrider slow chase"
   },
   {
     "title": "Knock on Hammer Lady’s door",
@@ -2303,7 +2343,8 @@
       "kind": "Search area"
     },
     "shortId": "20ba46",
-    "shortTitle": "Hammer Lady"
+    "shortTitle": "Hammer Lady",
+    "tags": "hammer lady dual hammers angry woman trailer reference motel"
   },
   {
     "title": "The influencer’s last clip",
@@ -2338,7 +2379,8 @@
       "kind": "Start"
     },
     "shortId": "cc87c1",
-    "shortTitle": "Last clip"
+    "shortTitle": "Last clip",
+    "tags": "giant snake python social media influencer death swamp phone video"
   },
   {
     "title": "Bret’s strangest shopping list",
@@ -2377,7 +2419,8 @@
       "kind": "Start"
     },
     "shortId": "164eee",
-    "shortTitle": "Bret’s list"
+    "shortTitle": "Bret’s list",
+    "tags": "hunting challenges animal checklist wildlife deer hunt hunting decks"
   },
   {
     "title": "The second sneaker safe",
@@ -2411,7 +2454,8 @@
       "kind": "Start"
     },
     "shortId": "518db7",
-    "shortTitle": "Sneaker safe"
+    "shortTitle": "Sneaker safe",
+    "tags": "shoe store robbery sneakers safe codes combinations cash stash"
   },
   {
     "title": "The waterfall party cave",
@@ -2441,7 +2485,8 @@
       "kind": "Start"
     },
     "shortId": "dac512",
-    "shortTitle": "Party cave"
+    "shortTitle": "Party cave",
+    "tags": "hidden cave waterfall rave secret party drugs flamingo collectible"
   },
   {
     "title": "Dexter’s waterfront apartment",
@@ -2472,7 +2517,8 @@
       "kind": "Start"
     },
     "shortId": "51c708",
-    "shortTitle": "Dexter’s place"
+    "shortTitle": "Dexter’s place",
+    "tags": "Dexter Morgan serial killer TV show rooftop apartment Miami"
   },
   {
     "title": "Tee off at Dino Golf",
@@ -2502,7 +2548,8 @@
       "kind": "Start"
     },
     "shortId": "a565c6",
-    "shortTitle": "Dino Golf"
+    "shortTitle": "Dino Golf",
+    "tags": "mini golf minigolf putt putt dinosaur theme park putter"
   },
   {
     "title": "Steal a wildlife camera",
@@ -2531,7 +2578,8 @@
       "kind": "Search area"
     },
     "shortId": "bbb0c2",
-    "shortTitle": "Wildlife camera"
+    "shortTitle": "Wildlife camera",
+    "tags": "wildlife photography zoom lens photographer alligators animal photos"
   },
   {
     "title": "The Wonder Whale group photo",
@@ -2559,7 +2607,8 @@
       "kind": "Search area"
     },
     "shortId": "5cfd05",
-    "shortTitle": "Wonder Whale"
+    "shortTitle": "Wonder Whale",
+    "tags": "whale statue tourists selfie group picture rooftop photo opportunity"
   },
   {
     "title": "Crack the boatyard map",
@@ -2593,7 +2642,8 @@
       "kind": "Start"
     },
     "shortId": "311a28",
-    "shortTitle": "Boatyard map"
+    "shortTitle": "Boatyard map",
+    "tags": "boat yard safe combinations treasure map shipyard robberies codes"
   },
   {
     "title": "Two hunters and one bad shot",
@@ -2622,7 +2672,8 @@
       "kind": "Search area"
     },
     "shortId": "34788b",
-    "shortTitle": "Hunters"
+    "shortTitle": "Hunters",
+    "tags": "injured hunter hunting accident rescue hospital ambulance deer costume"
   },
   {
     "title": "Raid Sound4Sound Studio",
@@ -2657,7 +2708,8 @@
     },
     "collectible": true,
     "shortId": "e1b3e2",
-    "shortTitle": "Sound4Sound"
+    "shortTitle": "Sound4Sound",
+    "tags": "recording studio music robbery gold car photo shoot hidden stash"
   },
   {
     "title": "A swamp run at sundown",
@@ -2692,7 +2744,8 @@
       "kind": "Start"
     },
     "shortId": "9110d7",
-    "shortTitle": "Swamp run"
+    "shortTitle": "Swamp run",
+    "tags": "airboat fan boat sunset scenic cruise wetlands Everglades first person"
   },
   {
     "title": "An actual Easter egg",
@@ -2723,7 +2776,8 @@
       "kind": "Start"
     },
     "shortId": "22a102",
-    "shortTitle": "Easter egg"
+    "shortTitle": "Easter egg",
+    "tags": "bird nest throwable eggs radio tower antenna climbing literal easter egg"
   },
   {
     "title": "Slip through La Perle",
@@ -2758,7 +2812,8 @@
     },
     "collectible": true,
     "shortId": "d4160b",
-    "shortTitle": "La Perle"
+    "shortTitle": "La Perle",
+    "tags": "gang hideout drug house stealth robbery burglary valuables"
   },
   {
     "title": "Borrow a fire engine",
@@ -2789,6 +2844,7 @@
       "kind": "Start"
     },
     "shortId": "640172",
-    "shortTitle": "Fire engine"
+    "shortTitle": "Fire engine",
+    "tags": "fire truck firetruck firefighter water cannon fire hose car wash prank"
   }
 ]
