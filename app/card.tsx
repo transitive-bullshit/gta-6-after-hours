@@ -36,6 +36,7 @@ export const Card = memo(function Card({
     <article id={'pick-' + entryKey(t)} className={checked ? 'done' : ''}>
       <div className='cardIntro'>
         <button
+          type='button'
           className='photo'
           onClick={(event) => {
             const image = event.currentTarget.querySelector('img')
@@ -74,8 +75,8 @@ export const Card = memo(function Card({
             <a
               className='gopin'
               href={mapHash(t)}
-              onPointerEnter={loadMap}
-              onFocus={loadMap}
+              onPointerEnter={() => void loadMap()}
+              onFocus={() => void loadMap()}
               aria-label={'Show ' + t.title + ' on map'}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
@@ -154,7 +155,12 @@ export const Card = memo(function Card({
         </details>
       </div>
       {close ? (
-        <button className='closePick' aria-label='Close card' onClick={close}>
+        <button
+          type='button'
+          className='closePick'
+          aria-label='Close card'
+          onClick={close}
+        >
           ×
         </button>
       ) : null}

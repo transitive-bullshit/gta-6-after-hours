@@ -22,7 +22,7 @@ export function GuideNavigation({ page }: { page: GuideKey }) {
   return (
     <div role='navigation' aria-label='Guides' className='guideLinks'>
       <div className='wideLinks'>{links}</div>
-      <button popoverTarget='guideMenu'>
+      <button type='button' popoverTarget='guideMenu'>
         Guides <span aria-hidden='true'>▾</span>
       </button>
       <div id='guideMenu' popover='auto'>

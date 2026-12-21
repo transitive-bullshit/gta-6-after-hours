@@ -61,6 +61,7 @@ export default function Atlas({
     <>
       <div className='maptools'>
         <button
+          type='button'
           id='fit'
           disabled={!canReset}
           onClick={() => atlas.current?.fitPins()}
@@ -79,6 +80,7 @@ export default function Atlas({
             id='leonida'
             role='region'
             aria-label='Interactive map of Leonida'
+            // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Leaflet keyboard controls need a focusable map region.
             tabIndex={0}
           />
           <div ref={names} id='names' aria-hidden='true' />

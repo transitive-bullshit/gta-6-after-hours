@@ -546,7 +546,7 @@ export function createAtlas(
   }
 
   groups.on('clusterclick clusterkeypress', (e) => {
-    const { layer, originalEvent } = e as L.LeafletEvent & {
+    const { layer, originalEvent } = e as {
       layer: L.MarkerCluster
       originalEvent?: KeyboardEvent
     }
