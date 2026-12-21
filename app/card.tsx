@@ -11,6 +11,10 @@ const directions: Record<string, string> = {
 
 export const external = { target: '_blank', rel: 'noopener noreferrer' }
 export const loadMap = () => import('./atlas')
+
+// Hover and focus warm the map; actual navigation owns import errors.
+export const preloadMap = () => loadMap().catch(() => undefined)
+
 export const Card = memo(function Card({
   pick: t,
   rank = t.rank,
@@ -75,8 +79,8 @@ export const Card = memo(function Card({
             <a
               className='gopin'
               href={mapHash(t)}
-              onPointerEnter={() => void loadMap()}
-              onFocus={() => void loadMap()}
+              onPointerEnter={preloadMap}
+              onFocus={preloadMap}
               aria-label={'Show ' + t.title + ' on map'}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>

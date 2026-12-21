@@ -21,7 +21,7 @@ import {
   readRoute,
   type Activity
 } from '../lib/activities'
-import { Card, loadMap } from './card'
+import { Card, loadMap, preloadMap } from './card'
 
 const Atlas = dynamic(loadMap, {
   ssr: false,
@@ -314,8 +314,8 @@ export default function Guide({
             <button
               type='button'
               aria-pressed={route.map}
-              onPointerEnter={() => void loadMap()}
-              onFocus={() => void loadMap()}
+              onPointerEnter={preloadMap}
+              onFocus={preloadMap}
               onClick={() => switchMode(true)}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
