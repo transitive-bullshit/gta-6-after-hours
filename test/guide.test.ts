@@ -125,8 +125,55 @@ it('keeps the cheat sheet searchable and checkable without a map location', () =
   const [cheats] = filterPicks('All', 'All picks', 'cheat codes')
   expect(cheats?.shortId).toBe('df8bfb')
   expect(cheats?.pin).toBeNull()
-  expect(mappedActivities).toHaveLength(77)
+  expect(mappedActivities).toHaveLength(activities.length - 1)
   expect(parseProgress('["df8bfb"]').has('df8bfb')).toBe(true)
   expect(cheats?.codes?.[0]).toEqual({ name: '$250,000', sequence: '↑→↓←↑←↓→' })
   expect(readRoute('#map/cheat-codes-' + cheats?.shortId).pick).toBeNull()
+})
+
+it('finds each S-tier mission under its questline without duplicating progress', () => {
+  const chains = {
+    '238665': ['Gellhorn’s Missing Tourists', 'Missing Persons'],
+    '0b7402': ['Manhunt (Hyde Island)'],
+    '8331d8': ['Defeat Satan'],
+    f08176: ['UFO Abduction'],
+    '5de433': ['Project Rumba'],
+    e7dc10: ['The Final Flush'],
+    '449e8c': [
+      'Check Out McKittrick Farm',
+      'Collect Chemicals for Kyle',
+      'Buddy?'
+    ],
+    '93d820': [
+      'Thrillbillies',
+      'Twist Wrist, Smash, Grab',
+      'Mall Rats',
+      'The Impaler',
+      'Hometown Heroes'
+    ],
+    '4c2559': [
+      'Skunk Apeology 101',
+      'Search for Tree Effigies',
+      'Help Kirk Find Mr. Mangrove'
+    ],
+    f067a7: [
+      'Climbing the Cellerichain',
+      'Pay the Cellerica Fee',
+      'Peach!',
+      'Read the Label',
+      'Puff Puff Pass'
+    ]
+  }
+
+  expect(filterPicks('All', 'S-tier', '')).toHaveLength(
+    Object.keys(chains).length
+  )
+
+  for (const [id, names] of Object.entries(chains)) {
+    for (const name of names) {
+      expect(filterPicks('All', 'S-tier', name).map((t) => t.shortId)).toEqual([
+        id
+      ])
+    }
+  }
 })

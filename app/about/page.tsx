@@ -109,6 +109,18 @@ export default function About() {
             to drive away in the tank and miss the whole experiment.
           </p>
           <p>
+            The S-tier filter follows{' '}
+            <a
+              target='_blank'
+              rel='noopener noreferrer'
+              href='https://www.reddit.com/r/GTAVI/comments/1ymk5of/gta_6_side_mission_tier_list_104_missions/'
+            >
+              u/Dopamine-Dipz’s side mission tier list
+            </a>
+            . Each questline gets one checkmark. Search for an individual job
+            like Mall Rats to find its parent quest.
+          </p>
+          <p>
             This checklist is independent of your game save. Some picks won’t
             move the{' '}
             <a

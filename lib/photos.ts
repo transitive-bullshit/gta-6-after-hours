@@ -21,7 +21,9 @@ import photo_4057b4971aa86c9fbef5 from '../public/images/4057b4971aa86c9fbef5.we
 import photo_42dae869fec73caf4bfd from '../public/images/42dae869fec73caf4bfd.jpg'
 import photo_435b01cc2f50691254dd from '../public/images/435b01cc2f50691254dd.webp'
 import photo_461ba1dd4bebfc13fbfe from '../public/images/461ba1dd4bebfc13fbfe.jpg'
+import photo_46eaa2862c043d0cd4ea from '../public/images/46eaa2862c043d0cd4ea.jpg'
 import photo_4b565cf1ebd69b991a65 from '../public/images/4b565cf1ebd69b991a65.jpg'
+import photo_51abf1d8429ea368f544 from '../public/images/51abf1d8429ea368f544.jpg'
 import photo_51ef935b225718157342 from '../public/images/51ef935b225718157342.jpg'
 import photo_568cd0ea94635af59784 from '../public/images/568cd0ea94635af59784.jpg'
 import photo_5a8da6fdb0b185610db5 from '../public/images/5a8da6fdb0b185610db5.jpg'
@@ -39,6 +41,7 @@ import photo_7e41a98536f9914c2469 from '../public/images/7e41a98536f9914c2469.jp
 import photo_7e890df73c59703c102d from '../public/images/7e890df73c59703c102d.jpg'
 import photo_7edade04599a0d32d15a from '../public/images/7edade04599a0d32d15a.jpg'
 import photo_81b98bf73d35df4fd640 from '../public/images/81b98bf73d35df4fd640.jpg'
+import photo_83e5bf6f03fb297eab4d from '../public/images/83e5bf6f03fb297eab4d.jpg'
 import photo_86e3c7bc7673932c6180 from '../public/images/86e3c7bc7673932c6180.jpg'
 import photo_892da3ebc8f847fe1e43 from '../public/images/892da3ebc8f847fe1e43.webp'
 import photo_8bb701eaf029427e068d from '../public/images/8bb701eaf029427e068d.jpg'
@@ -57,10 +60,12 @@ import photo_af8eb0008ac27b392f9e from '../public/images/af8eb0008ac27b392f9e.jp
 import photo_b0fc6a5cec698284a8ca from '../public/images/b0fc6a5cec698284a8ca.jpg'
 import photo_b516db65cd7d8477a2ea from '../public/images/b516db65cd7d8477a2ea.jpg'
 import photo_b80a226484aae31a8c1f from '../public/images/b80a226484aae31a8c1f.jpg'
+import photo_ba29bfbf4588c9b248cb from '../public/images/ba29bfbf4588c9b248cb.jpg'
 import photo_c116eb3dfde918558944 from '../public/images/c116eb3dfde918558944.jpg'
 import photo_c243f0a398dcb60ee8b2 from '../public/images/c243f0a398dcb60ee8b2.jpg'
 import photo_c2903c14bee6072bbf3a from '../public/images/c2903c14bee6072bbf3a.jpg'
 import photo_c7d4a2c7825fb46d8779 from '../public/images/c7d4a2c7825fb46d8779.jpg'
+import photo_ce2a29596123f9631a58 from '../public/images/ce2a29596123f9631a58.jpg'
 import photo_cf22dc7a9d16a9019f28 from '../public/images/cf22dc7a9d16a9019f28.jpg'
 import photo_d346fca1cf0d8d4b1d3b from '../public/images/d346fca1cf0d8d4b1d3b.jpg'
 import photo_d7bf9782c17f2d82a982 from '../public/images/d7bf9782c17f2d82a982.jpg'
@@ -101,7 +106,9 @@ export const photos: Record<string, StaticImageData> = {
   '/images/42dae869fec73caf4bfd.jpg': photo_42dae869fec73caf4bfd,
   '/images/435b01cc2f50691254dd.webp': photo_435b01cc2f50691254dd,
   '/images/461ba1dd4bebfc13fbfe.jpg': photo_461ba1dd4bebfc13fbfe,
+  '/images/46eaa2862c043d0cd4ea.jpg': photo_46eaa2862c043d0cd4ea,
   '/images/4b565cf1ebd69b991a65.jpg': photo_4b565cf1ebd69b991a65,
+  '/images/51abf1d8429ea368f544.jpg': photo_51abf1d8429ea368f544,
   '/images/51ef935b225718157342.jpg': photo_51ef935b225718157342,
   '/images/568cd0ea94635af59784.jpg': photo_568cd0ea94635af59784,
   '/images/5a8da6fdb0b185610db5.jpg': photo_5a8da6fdb0b185610db5,
@@ -119,6 +126,7 @@ export const photos: Record<string, StaticImageData> = {
   '/images/7e890df73c59703c102d.jpg': photo_7e890df73c59703c102d,
   '/images/7edade04599a0d32d15a.jpg': photo_7edade04599a0d32d15a,
   '/images/81b98bf73d35df4fd640.jpg': photo_81b98bf73d35df4fd640,
+  '/images/83e5bf6f03fb297eab4d.jpg': photo_83e5bf6f03fb297eab4d,
   '/images/86e3c7bc7673932c6180.jpg': photo_86e3c7bc7673932c6180,
   '/images/892da3ebc8f847fe1e43.webp': photo_892da3ebc8f847fe1e43,
   '/images/8bb701eaf029427e068d.jpg': photo_8bb701eaf029427e068d,
@@ -137,10 +145,12 @@ export const photos: Record<string, StaticImageData> = {
   '/images/b0fc6a5cec698284a8ca.jpg': photo_b0fc6a5cec698284a8ca,
   '/images/b516db65cd7d8477a2ea.jpg': photo_b516db65cd7d8477a2ea,
   '/images/b80a226484aae31a8c1f.jpg': photo_b80a226484aae31a8c1f,
+  '/images/ba29bfbf4588c9b248cb.jpg': photo_ba29bfbf4588c9b248cb,
   '/images/c116eb3dfde918558944.jpg': photo_c116eb3dfde918558944,
   '/images/c243f0a398dcb60ee8b2.jpg': photo_c243f0a398dcb60ee8b2,
   '/images/c2903c14bee6072bbf3a.jpg': photo_c2903c14bee6072bbf3a,
   '/images/c7d4a2c7825fb46d8779.jpg': photo_c7d4a2c7825fb46d8779,
+  '/images/ce2a29596123f9631a58.jpg': photo_ce2a29596123f9631a58,
   '/images/cf22dc7a9d16a9019f28.jpg': photo_cf22dc7a9d16a9019f28,
   '/images/d346fca1cf0d8d4b1d3b.jpg': photo_d346fca1cf0d8d4b1d3b,
   '/images/d7bf9782c17f2d82a982.jpg': photo_d7bf9782c17f2d82a982,

@@ -48,7 +48,8 @@
         "Push Square",
         "https://www.pushsquare.com/guides/gta-6-satan-walkthrough"
       ],
-      ["Video guide", "https://www.youtube.com/watch?v=ajGGVCcDYWc"]
+      ["Video guide", "https://www.youtube.com/watch?v=ajGGVCcDYWc"],
+      ["Defeat Satan", "https://www.gtabase.com/gta-6/strangers/defeat-satan"]
     ],
     "video": "ajGGVCcDYWc",
     "cat": "Comedy",
@@ -58,7 +59,7 @@
     "zoom": 1,
     "img": "/images/196a55d00feb012e5afa.jpg",
     "trip": true,
-    "tags": " shrooms trippy psychedelic drugs",
+    "tags": "shrooms trippy psychedelic drugs Defeat Satan Circles of Hell",
     "rank": 2,
     "pin": {
       "x": 313.96875,
@@ -67,7 +68,8 @@
       "kind": "Start"
     },
     "shortId": "8331d8",
-    "shortTitle": "Beelzebub"
+    "shortTitle": "Beelzebub",
+    "sTier": true
   },
   {
     "title": "Gellhorn’s Missing Tourists",
@@ -96,14 +98,16 @@
       "kind": "Start"
     },
     "shortId": "238665",
-    "shortTitle": "Missing tourists"
+    "shortTitle": "Missing tourists",
+    "sTier": true,
+    "tags": "Missing Persons"
   },
   {
     "title": "Hyde Island’s Saw-style kidnapping",
     "area": "Moreau River",
     "why": "You wake up in a shipping container. A stranger on a TV gives a little speech about natural selection. Then the door opens and you’re the prey.",
     "start": "Go solo as Jason or Lucia. Take a boat from the Moreau River docks south of Hyde Island, land by the gate and explore on foot. You can also get here by helping a woman load a couch into a truck in Vice City. If you die, return by boat to retry. Check for the hunter’s Island Poacher FF-50 rifle before you leave.",
-    "tags": "evolution manhunt Jigsaw kidnapped sofa lady Hyde Island hunt",
+    "tags": "evolution manhunt Jigsaw kidnapped sofa lady Hyde Island hunt Manhunt (Hyde Island) Manhunt on Hyde Island",
     "chance": true,
     "links": [
       [
@@ -132,7 +136,8 @@
       "kind": "Start"
     },
     "shortId": "0b7402",
-    "shortTitle": "Hyde hunt"
+    "shortTitle": "Hyde hunt",
+    "sTier": true
   },
   {
     "title": "Dodos Rising",
@@ -164,7 +169,7 @@
     "shortTitle": "Dodos Rising"
   },
   {
-    "title": "The Starlet Motel lights",
+    "title": "UFO abduction by the Starlet Motel",
     "area": "Port Gellhorn",
     "why": "Stopping for a stranded car kicks off an alien mystery. The best part comes later, when your dreams start giving you puzzles.",
     "start": "Go solo around 2–4 AM. Drive the dirt roads northwest of the Starlet Motel, east of town. Check the car with flashing lights. If it’s quiet, try another night. After the encounter, sleep at a safehouse.",
@@ -191,7 +196,9 @@
       "kind": "Search area"
     },
     "shortId": "f08176",
-    "shortTitle": "Motel lights"
+    "shortTitle": "Motel lights",
+    "tags": "The Starlet Motel lights alien encounter",
+    "sTier": true
   },
   {
     "title": "Wrestle The Gentrifier",
@@ -261,7 +268,8 @@
       "kind": "Start"
     },
     "shortId": "5de433",
-    "shortTitle": "Project Rumba"
+    "shortTitle": "Project Rumba",
+    "sTier": true
   },
   {
     "title": "Six stars or bust",
@@ -311,14 +319,26 @@
     "title": "Billy and the Thrillbillies",
     "area": "Kelly County",
     "why": "That mud race is an audition. Billy’s crew eventually takes the dirt bikes through a shopping mall on a jewelry heist. Leave room for a long gap between calls.",
-    "start": "Head to Thrillbilly Mud Club, buy outfits for both leads at the entrance shop and rent a Sanchez. Beat a member of Billy’s crew in the race.",
+    "start": "Buy mud gear for both leads at Thrillbilly Mud Club. Rent a Sanchez and beat one of Billy’s crew. When Billy texts, sit on the marked bench in Port Gellhorn to start Twist Wrist, Smash, Grab.",
     "links": [
       [
         "PowerPyx",
         "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"
       ],
       ["Video guide", "https://www.youtube.com/watch?v=_cGPqOILWXs"],
-      ["Later mission", "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/"]
+      [
+        "Twist Wrist, Smash, Grab",
+        "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/"
+      ],
+      ["Mall Rats", "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/"],
+      [
+        "The Impaler",
+        "https://www.powerpyx.com/gta-6-the-impaler-steal-the-impaler-walkthrough/"
+      ],
+      [
+        "Hometown Heroes",
+        "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/"
+      ]
     ],
     "video": "_cGPqOILWXs",
     "cat": "Story",
@@ -336,13 +356,17 @@
       "kind": "Start"
     },
     "shortId": "93d820",
-    "shortTitle": "Thrillbillies"
+    "shortTitle": "Thrillbillies",
+    "hintTitle": "Unlock Mall Rats and The Impaler",
+    "hint": "Wait for Billy’s next call, then go solo behind the Malibu in Ocean Beach for Mall Rats. Afterward, give Billy a few days to call again. Reply to Wyman’s text to mark The Impaler at the Ambrosia police impound. Look for the black-and-white cruiser at the back. A few days later, Billy texts you about Hometown Heroes back at the mud club.",
+    "tags": "Mall Rats The Impaler Hometown Heroes Billy’s Thrillbillies",
+    "sTier": true
   },
   {
     "title": "Kirk’s Skunk Ape hunt",
     "area": "Hamlet",
     "why": "Fly a drone through the swamp at night with a man who calls his Bigfoot ‘Mr. Mangrove.’ Ask Kirk about the smell while you’re at the nest.",
-    "start": "Read the flyer at Skeeter’s bar in Hamlet, then call Kirk from your contacts. Meet him by Pelican River after dark. Keep going past the tree effigies for a third outing. The psychedelic spore sequence is late in the chain.",
+    "start": "Read the flyer at Skeeter’s bar in Hamlet, then call Kirk and meet him by Pelican River after dark for Skunk Apeology 101. When he texts about Search for Tree Effigies, inspect three carved trees in Pelican Valley in any order. Meet Kirk again at night for the psychedelic finale.",
     "links": [
       [
         "PowerPyx",
@@ -350,7 +374,11 @@
       ],
       ["Video guide", "https://www.youtube.com/watch?v=eiYe8p13MPo"],
       [
-        "Later mission",
+        "Tree effigies",
+        "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"
+      ],
+      [
+        "Find Mr. Mangrove",
         "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"
       ],
       [
@@ -366,7 +394,7 @@
     "zoom": 1,
     "img": "/images/161073b8eaf5f4f7018a.jpg",
     "trip": true,
-    "tags": "frog croaked bigfoot flies shrooms trippy psychedelic drugs",
+    "tags": "frog croaked bigfoot flies shrooms trippy psychedelic drugs Help Kirk Find Mr. Mangrove",
     "rank": 11,
     "pin": {
       "x": 430.8,
@@ -375,7 +403,8 @@
       "kind": "Start"
     },
     "shortId": "4c2559",
-    "shortTitle": "Skunk Ape"
+    "shortTitle": "Skunk Ape",
+    "sTier": true
   },
   {
     "title": "Follow the ghost cat",
@@ -406,6 +435,37 @@
     },
     "shortId": "0bbc72",
     "shortTitle": "Ghost cat"
+  },
+  {
+    "title": "No Paws Clause",
+    "shortTitle": "No Paws Clause",
+    "shortId": "4dadc0",
+    "area": "Vice City",
+    "cat": "Comedy",
+    "why": "A fox in trouble needs a getaway driver. Give Chase a ride and you’ll have to decide how much a very furry submachine gun is worth to you.",
+    "start": "After 9 PM, look for police surrounding a man in a fox suit. Try southwest of Bayside Apartments or northeast of Vice Vinyl. Offer him a ride as soon as you approach. Wait too long and you can lose the mission for good.",
+    "tags": "Furry Police Raid Chase Apex Furry DW-9",
+    "video": "rnohbcd7uz8",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=rnohbcd7uz8"]
+    ],
+    "img": "/images/51abf1d8429ea368f544.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=zNVgtfsRc_0",
+    "credit": "YouTube",
+    "zoom": 1,
+    "pin": {
+      "x": 441.03125,
+      "y": 499.03125,
+      "label": "Fox suit police stop",
+      "kind": "Search area"
+    },
+    "chance": true,
+    "rank": 13
   },
   {
     "title": "Steal the Truth & Justice Caracara",
@@ -442,7 +502,7 @@
       "label": "June Warehouse · east yard",
       "kind": "Start"
     },
-    "rank": 13,
+    "rank": 14,
     "shortId": "cc4d70",
     "shortTitle": "Caracara"
   },
@@ -465,7 +525,7 @@
     "img": "/images/ab4ef0107c98292797e6.jpg",
     "trip": true,
     "tags": " shrooms trippy psychedelic drugs",
-    "rank": 14,
+    "rank": 15,
     "pin": {
       "x": 467.5625,
       "y": 291.65625,
@@ -485,7 +545,15 @@
         "PowerPyx",
         "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/"
       ],
-      ["Video guide", "https://www.youtube.com/watch?v=lGAxJFIDxKk"]
+      ["Video guide", "https://www.youtube.com/watch?v=lGAxJFIDxKk"],
+      [
+        "The AudaCity",
+        "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/"
+      ],
+      [
+        "Help Papa",
+        "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/"
+      ]
     ],
     "video": "lGAxJFIDxKk",
     "cat": "Comedy",
@@ -495,7 +563,7 @@
     "zoom": 1.08,
     "img": "/images/7edade04599a0d32d15a.jpg",
     "chaos": true,
-    "rank": 15,
+    "rank": 16,
     "pin": {
       "x": 561.0625,
       "y": 522.90625,
@@ -503,7 +571,8 @@
       "kind": "Start"
     },
     "shortId": "21210c",
-    "shortTitle": "Stunt show"
+    "shortTitle": "Stunt show",
+    "tags": "The Unknown Stuntman The Audacity AudaCity Stunts Quit Your Job, Sell Your House"
   },
   {
     "title": "The crab lab",
@@ -526,7 +595,7 @@
     "source": "https://www.youtube.com/watch?v=zlZWbcS2QlM",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 16,
+    "rank": 17,
     "pin": {
       "x": 388.1875,
       "y": 640.25,
@@ -548,8 +617,12 @@
       ],
       ["Video guide", "https://www.youtube.com/watch?v=pzAIvq4jUxw"],
       [
-        "Later mission",
+        "Buddy?",
         "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+      ],
+      [
+        "Collect chemicals",
+        "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/"
       ]
     ],
     "video": "pzAIvq4jUxw",
@@ -559,7 +632,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/f7815e9c3f3645a2dd57.jpg",
-    "rank": 17,
+    "rank": 18,
     "pin": {
       "x": 344.7,
       "y": 403.8,
@@ -567,7 +640,10 @@
       "kind": "Start"
     },
     "shortId": "449e8c",
-    "shortTitle": "Crop dusting"
+    "shortTitle": "Crop dusting",
+    "sTier": true,
+    "hintTitle": "Continue Kyle’s story",
+    "hint": "After Check Out McKittrick Farm, give Kyle about a day to text you. For Collect Chemicals for Kyle, talk to the woman at the gate and inspect the van. His call for Buddy? can take weeks in game."
   },
   {
     "title": "Try the cheat codes",
@@ -607,7 +683,7 @@
     "kind": "Image",
     "img": "/images/f74a70685e0cbfa336bf.webp",
     "zoom": 1,
-    "rank": 18,
+    "rank": 19,
     "shortTitle": "Cheat codes"
   },
   {
@@ -633,7 +709,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/af8eb0008ac27b392f9e.jpg",
-    "rank": 19,
+    "rank": 20,
     "pin": {
       "x": 429.3,
       "y": 700.6,
@@ -642,6 +718,40 @@
     },
     "shortId": "79e686",
     "shortTitle": "Old Vice City"
+  },
+  {
+    "title": "Yago’s street races",
+    "shortTitle": "Yago’s races",
+    "shortId": "c314b8",
+    "area": "Salton",
+    "cat": "Action",
+    "why": "Your first opponent becomes your student. By the time he challenges you on the freeway, you might regret teaching him so well.",
+    "start": "As Jason, check Manuel’s group chat after Dealer’s Choice. Go to the Hit ’N’ Run VC meet in Salton and rent a car. Finish Bumper to Bumper, then give Yago a few in-game days to text. Ask Santiago for Freeway Run when the invitation arrives.",
+    "tags": "Join a Street Race Mentor Yago Race Against Yago Brother to Brother Back Up Yago",
+    "video": "AR1DusbxiM8",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/"
+      ],
+      [
+        "Freeway Run",
+        "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=AR1DusbxiM8"]
+    ],
+    "img": "/images/ce2a29596123f9631a58.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=AR1DusbxiM8",
+    "credit": "YouTube",
+    "zoom": 1,
+    "pin": {
+      "x": 470.9,
+      "y": 525.2,
+      "label": "Hit ’N’ Run VC in Salton",
+      "kind": "Start"
+    },
+    "rank": 21
   },
   {
     "title": "The lighthouse argument",
@@ -662,7 +772,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/16db7c290c73f5e9f2b5.jpg",
-    "rank": 20,
+    "rank": 22,
     "pin": {
       "x": 533,
       "y": 314.1,
@@ -702,7 +812,7 @@
       "label": "North Casanova Island villa",
       "kind": "Start"
     },
-    "rank": 21,
+    "rank": 23,
     "shortId": "f50809",
     "shortTitle": "Rainbow watch"
   },
@@ -732,7 +842,7 @@
     "source": "https://beebom.com/gta-6-easter-eggs/",
     "credit": "Beebom",
     "zoom": 1.09,
-    "rank": 22,
+    "rank": 24,
     "pin": {
       "x": 386.3125,
       "y": 407.6875,
@@ -767,7 +877,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/f9e88f3988dc3118d1ab.jpg",
-    "rank": 23,
+    "rank": 25,
     "pin": {
       "x": 491.75,
       "y": 490.84375,
@@ -797,7 +907,7 @@
     "source": "https://www.youtube.com/watch?v=0wxEsYBFL5c",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 24,
+    "rank": 26,
     "pin": {
       "x": 421.75,
       "y": 296.46875,
@@ -828,7 +938,7 @@
     "zoom": 1,
     "img": "/images/3cacb6e11f85356d4f40.jpg",
     "chaos": true,
-    "rank": 25,
+    "rank": 27,
     "pin": {
       "x": 481.85,
       "y": 398.45,
@@ -862,7 +972,7 @@
     "zoom": 1,
     "img": "/images/38a0ca80cfd46462eb91.jpg",
     "chance": true,
-    "rank": 26,
+    "rank": 28,
     "pin": {
       "x": 388.3,
       "y": 674.5,
@@ -903,9 +1013,40 @@
       "label": "Gellhorn International Raceway · garages",
       "kind": "Start"
     },
-    "rank": 27,
+    "rank": 29,
     "shortId": "70ae56",
     "shortTitle": "Drift Elegy"
+  },
+  {
+    "title": "Pilot Pete’s deliveries",
+    "shortTitle": "Pete’s deliveries",
+    "shortId": "f3e15c",
+    "area": "Kelly County",
+    "cat": "Action",
+    "why": "Seven drops in a seaplane before 2 PM, or a firefight at a rural airstrip before the evening run? Pete lets you pick the order.",
+    "start": "Finish Backseat Pilot as Jason and wait for Pete’s call. Take off from Avery Allen & Co., land on the water near the supplier and steer clear of the red circles. For the Southpoint Airfield run, grab the bag at the supplier’s field and finish by 8 PM. Watch for a final text a couple of days after both runs.",
+    "tags": "Pilot Pete’s Deliveries (Avery Allen) Pete’s Deliveries (Southpoint) Stormy Weather",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/"
+      ],
+      ["Avery Allen", "https://www.youtube.com/watch?v=Yu-mY8sI51I"],
+      ["Southpoint", "https://www.youtube.com/watch?v=fRBKRPPYgAI&t=1599s"]
+    ],
+    "video": "Yu-mY8sI51I",
+    "credit": "YouTube",
+    "kind": "Image",
+    "zoom": 1,
+    "pin": {
+      "x": 374.5,
+      "y": 337.5,
+      "label": "Avery Allen & Co. airstrip",
+      "kind": "Start"
+    },
+    "rank": 30,
+    "source": "https://www.youtube.com/watch?v=Yu-mY8sI51I",
+    "img": "/images/ba29bfbf4588c9b248cb.jpg"
   },
   {
     "title": "The house that figured it out",
@@ -932,7 +1073,7 @@
     "source": "https://www.youtube.com/watch?v=sqNRl4gvG_I",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 28,
+    "rank": 31,
     "pin": {
       "x": 465.1875,
       "y": 418.84375,
@@ -967,7 +1108,7 @@
     "source": "https://www.youtube.com/watch?v=UGUvQMJ4u7k",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 29,
+    "rank": 32,
     "pin": {
       "x": 431.625,
       "y": 724.53125,
@@ -998,7 +1139,7 @@
     "zoom": 1.08,
     "img": "/images/7e41a98536f9914c2469.jpg",
     "chance": true,
-    "rank": 30,
+    "rank": 33,
     "pin": {
       "x": 501.03125,
       "y": 469.46875,
@@ -1032,7 +1173,7 @@
     "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
     "credit": "GamesRadar+",
     "zoom": 1,
-    "rank": 31,
+    "rank": 34,
     "pin": {
       "x": 487.71875,
       "y": 496.96875,
@@ -1061,7 +1202,7 @@
     "kind": "Image",
     "zoom": 1.16,
     "img": "/images/952fd028b7addffad93f.jpg",
-    "rank": 32,
+    "rank": 35,
     "pin": {
       "x": 392.8125,
       "y": 595.125,
@@ -1069,7 +1210,8 @@
       "kind": "Start"
     },
     "shortId": "e7dc10",
-    "shortTitle": "Final Flush"
+    "shortTitle": "Final Flush",
+    "sTier": true
   },
   {
     "title": "Give Jason a hockey mask",
@@ -1098,7 +1240,7 @@
       "label": "Bargain World thrift store",
       "kind": "Start"
     },
-    "rank": 33,
+    "rank": 36,
     "shortId": "05ae78",
     "shortTitle": "Hockey masks"
   },
@@ -1122,7 +1264,7 @@
     "source": "https://www.youtube.com/watch?v=Rjv6QvoWq_A",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 34,
+    "rank": 37,
     "pin": {
       "x": 550.96875,
       "y": 494.1875,
@@ -1131,6 +1273,36 @@
     },
     "shortId": "303030",
     "shortTitle": "Wrong elevator"
+  },
+  {
+    "title": "Randy’s Wish List",
+    "shortTitle": "Randy’s cars",
+    "shortId": "15e40c",
+    "area": "Vice City",
+    "cat": "Action",
+    "why": "Stealing a supercar is the easy part. Now you’ve got a tracker ticking down, a bonus for spotless paint and a very tempting gas station just before the finish.",
+    "start": "After Clonin’ Keys, Makin’ Gs, open Map → Robberies → Randy’s Wish List. Ask Randy at the showroom for a lead or find the cars yourself. The three hexagonal showrooms in northeast Southside are worth checking. Repair any dents just north of Randy’s before delivery.",
+    "tags": "Randy’s wishlist high-end cars key cloner Raul Tempesta Delivery Day",
+    "video": "GT6LgdBkUs0",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=GT6LgdBkUs0"]
+    ],
+    "img": "/images/46eaa2862c043d0cd4ea.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=xlNMpITuEcc",
+    "credit": "YouTube",
+    "zoom": 1,
+    "pin": {
+      "x": 429.7,
+      "y": 485.3,
+      "label": "Randy’s showroom",
+      "kind": "Start"
+    },
+    "rank": 38
   },
   {
     "title": "Jump a moving freight train",
@@ -1154,7 +1326,7 @@
     "credit": "YouTube",
     "zoom": 1.09,
     "chaos": true,
-    "rank": 35,
+    "rank": 39,
     "pin": {
       "x": 305.9,
       "y": 399.5,
@@ -1190,7 +1362,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 36,
+    "rank": 40,
     "pin": {
       "x": 363.28125,
       "y": 401.9375,
@@ -1201,10 +1373,10 @@
     "shortTitle": "Caleb’s revenge"
   },
   {
-    "title": "Retest Freddie’s Defenses",
+    "title": "Freddie’s bunker",
     "area": "Lake Leonida",
     "why": "A doomsday prepper takes your break-in as constructive criticism. The real fun is going back to see how he’s patched the hole you used last time.",
-    "start": "Find the unmarked compound on the north shore. On its east side, use the loader to push the lone ground-level container aside. Watch for red lights and listen for beeps.",
+    "start": "Find the unmarked compound on the north shore. On its east side, use the loader to push the lone ground-level container aside. Watch for red lights and listen for beeps. Come back for Retest Freddie’s Defenses.",
     "links": [
       [
         "PowerPyx",
@@ -1219,7 +1391,7 @@
     "kind": "Image",
     "zoom": 1.08,
     "img": "/images/6558000de6091f279c19.jpg",
-    "rank": 37,
+    "rank": 41,
     "pin": {
       "x": 435.721875,
       "y": 342.4375,
@@ -1227,19 +1399,36 @@
       "kind": "Search area"
     },
     "shortId": "1bb17c",
-    "shortTitle": "Freddie’s base"
+    "shortTitle": "Freddie’s base",
+    "tags": "Retest Freddie’s Defenses"
   },
   {
     "title": "Andy’s Cellerica initiation",
     "area": "Belville",
     "why": "An old friend has a new house and a business opportunity involving ‘Manifesticks.’ Stick with the three delivery runs to see how far Lucia gets sucked into the vape pyramid scheme.",
-    "start": "Switch to Lucia and check Andy’s texts for her Belville address. Start Climbing the Cellerichain at her house and return after each delivery.",
+    "start": "As Lucia, check Andy’s texts for her Belville address. Start Climbing the Cellerichain at her house and return after each of the three deliveries. When Andy calls, open BuckMe and send her $5,000 to finish Pay the Cellerica Fee.",
     "links": [
       [
         "PowerPyx",
         "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
       ],
-      ["Video guide", "https://www.youtube.com/watch?v=fCpJx_9p4YY"]
+      ["Video guide", "https://www.youtube.com/watch?v=fCpJx_9p4YY"],
+      [
+        "Pay the Cellerica Fee",
+        "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/"
+      ],
+      [
+        "Peach!",
+        "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/"
+      ],
+      [
+        "Read the Label",
+        "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/"
+      ],
+      [
+        "Puff Puff Pass",
+        "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"
+      ]
     ],
     "video": "fCpJx_9p4YY",
     "cat": "Story",
@@ -1248,7 +1437,7 @@
     "kind": "Image",
     "zoom": 1.16,
     "img": "/images/9c531fd4cadc398b6c2b.jpg",
-    "rank": 38,
+    "rank": 42,
     "pin": {
       "x": 467.08,
       "y": 418.54,
@@ -1256,7 +1445,11 @@
       "kind": "Start"
     },
     "shortId": "f067a7",
-    "shortTitle": "Cellerica"
+    "shortTitle": "Cellerica",
+    "hintTitle": "Continue the Cellerica story",
+    "hint": "Keep playing as Lucia between messages. After Andy texts, sit on the bench at the Belville campus for Peach! Wait for Cecilia to send you after a van in northern Vice City for Read the Label. Her next message sends you back to the Paper Boys warehouse in Belville for Puff Puff Pass.",
+    "tags": "Peach! Read the Label Puff Puff Pass Cecilia Andy’s Cellerica Jobs",
+    "sTier": true
   },
   {
     "title": "Unbox the Purple Drank Emerus",
@@ -1292,7 +1485,7 @@
       "label": "Chatfield Storage & Logistics",
       "kind": "Start"
     },
-    "rank": 39,
+    "rank": 43,
     "shortId": "ed2396",
     "shortTitle": "Purple Drank"
   },
@@ -1318,7 +1511,7 @@
     "source": "https://www.youtube.com/watch?v=1dCRw2JHno8",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 40,
+    "rank": 44,
     "pin": {
       "x": 388.96875,
       "y": 682.59375,
@@ -1359,7 +1552,7 @@
     "credit": "YouTube",
     "zoom": 1.09,
     "chaos": true,
-    "rank": 41,
+    "rank": 45,
     "pin": {
       "x": 420.7,
       "y": 667.3,
@@ -1393,7 +1586,7 @@
     "source": "https://www.youtube.com/watch?v=nP5JuoHx124",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 42,
+    "rank": 46,
     "pin": {
       "x": 379.1875,
       "y": 307.59375,
@@ -1427,7 +1620,7 @@
     "source": "https://www.youtube.com/watch?v=YD7ZZ2mMCJo",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 43,
+    "rank": 47,
     "pin": {
       "x": 450.2625,
       "y": 485.928125,
@@ -1458,7 +1651,7 @@
     "source": "https://www.youtube.com/watch?v=rc5mAsFNqE8",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 44,
+    "rank": 48,
     "pin": {
       "x": 370.5,
       "y": 427.9,
@@ -1487,7 +1680,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/737e29af488f673aa6e6.webp",
-    "rank": 45,
+    "rank": 49,
     "pin": {
       "x": 236.875,
       "y": 721.6875,
@@ -1517,7 +1710,7 @@
     "source": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
     "credit": "GamesRadar+",
     "zoom": 1.09,
-    "rank": 46,
+    "rank": 50,
     "pin": {
       "x": 434.6,
       "y": 698.7,
@@ -1552,7 +1745,7 @@
     "source": "https://www.youtube.com/watch?v=fRBKRPPYgAI",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 47,
+    "rank": 51,
     "pin": {
       "x": 487.56,
       "y": 375.57,
@@ -1560,7 +1753,8 @@
       "kind": "Start"
     },
     "shortId": "f2e474",
-    "shortTitle": "Pilot Pete"
+    "shortTitle": "Pilot Pete",
+    "tags": "The Last Mile Passing the Torch Recover Pete’s Plane"
   },
   {
     "title": "The Capri warehouse ritual",
@@ -1583,7 +1777,7 @@
     "source": "https://www.youtube.com/watch?v=X5FUdE097VE",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 48,
+    "rank": 52,
     "pin": {
       "x": 305.28125,
       "y": 496.125,
@@ -1617,7 +1811,7 @@
     "source": "https://www.youtube.com/watch?v=qNItqa2Jth0",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 49,
+    "rank": 53,
     "pin": {
       "x": 544.15625,
       "y": 594.78125,
@@ -1650,7 +1844,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/d346fca1cf0d8d4b1d3b.jpg",
-    "rank": 50,
+    "rank": 54,
     "pin": {
       "x": 297.6,
       "y": 388.3,
@@ -1682,7 +1876,7 @@
     "source": "https://www.youtube.com/watch?v=UXzqSXubGuI",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 51,
+    "rank": 55,
     "pin": {
       "x": 468.28125,
       "y": 497.71875,
@@ -1709,7 +1903,7 @@
     "source": "https://www.youtube.com/watch?v=0syybHjmA9k",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 52,
+    "rank": 56,
     "pin": {
       "x": 284.9375,
       "y": 634.75,
@@ -1747,7 +1941,7 @@
       "label": "De’Luge Swimwear · Vice Beach",
       "kind": "Start"
     },
-    "rank": 53,
+    "rank": 57,
     "shortId": "6faabb",
     "shortTitle": "Gold chains"
   },
@@ -1773,7 +1967,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 54,
+    "rank": 58,
     "pin": {
       "x": 421.5,
       "y": 361.1,
@@ -1805,7 +1999,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 55,
+    "rank": 59,
     "pin": {
       "x": 294.40625,
       "y": 515.8125,
@@ -1840,7 +2034,7 @@
     "source": "https://www.youtube.com/watch?v=nxX5b8KsVmU",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 56,
+    "rank": 60,
     "pin": {
       "x": 426.25,
       "y": 712.40625,
@@ -1875,7 +2069,7 @@
     "source": "https://beebom.com/gta-6-tiny-arthur-morgan-easter-egg/",
     "credit": "Beebom",
     "zoom": 1,
-    "rank": 57,
+    "rank": 61,
     "pin": {
       "x": 502.34375,
       "y": 394.75,
@@ -1909,7 +2103,7 @@
     "source": "https://www.youtube.com/watch?v=eVA-TtaGNc4",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 58,
+    "rank": 62,
     "pin": {
       "x": 567.8,
       "y": 480.1,
@@ -1941,7 +2135,7 @@
     "zoom": 1.08,
     "img": "/images/005616145c68384f794a.jpg",
     "chaos": true,
-    "rank": 59,
+    "rank": 63,
     "pin": {
       "x": 419.940625,
       "y": 278.5625,
@@ -1971,7 +2165,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/05cb423424669038db7e.jpg",
-    "rank": 60,
+    "rank": 64,
     "pin": {
       "x": 384.4375,
       "y": 281.03125,
@@ -1980,6 +2174,36 @@
     },
     "shortId": "5b46b2",
     "shortTitle": "Invisible block"
+  },
+  {
+    "title": "Bad Driver!",
+    "shortTitle": "Bad Driver",
+    "shortId": "4daed8",
+    "area": "Millport",
+    "cat": "Story",
+    "why": "Missable in Chapter 4. Andrea wants payback for a botched getaway. Catch Felipe and decide whether you’d rather have $20,000 or a classic Impaler.",
+    "start": "Use a Chapter 4 save after Party Hard and before Power Play. This one closes permanently at Power Play. When Andrea calls, head to the marked bar in Millport and walk toward the back. Chase Felipe into the woods. Spare him to unlock Collect Felipe’s Gift.",
+    "tags": "Find Felipe Andrea chapter 4 missable",
+    "video": "d9YmUEgITlI",
+    "links": [
+      [
+        "PowerPyx",
+        "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=d9YmUEgITlI"]
+    ],
+    "img": "/images/83e5bf6f03fb297eab4d.jpg",
+    "kind": "Image",
+    "source": "https://www.youtube.com/watch?v=SSKB6EMNcRM",
+    "credit": "YouTube",
+    "zoom": 1,
+    "pin": {
+      "x": 477.403125,
+      "y": 309.459375,
+      "label": "Millport bar",
+      "kind": "Start"
+    },
+    "rank": 65
   },
   {
     "title": "The radar base experiment",
@@ -2001,7 +2225,7 @@
     "source": "https://www.youtube.com/watch?v=u_Wzt1WIPbs",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 61,
+    "rank": 66,
     "pin": {
       "x": 357.4,
       "y": 591.6,
@@ -2036,7 +2260,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 62,
+    "rank": 67,
     "pin": {
       "x": 529.253125,
       "y": 388.71875,
@@ -2071,7 +2295,7 @@
     "source": "https://www.gta6zoom.com/en/encounters/gta-6-hammer-lady-hamlet-encounter/",
     "credit": "GTA6Zoom",
     "zoom": 1.09,
-    "rank": 63,
+    "rank": 68,
     "pin": {
       "x": 427.40625,
       "y": 611.3125,
@@ -2106,7 +2330,7 @@
     "source": "https://wikigames.net/grand-theft-auto-vi-influencer-swallowed-by-python-snake/",
     "credit": "WikiGames",
     "zoom": 1.09,
-    "rank": 64,
+    "rank": 69,
     "pin": {
       "x": 385.65625,
       "y": 629.9375,
@@ -2145,7 +2369,7 @@
     "source": "https://www.youtube.com/watch?v=EkJII-rhMXg",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 65,
+    "rank": 70,
     "pin": {
       "x": 424.8,
       "y": 281.5,
@@ -2179,7 +2403,7 @@
     "source": "https://www.youtube.com/watch?v=RFLlDuY8I-Q",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 66,
+    "rank": 71,
     "pin": {
       "x": 480.6,
       "y": 465.3,
@@ -2209,7 +2433,7 @@
     "source": "https://leonidatake.com/secrets/kalaga-waterfall-secret-party-cave/",
     "credit": "Guide",
     "zoom": 1,
-    "rank": 67,
+    "rank": 72,
     "pin": {
       "x": 400.90625,
       "y": 306.78125,
@@ -2240,7 +2464,7 @@
     "source": "https://beebom.com/gta-6-dexter-easter-eggs/",
     "credit": "Beebom",
     "zoom": 1,
-    "rank": 68,
+    "rank": 73,
     "pin": {
       "x": 556.71875,
       "y": 443.15625,
@@ -2270,7 +2494,7 @@
     "kind": "Illustration",
     "zoom": 1,
     "img": "/images/4057b4971aa86c9fbef5.webp",
-    "rank": 69,
+    "rank": 74,
     "pin": {
       "x": 371.5,
       "y": 392.1,
@@ -2299,7 +2523,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/66d064778ad8c04484a9.jpg",
-    "rank": 70,
+    "rank": 75,
     "pin": {
       "x": 428.90625,
       "y": 659.96875,
@@ -2327,7 +2551,7 @@
     "source": "https://www.youtube.com/watch?v=LLvjjN7Nm3Y",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 71,
+    "rank": 76,
     "pin": {
       "x": 420.75,
       "y": 712.6875,
@@ -2361,7 +2585,7 @@
     "source": "https://www.youtube.com/watch?v=EJGt_2vwQN8",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 72,
+    "rank": 77,
     "pin": {
       "x": 307.1,
       "y": 376.4,
@@ -2390,7 +2614,7 @@
     "source": "https://www.youtube.com/watch?v=Ff57L6nv6m0",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 73,
+    "rank": 78,
     "pin": {
       "x": 427.2,
       "y": 632.8,
@@ -2424,7 +2648,7 @@
     "source": "https://www.youtube.com/watch?v=lg-urMGYoaY",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 74,
+    "rank": 79,
     "pin": {
       "x": 499.8,
       "y": 452,
@@ -2460,7 +2684,7 @@
     "source": "https://www.youtube.com/watch?v=hsDXyoiQGcc",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 75,
+    "rank": 80,
     "pin": {
       "x": 408.690625,
       "y": 464.9375,
@@ -2491,7 +2715,7 @@
     "source": "https://www.youtube.com/watch?v=ZHRcZCXxFDQ",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 76,
+    "rank": 81,
     "pin": {
       "x": 432.3125,
       "y": 585,
@@ -2525,7 +2749,7 @@
     "source": "https://www.youtube.com/watch?v=tyP-3MR4x28",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 77,
+    "rank": 82,
     "pin": {
       "x": 487.5,
       "y": 458.7,
@@ -2557,7 +2781,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 78,
+    "rank": 83,
     "pin": {
       "x": 450.8,
       "y": 675.8,

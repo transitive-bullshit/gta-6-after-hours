@@ -1,10 +1,10 @@
 # GTA 6 After Hours
 
-Find 78 reasons to head back to Leonida after the credits. Explore by mood or neighborhood, open a pin for directions and track what you’ve done.
+Find 83 reasons to head back to Leonida after the credits. Explore by mood or neighborhood, open a pin for directions and track what you’ve done.
 
 [Open the guide](https://gta-6-after-hours.transitivebullsh.it)
 
-![Grand Theft Auto VI · Leonida After Hours · 78 things to do after the credits](public/images/cc06d7b35baf9d67c7bf.png)
+![Grand Theft Auto VI · Leonida After Hours · 83 things to do after the credits](public/images/51f34d18600668a6253e.png)
 
 The guide pairs player discoveries with walkthroughs, then maps each starting point. Purple pins highlight chance encounters and suggested routes.
 

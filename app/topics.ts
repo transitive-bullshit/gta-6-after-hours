@@ -25,7 +25,15 @@ export const topics = {
       'e7dc10',
       '1bb17c',
       'f067a7',
-      '9d2d50'
+      '9d2d50',
+      '4dadc0',
+      'c314b8',
+      '15e40c',
+      'f3e15c',
+      '21210c',
+      'f2e474',
+      '5de433',
+      'f08176'
     ]
   },
   'easter-eggs': {

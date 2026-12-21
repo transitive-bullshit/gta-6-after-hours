@@ -37,6 +37,7 @@ const categories = ['All', 'Story', 'Comedy', 'Mystery', 'Secrets', 'Action']
 
 const collections = [
   'All picks',
+  'S-tier',
   'Collectibles',
   'Trips',
   'Chaos',

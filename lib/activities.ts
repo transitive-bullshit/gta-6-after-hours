@@ -20,6 +20,7 @@ export interface Activity {
   zoom: number
   tags?: string
   collectible?: boolean
+  sTier?: boolean
   trip?: boolean
   chance?: boolean
   chaos?: boolean
@@ -76,6 +77,7 @@ const index = new Map(
         t.area,
         t.why,
         t.start,
+        t.hint,
         t.pin?.label,
         t.codes?.map((code) => code.name).join(' '),
         t.tags,
@@ -104,6 +106,8 @@ export function filterPicks(
       return false
 
     switch (collection) {
+      case 'S-tier':
+        return t.sTier
       case 'Collectibles':
         return t.collectible
       case 'Trips':
