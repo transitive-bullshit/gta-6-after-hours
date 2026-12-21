@@ -11,6 +11,10 @@ const directions: Record<string, string> = {
 
 export const external = { target: '_blank', rel: 'noopener noreferrer' }
 export const loadMap = () => import('./atlas')
+
+// Hover and focus warm the map; actual navigation owns import errors.
+export const preloadMap = () => loadMap().catch(() => undefined)
+
 export const Card = memo(function Card({
   pick: t,
   rank = t.rank,
@@ -36,6 +40,7 @@ export const Card = memo(function Card({
     <article id={'pick-' + entryKey(t)} className={checked ? 'done' : ''}>
       <div className='cardIntro'>
         <button
+          type='button'
           className='photo'
           onClick={(event) => {
             const image = event.currentTarget.querySelector('img')
@@ -74,8 +79,8 @@ export const Card = memo(function Card({
             <a
               className='gopin'
               href={mapHash(t)}
-              onPointerEnter={loadMap}
-              onFocus={loadMap}
+              onPointerEnter={preloadMap}
+              onFocus={preloadMap}
               aria-label={'Show ' + t.title + ' on map'}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
@@ -154,7 +159,12 @@ export const Card = memo(function Card({
         </details>
       </div>
       {close ? (
-        <button className='closePick' aria-label='Close card' onClick={close}>
+        <button
+          type='button'
+          className='closePick'
+          aria-label='Close card'
+          onClick={close}
+        >
           ×
         </button>
       ) : null}

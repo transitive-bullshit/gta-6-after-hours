@@ -1,8 +1,11 @@
 import config from '@fisch0920/config/oxfmt'
+import { Buffer } from 'node:buffer'
+import console from 'node:console'
 import { createHash, randomBytes } from 'node:crypto'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import process from 'node:process'
+import { fileURLToPath, URL } from 'node:url'
 
 import { format } from 'oxfmt'
 import sharp from 'sharp'

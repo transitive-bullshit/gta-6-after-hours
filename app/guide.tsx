@@ -21,7 +21,7 @@ import {
   readRoute,
   type Activity
 } from '../lib/activities'
-import { Card, loadMap } from './card'
+import { Card, loadMap, preloadMap } from './card'
 
 const Atlas = dynamic(loadMap, {
   ssr: false,
@@ -255,6 +255,7 @@ export default function Guide({
           <div className='tabs'>
             {choices.categories.map((c) => (
               <button
+                type='button'
                 key={c}
                 aria-pressed={category === c}
                 onClick={() => setCategory(c)}
@@ -301,16 +302,21 @@ export default function Guide({
         </nav>
         <div id='views'>
           <div className='switch' role='group' aria-label='Guide view'>
-            <button aria-pressed={!route.map} onClick={() => switchMode(false)}>
+            <button
+              type='button'
+              aria-pressed={!route.map}
+              onClick={() => switchMode(false)}
+            >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
                 <path d='M7 5h11M7 10h11M7 15h11M2 5h1M2 10h1M2 15h1' />
               </svg>
               List
             </button>
             <button
+              type='button'
               aria-pressed={route.map}
-              onPointerEnter={loadMap}
-              onFocus={loadMap}
+              onPointerEnter={preloadMap}
+              onFocus={preloadMap}
               onClick={() => switchMode(true)}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
@@ -373,7 +379,7 @@ export default function Guide({
         {route.map && items.length > 0 && !mapItems.length && !place ? (
           <p>
             This activity works anywhere.{' '}
-            <button id='clear' onClick={() => switchMode(false)}>
+            <button type='button' id='clear' onClick={() => switchMode(false)}>
               View in List
             </button>
           </p>
@@ -381,13 +387,14 @@ export default function Guide({
         {!items.length && !place ? (
           <p>
             No matches.{' '}
-            <button id='clear' onClick={clear}>
+            <button type='button' id='clear' onClick={clear}>
               Show all {catalog.length}
             </button>
           </p>
         ) : null}
         {children}
       </main>
+      {/* oxlint-disable-next-line jsx-a11y/no-noninteractive-element-interactions, jsx-a11y/click-events-have-key-events -- Native modal provides Escape and a focusable close button; this handler also dismisses clicks outside links. */}
       <dialog
         ref={dialog}
         aria-label='Image preview'
@@ -401,7 +408,9 @@ export default function Guide({
             <LightboxImage key={photo.pick.img} {...photo} />
             <div>
               <span>{photo.pick.title}</span>
-              <button aria-label='Close image'>×</button>
+              <button type='button' aria-label='Close image'>
+                ×
+              </button>
             </div>
           </>
         ) : null}
