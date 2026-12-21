@@ -1136,11 +1136,15 @@
     "title": "Meet the dumpster lawyer",
     "area": "North Bayside",
     "why": "Somebody in a suit needs a favor. His choice of office is the first joke in a running gag that spans several neighborhoods.",
-    "start": "Walk around the Chapter 3 safehouse and listen for a voice coming from a dumpster. Bring medication and choose Give Pills. If you’ve met him already, check the guide for his other stops.",
+    "start": "Bring medication to the alley just southwest of Bayside Apartments, the Chapter 3 safehouse. Look for a green dumpster against a red wall beside a yellow concrete barrier. When the man in the suit calls out, choose “Give Pills.”",
     "links": [
       [
         "Into Indie Games",
         "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-dumpster-lawyer-locations-k17-mcd-pistol/"
+      ],
+      [
+        "First dumpster",
+        "https://gta6.fbritoferreira.com/screenshots/gta6-random-event-150.webp"
       ],
       ["YouTube", "https://www.youtube.com/watch?v=oLEHR3-xQg0"]
     ],
@@ -1154,14 +1158,16 @@
     "chance": true,
     "rank": 33,
     "pin": {
-      "x": 501.03125,
-      "y": 469.46875,
-      "label": "Dumpster northeast of Bayside Apartments",
-      "kind": "Search area"
+      "x": 496.8125,
+      "y": 474.71875,
+      "label": "Green dumpster southwest of Bayside Apartments",
+      "kind": "Start"
     },
     "shortId": "bea064",
     "shortTitle": "Dumpster lawyer",
-    "tags": "trash can garbage bin attorney suit pills medicine homeless man"
+    "tags": "trash can garbage bin attorney suit pills medicine homeless man dumpster man Zombix Dumpster K17 MCD pistol",
+    "hintTitle": "Where to find him again",
+    "hint": "With at least one wanted star, try the alley east of Inkomplete Tattoo Co. in Rockridge and accept his offer to hide. For the third meeting, carry a stash bag with jewelry or drugs behind Black Spot Tattoo in North Ocean Beach. He can appear at other dumpsters too."
   },
   {
     "title": "Take The Vault on the road",
