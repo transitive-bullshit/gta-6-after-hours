@@ -60,6 +60,7 @@ import photo_acf803e752564df65249 from '../public/images/acf803e752564df65249.jp
 import photo_af8eb0008ac27b392f9e from '../public/images/af8eb0008ac27b392f9e.jpg'
 import photo_b0fc6a5cec698284a8ca from '../public/images/b0fc6a5cec698284a8ca.jpg'
 import photo_b516db65cd7d8477a2ea from '../public/images/b516db65cd7d8477a2ea.jpg'
+import photo_b801c5e9fe4490b3d7c0 from '../public/images/b801c5e9fe4490b3d7c0.webp'
 import photo_b80a226484aae31a8c1f from '../public/images/b80a226484aae31a8c1f.jpg'
 import photo_ba29bfbf4588c9b248cb from '../public/images/ba29bfbf4588c9b248cb.jpg'
 import photo_c116eb3dfde918558944 from '../public/images/c116eb3dfde918558944.jpg'
@@ -146,6 +147,7 @@ export const photos: Record<string, StaticImageData> = {
   '/images/af8eb0008ac27b392f9e.jpg': photo_af8eb0008ac27b392f9e,
   '/images/b0fc6a5cec698284a8ca.jpg': photo_b0fc6a5cec698284a8ca,
   '/images/b516db65cd7d8477a2ea.jpg': photo_b516db65cd7d8477a2ea,
+  '/images/b801c5e9fe4490b3d7c0.webp': photo_b801c5e9fe4490b3d7c0,
   '/images/b80a226484aae31a8c1f.jpg': photo_b80a226484aae31a8c1f,
   '/images/ba29bfbf4588c9b248cb.jpg': photo_ba29bfbf4588c9b248cb,
   '/images/c116eb3dfde918558944.jpg': photo_c116eb3dfde918558944,

@@ -1294,6 +1294,40 @@
     "shortTitle": "Hockey masks"
   },
   {
+    "title": "Palmer Fishing Warehouse",
+    "area": "Bobcat Key",
+    "cat": "Action",
+    "why": "The safe is the obvious prize at La Polilla Negra’s fishing warehouse. Leave as soon as you crack it and you’ll walk right past a gold rifle and a luxury watch.",
+    "start": "Cross the bridge to Bobcat Key west of Watson Bay. Slip through the gap in the west fence and enter the northern building. Downstairs, grab the GLR 40 grenade launcher from the workbench opposite the computer. Upstairs, use 1886 to open the safe for cash. Pick up Lucia’s Crowex Octane “Elite” watch on the coffee table, then look under the hanging lamp by the windows. The weapon case holds the gold La Polilla Negra KZ-59 assault rifle. For extra cash, check the southern warehouse for cocaine bricks to sell.",
+    "links": [
+      [
+        "Safe & loot",
+        "https://beebom.com/gta-6-palmer-fishing-warehouse-safe-code/"
+      ],
+      [
+        "GTA BOOM",
+        "https://www.gtaboom.com/gta-6-palmer-fishing-warehouse-robbery-52a9/"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=K4dVdvN-J0c"]
+    ],
+    "img": "/images/b801c5e9fe4490b3d7c0.webp",
+    "kind": "Image",
+    "source": "https://beebom.com/gta-6-palmer-fishing-warehouse-safe-code/",
+    "credit": "Beebom",
+    "zoom": 1,
+    "collectible": true,
+    "tier": "B",
+    "pin": {
+      "x": 344.6,
+      "y": 610,
+      "label": "Palmer Fishing Warehouse",
+      "kind": "Start"
+    },
+    "shortId": "ad7c21",
+    "shortTitle": "Palmer Fishing",
+    "tags": "golden AK-47 gold AK47 KZ59 GLR40 safe code fishing warehouse robbery illegal operation key valuables jewelry watches"
+  },
+  {
     "title": "The wrong elevator",
     "area": "West Ocean Beach",
     "why": "A red balloon, an out-of-order sign and an awful lot of floors between you and the roof. This is a short, sharp horror gag. Expect a jump scare.",

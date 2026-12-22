@@ -51,6 +51,7 @@ const overrides: Record<string, keyof typeof symbols> = {
   '0c33b6': 'house',
   '51c708': 'house',
   '6faabb': 'gem',
+  ad7c21: 'gem',
   '5b63c1': 'gem',
   f50809: 'gem',
   e1b3e2: 'music',

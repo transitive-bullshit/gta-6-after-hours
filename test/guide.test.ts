@@ -87,6 +87,7 @@ it('filters for new and existing collectible hunts', () => {
     '249f68',
     '6faabb',
     '70ae56',
+    'ad7c21',
     'b35c95',
     'ca4b01',
     'cc4d70',
