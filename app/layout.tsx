@@ -1,4 +1,5 @@
 import { author, origin, siteName } from './site'
+import { Analytics } from '@vercel/analytics/next'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import 'leaflet/dist/leaflet.css'
@@ -16,7 +17,10 @@ export default function Layout({ children }: { children: ReactNode }) {
       <head>
         <link rel='describedby' href='/llms.txt' />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   )
 }
