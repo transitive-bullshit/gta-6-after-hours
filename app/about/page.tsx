@@ -23,8 +23,8 @@ export default function About() {
           About <em>&amp; credits</em>
         </h1>
         <p>
-          Leonida After Hours is an unofficial guide to {activities.length}{' '}
-          things to do after the GTA VI credits roll. Compiled in December 2026.
+          Leonida After Hours is an unofficial guide to things to do after the
+          GTA VI credits roll. Compiled in December 2026.
         </p>
         <p>
           Created by{' '}
@@ -85,9 +85,9 @@ export default function About() {
         <section>
           <h2>How the picks were chosen</h2>
           <p>
-            I ranked all {activities.length} by how much fun they are to play,
-            how surprising the payoff is and how often players singled them out.
-            S is for must-plays, A for strong recommendations, B for worthwhile
+            I ranked these picks by how much fun they are to play, how
+            surprising the payoff is and how often players singled them out. S
+            is for must-plays, A for strong recommendations, B for worthwhile
             detours and C for quick stops if you’re nearby. Players’{' '}
             <a
               target='_blank'

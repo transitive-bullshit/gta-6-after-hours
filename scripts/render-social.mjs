@@ -3,7 +3,6 @@ import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { Renderer } from '@takumi-rs/core'
 import sharp from 'sharp'
-import activities from '../lib/activities.json' with { type: 'json' }
 
 const renderer = new Renderer()
 
@@ -18,7 +17,7 @@ for (const [name, slug, weight] of [
 
 const ink = '#231e36'
 const cream = '#faf6eb'
-const caption = `${activities.length} things to do after the credits`
+const caption = 'What to do after the credits roll'
 
 async function artwork(svg, x, y, width, height) {
   const png = await sharp(Buffer.from(svg), { density: 360 })

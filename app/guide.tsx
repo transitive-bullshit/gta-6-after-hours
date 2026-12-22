@@ -431,7 +431,7 @@ export default function Guide({
           <p>
             No matches.{' '}
             <button type='button' id='clear' onClick={clear}>
-              Show all {catalog.length}
+              Show all picks
             </button>
           </p>
         ) : null}

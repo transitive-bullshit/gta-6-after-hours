@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import socialImage from '../lib/social-image.json'
-import { activities } from '../lib/activities'
 import { topics, topicSlugs, type GuideKey } from './topics'
 
 export const origin = 'https://gta-6-after-hours.transitivebullsh.it'
@@ -23,14 +22,9 @@ export const pages: Record<GuideKey | 'about', PageInfo> = {
   ...topicPages,
   guide: {
     url: origin + '/',
-    title:
-      'GTA 6: What to Do After the Main Story | ' +
-      activities.length +
-      ' Ranked Picks',
+    title: 'GTA 6: What to Do After the Main Story | Leonida After Hours',
     description:
-      'Finished GTA 6? Find ' +
-      activities.length +
-      ' of the best side quests, easter eggs and activities in Leonida, with an interactive map, spoiler-light directions and a personal checklist.'
+      'Finished GTA 6? Find the best side quests, easter eggs and activities in Leonida, with an interactive map, spoiler-light directions and a personal checklist.'
   },
   about: {
     url: origin + '/about',
