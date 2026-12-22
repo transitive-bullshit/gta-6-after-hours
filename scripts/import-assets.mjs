@@ -102,6 +102,8 @@ for (const pick of activities) {
 
   delete pick.search
   delete pick.id
+  delete pick.rank
+  delete pick.sTier
 
   const previous = pick.shortId
     ? byShortId.get(pick.shortId)
@@ -109,6 +111,7 @@ for (const pick of activities) {
       existing.find((entry) => entry.img === pick.img))
 
   pick.shortId ??= previous?.shortId ?? newShortId()
+  pick.tier ??= previous?.tier ?? 'C'
   pick.shortTitle ??= previous?.shortTitle ?? pick.title
 
   if (imported.has(pick.shortId))

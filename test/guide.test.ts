@@ -2,6 +2,7 @@ import { findPlace } from '../lib/places'
 import { expect, it } from 'vitest'
 import {
   activities,
+  tiers,
   filterPicks,
   mappedActivities,
   parseProgress,
@@ -42,8 +43,7 @@ it('stores only known short IDs and hides completed picks regardless of rank', (
 it('includes local images, sources and every map level', () => {
   expect(overview).toMatch(/^\/overview-[a-f0-9]{16}\.webp$/)
 
-  for (const [i, p] of activities.entries()) {
-    expect(p.rank).toBe(i + 1)
+  for (const p of activities) {
     expect(p.img).toMatch(/^\/images\/[a-f0-9]{20}\.(jpg|webp)$/)
     expect(p.links.length).toBeGreaterThan(0)
 
@@ -102,12 +102,26 @@ it('filters for new and existing collectible hunts', () => {
   expect(filterPicks('All', 'Collectibles', 'Midas')[0]?.shortId).toBe('6faabb')
 })
 
+it('restores the tier board from either default view', () => {
+  expect(readRoute('').view).toBe('list')
+  expect(readRoute('', true).view).toBe('map')
+  expect(readRoute('#list', true).view).toBe('list')
+
+  for (const mapFirst of [true, false]) {
+    expect(readRoute('#tiers', mapFirst)).toEqual({ view: 'tiers', pick: null })
+  }
+})
+
 it('uses unique short-name links independent of rankings', () => {
   expect(new Set(activities.map((t) => t.slug)).size).toBe(activities.length)
 
   for (const pick of activities) {
     expect(pick.slug).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
-    expect(entryKey({ ...pick, rank: 999 })).toBe(entryKey(pick))
+
+    expect(entryKey({ ...pick, tier: pick.tier === 'S' ? 'C' : 'S' })).toBe(
+      entryKey(pick)
+    )
+
     expect(readRoute(mapHash(pick)).pick).toBe(pick.pin ? pick : null)
   }
 })
@@ -116,9 +130,9 @@ it('resolves map links by short ID only', () => {
   const kraken = readRoute('#map/kraken-wreck-74cab0').pick
   expect(mapHash(kraken)).toBe('#map/kraken-wreck-74cab0')
   expect(readRoute('#map/old-name-74cab0').pick).toBe(kraken)
-  expect(readRoute('#map')).toEqual({ map: true, pick: null })
-  expect(readRoute('#map/42')).toEqual({ map: false, pick: null })
-  expect(readRoute('')).toEqual({ map: false, pick: null })
+  expect(readRoute('#map')).toEqual({ view: 'map', pick: null })
+  expect(readRoute('#map/42')).toEqual({ view: 'list', pick: null })
+  expect(readRoute('')).toEqual({ view: 'list', pick: null })
 })
 
 it('keeps the cheat sheet searchable and checkable without a map location', () => {
@@ -129,6 +143,19 @@ it('keeps the cheat sheet searchable and checkable without a map location', () =
   expect(parseProgress('["df8bfb"]').has('df8bfb')).toBe(true)
   expect(cheats?.codes?.[0]).toEqual({ name: '$250,000', sequence: '↑→↓←↑←↓→' })
   expect(readRoute('#map/cheat-codes-' + cheats?.shortId).pick).toBeNull()
+})
+
+it('lists every activity exactly once in S, A, B, C order', () => {
+  expect(tiers).toEqual(['S', 'A', 'B', 'C'])
+
+  const groups = tiers.map((tier) => {
+    const picks = filterPicks('All', tier + '-tier', '')
+    expect(picks.length).toBeGreaterThan(0)
+    expect(picks.every((p) => p.tier === tier)).toBe(true)
+    return picks
+  })
+
+  expect(groups.flat()).toEqual(activities)
 })
 
 it('finds each S-tier mission under its questline without duplicating progress', () => {
@@ -164,10 +191,6 @@ it('finds each S-tier mission under its questline without duplicating progress',
       'Puff Puff Pass'
     ]
   }
-
-  expect(filterPicks('All', 'S-tier', '')).toHaveLength(
-    Object.keys(chains).length
-  )
 
   for (const [id, names] of Object.entries(chains)) {
     for (const name of names) {

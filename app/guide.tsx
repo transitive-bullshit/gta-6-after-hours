@@ -1,4 +1,5 @@
 'use client'
+import { TierBoard } from './tier-board'
 import { findPlace } from '../lib/places'
 import dynamic from 'next/dynamic'
 import { LightboxImage, type PhotoPreview } from './result-image'
@@ -14,11 +15,13 @@ import {
 } from 'react'
 import {
   activities,
+  tiers,
   filterPicks,
   hasPin,
   parseProgress,
   mapHash,
   readRoute,
+  type View,
   type Activity
 } from '../lib/activities'
 import { Card, loadMap, preloadMap } from './card'
@@ -37,7 +40,7 @@ const categories = ['All', 'Story', 'Comedy', 'Mystery', 'Secrets', 'Action']
 
 const collections = [
   'All picks',
-  'S-tier',
+  ...tiers.map((tier) => tier + '-tier'),
   'Collectibles',
   'Trips',
   'Chaos',
@@ -72,11 +75,11 @@ export default function Guide({
   const [photo, preview] = useState<PhotoPreview | null>(null)
 
   const [route, setRoute] = useState<{
-    map: boolean
+    view: View
     pick: Activity | null
     ready?: boolean
   }>({
-    map: mapFirst,
+    view: mapFirst ? 'map' : 'list',
     pick: null
   })
 
@@ -110,9 +113,10 @@ export default function Guide({
   )
 
   const mapItems = useMemo(() => items.filter(hasPin), [items])
-  const count = route.map ? mapItems.length : items.length
+  const isMap = route.view === 'map'
+  const count = isMap ? mapItems.length : items.length
   const listOnly = items.length - count
-  const place = route.map ? findPlace(deferred) : undefined
+  const place = isMap ? findPlace(deferred) : undefined
 
   const selected =
     route.pick && hasPin(route.pick) && items.includes(route.pick)
@@ -138,16 +142,16 @@ export default function Guide({
     }
 
     function hashChanged() {
-      const next = readRoute(location.hash)
+      const next = readRoute(location.hash, mapFirst)
       if (next.pick && !isVisible(next.pick)) clear()
 
       setRoute({
         ...next,
-        map: next.map || (mapFirst && !location.hash),
         ready: true
       })
 
-      if (next.map) requestAnimationFrame(scrollViews)
+      if (next.view === 'map' && location.hash)
+        requestAnimationFrame(scrollViews)
     }
 
     hashChanged()
@@ -179,26 +183,13 @@ export default function Guide({
     [done]
   )
 
-  function navigate(map: boolean, pick: Activity | null) {
-    setRoute({ map, pick, ready: true })
-
-    if (!map)
-      history.replaceState(
-        null,
-        '',
-        location.pathname + location.search + (mapFirst ? '#list' : '')
-      )
-  }
-
-  function choose(t: Activity | null) {
-    navigate(true, t)
+  function choose(pick: Activity | null) {
+    setRoute({ view: 'map', pick, ready: true })
   }
 
   useEffect(() => {
-    if (!route.map) return
+    if (!route.ready || route.view !== 'map') return
     const canonical = mapFirst && !route.pick ? '' : mapHash(route.pick)
-    // Leave incoming deep links intact until the first hash read has run.
-    if (!route.ready) return
 
     if (location.hash !== canonical)
       history.replaceState(
@@ -209,10 +200,10 @@ export default function Guide({
   }, [route, mapFirst])
 
   if (route.pick && !selected && deferred === query)
-    setRoute({ map: route.map, pick: null, ready: true })
+    setRoute({ ...route, pick: null })
 
-  function switchMode(map: boolean) {
-    if (map === route.map) return
+  function switchMode(view: View) {
+    if (view === route.view) return
 
     // Keep the browser from clamping the current scroll offset when the
     // shorter view replaces the list, including while the map is loading.
@@ -223,7 +214,17 @@ export default function Guide({
       page.style.minHeight = top < 0 ? `calc(100dvh + ${-top}px)` : ''
     }
 
-    navigate(map, selected)
+    if (view !== 'map') {
+      const hash = view === 'tiers' ? '#tiers' : mapFirst ? '#list' : ''
+
+      history.replaceState(
+        history.state,
+        '',
+        location.pathname + location.search + hash
+      )
+    }
+
+    setRoute({ view, pick: selected, ready: true })
   }
 
   useEffect(() => {
@@ -276,7 +277,7 @@ export default function Guide({
                 aria-label='Search the guide'
                 value={query}
                 onChange={(e) => {
-                  if (route.map && route.pick) choose(null)
+                  if (isMap && route.pick) choose(null)
                   setQuery(e.target.value)
                 }}
               />
@@ -304,8 +305,8 @@ export default function Guide({
           <div className='switch' role='group' aria-label='Guide view'>
             <button
               type='button'
-              aria-pressed={!route.map}
-              onClick={() => switchMode(false)}
+              aria-pressed={route.view === 'list'}
+              onClick={() => switchMode('list')}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
                 <path d='M7 5h11M7 10h11M7 15h11M2 5h1M2 10h1M2 15h1' />
@@ -314,18 +315,29 @@ export default function Guide({
             </button>
             <button
               type='button'
-              aria-pressed={route.map}
+              aria-pressed={isMap}
               onPointerEnter={preloadMap}
               onFocus={preloadMap}
-              onClick={() => switchMode(true)}
+              onClick={() => switchMode('map')}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
                 <path d='M2 5l5-2 6 2 5-2v12l-5 2-6-2-5 2zM7 3v12M13 5v12' />
               </svg>
               Map
             </button>
+            <button
+              type='button'
+              id='tiersToggle'
+              aria-pressed={route.view === 'tiers'}
+              onClick={() => switchMode('tiers')}
+            >
+              <svg aria-hidden='true' viewBox='0 0 20 20'>
+                <path d='M2 4h16M2 10h12M2 16h8' strokeWidth='3' />
+              </svg>
+              Tiers
+            </button>
           </div>
-          {route.map ? (
+          {isMap ? (
             <Atlas
               query={deferred}
               items={mapItems}
@@ -354,19 +366,25 @@ export default function Guide({
           {place || items.length !== catalog.length
             ? count +
               (count === 1 ? ' match' : ' matches') +
-              (route.map ? ' on the map' : '')
+              (isMap ? ' on the map' : '')
             : ''}
           {listOnly && items.length !== catalog.length
-            ? '. ' + listOnly + ' more in List view.'
+            ? '. ' + listOnly + ' more in List and Tiers.'
             : ''}
         </span>
-        {!route.map ? (
+        {route.view === 'tiers' ? (
+          <TierBoard
+            items={items}
+            done={done}
+            toggle={toggle}
+            preview={preview}
+          />
+        ) : route.view === 'list' ? (
           <div className='grid'>
             {items.map((pick, i) => (
               <Card
                 key={pick.shortId}
                 pick={pick}
-                rank={catalog.indexOf(pick) + 1}
                 listIndex={i < 3 ? i : undefined}
                 expanded={pick === selected}
                 checked={done.has(pick.shortId)}
@@ -376,10 +394,10 @@ export default function Guide({
             ))}
           </div>
         ) : null}
-        {route.map && items.length > 0 && !mapItems.length && !place ? (
+        {isMap && items.length > 0 && !mapItems.length && !place ? (
           <p>
             This activity works anywhere.{' '}
-            <button type='button' id='clear' onClick={() => switchMode(false)}>
+            <button type='button' id='clear' onClick={() => switchMode('list')}>
               View in List
             </button>
           </p>
@@ -396,6 +414,7 @@ export default function Guide({
       </main>
       {/* oxlint-disable-next-line jsx-a11y/no-noninteractive-element-interactions, jsx-a11y/click-events-have-key-events -- Native modal provides Escape and a focusable close button; this handler also dismisses clicks outside links. */}
       <dialog
+        className='lightbox'
         ref={dialog}
         aria-label='Image preview'
         onClose={() => preview(null)}

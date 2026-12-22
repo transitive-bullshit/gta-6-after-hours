@@ -4,6 +4,7 @@ import { photos } from '../lib/photos'
 import type { Activity } from '../lib/activities'
 
 const sizes = {
+  thumbnail: '(max-width: 500px) 30vw, 144px',
   list: '(max-width: 680px) 92vw, (max-width: 990px) calc(46vw - 11px), (max-width: 1304px) calc((92vw - 44px) / 3), 386px',
   map: '(max-width: 899px) min(92vw, 620px), clamp(335px, calc(31.28vw - 10px), 398px)'
 }
@@ -33,7 +34,7 @@ export function ResultImage({
     mode === 'list' && index !== undefined ? firstRow[index] : undefined
 
   const hint = media && index !== 0 ? getImageProps(props).props : undefined
-  const eager = mode !== 'list'
+  const eager = mode === 'map'
 
   return (
     <>

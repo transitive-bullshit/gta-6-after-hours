@@ -1,7 +1,9 @@
 import data from './activities.json'
 
+export const tiers = ['S', 'A', 'B', 'C'] as const
+
 export interface Activity {
-  rank: number
+  tier: (typeof tiers)[number]
   shortId: string
   slug: string
   shortTitle: string
@@ -20,7 +22,6 @@ export interface Activity {
   zoom: number
   tags: string
   collectible?: boolean
-  sTier?: boolean
   trip?: boolean
   chance?: boolean
   chaos?: boolean
@@ -36,12 +37,20 @@ const normalize = (s: string) =>
     .replace(/\p{M}/gu, '')
     .replace(/[’']/g, '')
 
-export const activities: Activity[] = data.map((entry) => ({
-  ...entry,
-  slug: normalize(entry.shortTitle)
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '')
-}))
+export const activities: Activity[] = data
+  .map((entry) => {
+    const tier = tiers.find((value) => value === entry.tier)
+    if (!tier) throw new Error('Invalid tier for ' + entry.shortId)
+
+    return {
+      ...entry,
+      tier,
+      slug: normalize(entry.shortTitle)
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '')
+    }
+  })
+  .sort((a, b) => tiers.indexOf(a.tier) - tiers.indexOf(b.tier))
 
 export type MappedActivity = Activity & { pin: NonNullable<Activity['pin']> }
 
@@ -59,11 +68,18 @@ export function mapHash(pick: Activity | null) {
   return pick?.pin ? '#map/' + entryKey(pick) : '#map'
 }
 
-export function readRoute(hash: string) {
+export type View = 'list' | 'map' | 'tiers'
+
+export function readRoute(
+  hash: string,
+  mapFirst = false
+): { view: View; pick: Activity | null } {
+  if (hash === '#tiers') return { view: 'tiers', pick: null }
+  if (!hash && mapFirst) return { view: 'map', pick: null }
   const match = /^#map(?:\/(?:[a-z0-9]+-)+([a-f0-9]{6}))?$/.exec(hash)
   const shortId = match?.[1]
   const pick = shortId && mappedActivities.find((t) => t.shortId === shortId)
-  return { map: !!match, pick: pick || null }
+  return { view: match ? 'map' : 'list', pick: pick || null }
 }
 
 const index = new Map(
@@ -105,9 +121,9 @@ export function filterPicks(
     )
       return false
 
+    if (collection.endsWith('-tier')) return collection === t.tier + '-tier'
+
     switch (collection) {
-      case 'S-tier':
-        return t.sTier
       case 'Collectibles':
         return t.collectible
       case 'Trips':

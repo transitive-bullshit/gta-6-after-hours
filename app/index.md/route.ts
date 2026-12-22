@@ -13,7 +13,7 @@ function entry(pick: Activity) {
   if (pick.pin) links.unshift(`[Map](${pages.guide.url}${mapHash(pick)})`)
 
   return [
-    `## ${pick.rank}. [${pick.title}](${pages.guide.url}#pick-${entryKey(pick)})`,
+    `## ${pick.tier}-tier · [${pick.title}](${pages.guide.url}#pick-${entryKey(pick)})`,
     [pick.cat, pick.area, pick.chance && 'Chance encounter']
       .filter(Boolean)
       .join(' · '),

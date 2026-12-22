@@ -87,8 +87,8 @@ export default function About() {
           <p>
             I ranked all {activities.length} by how much fun they are to play,
             how surprising the payoff is and how often players singled them out.
-            A five-minute encounter can outrank a long quest if the joke lands.
-            Players’{' '}
+            S is for must-plays, A for strong recommendations, B for worthwhile
+            detours and C for quick stops if you’re nearby. Players’{' '}
             <a
               target='_blank'
               rel='noopener noreferrer'
@@ -109,7 +109,7 @@ export default function About() {
             to drive away in the tank and miss the whole experiment.
           </p>
           <p>
-            The S-tier filter follows{' '}
+            S-tier includes my favorites and every top-rated questline from{' '}
             <a
               target='_blank'
               rel='noopener noreferrer'

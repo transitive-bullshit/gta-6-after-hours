@@ -17,7 +17,6 @@ export const preloadMap = () => loadMap().catch(() => undefined)
 
 export const Card = memo(function Card({
   pick: t,
-  rank = t.rank,
   checked,
   toggle,
   preview,
@@ -26,7 +25,6 @@ export const Card = memo(function Card({
   listIndex
 }: {
   pick: Activity
-  rank?: number
   checked: boolean
   toggle: (id: string) => void
   preview: (photo: PhotoPreview) => void
@@ -34,8 +32,6 @@ export const Card = memo(function Card({
   expanded?: boolean
   listIndex?: number
 }) {
-  const best = rank <= 5
-
   return (
     <article id={'pick-' + entryKey(t)} className={checked ? 'done' : ''}>
       <div className='cardIntro'>
@@ -58,13 +54,21 @@ export const Card = memo(function Card({
             mode={close ? 'map' : 'list'}
             index={listIndex}
           />
-          {!close ? (
-            <span className={'rank ' + (best ? 'best' : '')}>
-              {String(rank).padStart(2, '0')}
-              {best ? ' ★ TOP PICK' : ''}
-            </span>
-          ) : null}
         </button>
+        <span className='tier' data-tier={t.tier}>
+          {t.tier === 'S' && (
+            <svg
+              aria-hidden='true'
+              viewBox='0 0 20 20'
+              width='14'
+              height='14'
+              fill='currentColor'
+            >
+              <path d='M10 0 13 6.5 20 7.5 15 12.5 16.2 19.5 10 16 3.8 19.5 5 12.5 0 7.5 7 6.5Z' />
+            </svg>
+          )}
+          {t.tier}-tier
+        </span>
         <div className='meta'>
           <span>{t.cat}</span>
           {t.area}

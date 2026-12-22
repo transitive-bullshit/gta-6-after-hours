@@ -28,7 +28,7 @@
     "chaos": true,
     "hintTitle": "Reveal the three codes",
     "tags": "underground bunker tank president Russo Ridgway free tank secret military base armored vehicle keypad combination safe codes",
-    "rank": 1,
+    "tier": "S",
     "pin": {
       "x": 500.9,
       "y": 514.4,
@@ -60,7 +60,7 @@
     "img": "/images/196a55d00feb012e5afa.jpg",
     "trip": true,
     "tags": "shrooms trippy psychedelic drugs Defeat Satan Circles of Hell devil demon satanists metalheads hell ritual DOOM boss fight",
-    "rank": 2,
+    "tier": "S",
     "pin": {
       "x": 313.96875,
       "y": 375.34375,
@@ -68,8 +68,7 @@
       "kind": "Start"
     },
     "shortId": "8331d8",
-    "shortTitle": "Beelzebub",
-    "sTier": true
+    "shortTitle": "Beelzebub"
   },
   {
     "title": "Gellhorn’s Missing Tourists",
@@ -90,7 +89,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/e4b808c21852c3300401.jpg",
-    "rank": 3,
+    "tier": "S",
     "pin": {
       "x": 313.3,
       "y": 401.6,
@@ -99,7 +98,6 @@
     },
     "shortId": "238665",
     "shortTitle": "Missing tourists",
-    "sTier": true,
     "tags": "Missing Persons disappearances missing people posters cold case detective Alvan West"
   },
   {
@@ -128,7 +126,7 @@
     "zoom": 1.08,
     "img": "/images/30efa00dd9fc19a82363.jpg",
     "chaos": true,
-    "rank": 4,
+    "tier": "S",
     "pin": {
       "x": 424.875,
       "y": 236.65625,
@@ -136,8 +134,7 @@
       "kind": "Start"
     },
     "shortId": "0b7402",
-    "shortTitle": "Hyde hunt",
-    "sTier": true
+    "shortTitle": "Hyde hunt"
   },
   {
     "title": "Dodos Rising",
@@ -158,7 +155,7 @@
     "kind": "Image",
     "zoom": 1.16,
     "img": "/images/acf803e752564df65249.jpg",
-    "rank": 5,
+    "tier": "S",
     "pin": {
       "x": 441.65625,
       "y": 564.34375,
@@ -189,7 +186,7 @@
     "zoom": 1,
     "img": "/images/4b565cf1ebd69b991a65.jpg",
     "chance": true,
-    "rank": 6,
+    "tier": "S",
     "pin": {
       "x": 336.28125,
       "y": 399.53125,
@@ -198,8 +195,7 @@
     },
     "shortId": "f08176",
     "shortTitle": "UFO abduction",
-    "tags": "The Starlet Motel lights alien encounter aliens alien abduction flying saucer UFO sighting UFOs spaceship extraterrestrial close encounter strange lights UFO abduction by the Starlet Motel",
-    "sTier": true
+    "tags": "The Starlet Motel lights alien encounter aliens alien abduction flying saucer UFO sighting UFOs spaceship extraterrestrial close encounter strange lights UFO abduction by the Starlet Motel"
   },
   {
     "title": "Wrestle The Gentrifier",
@@ -231,7 +227,7 @@
       "label": "The Gentrifier’s trailer",
       "kind": "Start"
     },
-    "rank": 7,
+    "tier": "A",
     "shortId": "249f68",
     "shortTitle": "Wrestling"
   },
@@ -261,7 +257,7 @@
     "zoom": 1,
     "trip": true,
     "tags": "shrooms trippy psychedelic drugs mind control brainwash time loop ringing telephone secret bunker experiment",
-    "rank": 8,
+    "tier": "S",
     "pin": {
       "x": 333.5625,
       "y": 563.21875,
@@ -269,8 +265,7 @@
       "kind": "Start"
     },
     "shortId": "5de433",
-    "shortTitle": "Project Rumba",
-    "sTier": true
+    "shortTitle": "Project Rumba"
   },
   {
     "title": "Six stars or bust",
@@ -306,7 +301,7 @@
     "chaos": true,
     "hintTitle": "Try the bunker escape",
     "tags": "6 stars 6-star wanted level six star police chase Rhino maximum wanted level military base army tank cops rampage",
-    "rank": 9,
+    "tier": "A",
     "pin": {
       "x": 286.2,
       "y": 736,
@@ -349,7 +344,7 @@
     "zoom": 1.08,
     "img": "/images/fe5796ae114b5b06e62d.jpg",
     "chaos": true,
-    "rank": 10,
+    "tier": "S",
     "pin": {
       "x": 362.6875,
       "y": 373.28125,
@@ -360,8 +355,7 @@
     "shortTitle": "Thrillbillies",
     "hintTitle": "Unlock Mall Rats and The Impaler",
     "hint": "Wait for Billy’s next call, then go solo behind the Malibu in Ocean Beach for Mall Rats. Afterward, give Billy a few days to call again. Reply to Wyman’s text to mark The Impaler at the Ambrosia police impound. Look for the black-and-white cruiser at the back. A few days later, Billy texts you about Hometown Heroes back at the mud club.",
-    "tags": "Mall Rats The Impaler Hometown Heroes Billy’s Thrillbillies dirt bikes motocross mud racing mall heist jewelry robbery biker gang",
-    "sTier": true
+    "tags": "Mall Rats The Impaler Hometown Heroes Billy’s Thrillbillies dirt bikes motocross mud racing mall heist jewelry robbery biker gang"
   },
   {
     "title": "Kirk’s Skunk Ape hunt",
@@ -396,7 +390,7 @@
     "img": "/images/161073b8eaf5f4f7018a.jpg",
     "trip": true,
     "tags": "frog croaked bigfoot flies shrooms trippy psychedelic drugs Help Kirk Find Mr. Mangrove sasquatch swamp monster cryptid big foot drone hunt tree carvings",
-    "rank": 11,
+    "tier": "S",
     "pin": {
       "x": 430.8,
       "y": 633.5,
@@ -404,8 +398,7 @@
       "kind": "Start"
     },
     "shortId": "4c2559",
-    "shortTitle": "Skunk Ape",
-    "sTier": true
+    "shortTitle": "Skunk Ape"
   },
   {
     "title": "Follow the ghost cat",
@@ -427,7 +420,7 @@
     "source": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-ghost-black-cat-pet-cemetry-resurrect-gomez-easter-egg/",
     "credit": "Guide",
     "zoom": 1,
-    "rank": 12,
+    "tier": "A",
     "pin": {
       "x": 341.1875,
       "y": 294.03125,
@@ -467,7 +460,7 @@
       "kind": "Search area"
     },
     "chance": true,
-    "rank": 13
+    "tier": "A"
   },
   {
     "title": "Steal the Truth & Justice Caracara",
@@ -504,7 +497,7 @@
       "label": "June Warehouse · east yard",
       "kind": "Start"
     },
-    "rank": 14,
+    "tier": "A",
     "shortId": "cc4d70",
     "shortTitle": "Caracara"
   },
@@ -527,7 +520,7 @@
     "img": "/images/ab4ef0107c98292797e6.jpg",
     "trip": true,
     "tags": "shrooms trippy psychedelic drugs magic mushrooms hallucinations impossible warehouse puzzle permanent stamina boost",
-    "rank": 15,
+    "tier": "A",
     "pin": {
       "x": 467.5625,
       "y": 291.65625,
@@ -565,7 +558,7 @@
     "zoom": 1.08,
     "img": "/images/7edade04599a0d32d15a.jpg",
     "chaos": true,
-    "rank": 16,
+    "tier": "A",
     "pin": {
       "x": 561.0625,
       "y": 522.90625,
@@ -597,7 +590,7 @@
     "source": "https://www.youtube.com/watch?v=zlZWbcS2QlM",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 17,
+    "tier": "A",
     "pin": {
       "x": 388.1875,
       "y": 640.25,
@@ -635,7 +628,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/f7815e9c3f3645a2dd57.jpg",
-    "rank": 18,
+    "tier": "S",
     "pin": {
       "x": 344.7,
       "y": 403.8,
@@ -644,7 +637,6 @@
     },
     "shortId": "449e8c",
     "shortTitle": "Crop dusting",
-    "sTier": true,
     "hintTitle": "Continue Kyle’s story",
     "hint": "After Check Out McKittrick Farm, give Kyle about a day to text you. For Collect Chemicals for Kyle, talk to the woman at the gate and inspect the van. His call for Buddy? can take weeks in game.",
     "tags": "crop duster cropdusting farmer strawberries plane flying missions Buddy"
@@ -687,7 +679,7 @@
     "kind": "Image",
     "img": "/images/f74a70685e0cbfa336bf.webp",
     "zoom": 1,
-    "rank": 19,
+    "tier": "A",
     "shortTitle": "Cheat codes"
   },
   {
@@ -713,7 +705,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/af8eb0008ac27b392f9e.jpg",
-    "rank": 20,
+    "tier": "A",
     "pin": {
       "x": 429.3,
       "y": 700.6,
@@ -756,7 +748,7 @@
       "label": "Hit ’N’ Run VC in Salton",
       "kind": "Start"
     },
-    "rank": 21
+    "tier": "A"
   },
   {
     "title": "The lighthouse argument",
@@ -777,7 +769,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/16db7c290c73f5e9f2b5.jpg",
-    "rank": 22,
+    "tier": "A",
     "pin": {
       "x": 533,
       "y": 314.1,
@@ -818,7 +810,7 @@
       "label": "North Casanova Island villa",
       "kind": "Start"
     },
-    "rank": 23,
+    "tier": "A",
     "shortId": "f50809",
     "shortTitle": "Rainbow watch"
   },
@@ -848,7 +840,7 @@
     "source": "https://beebom.com/gta-6-easter-eggs/",
     "credit": "Beebom",
     "zoom": 1.09,
-    "rank": 24,
+    "tier": "A",
     "pin": {
       "x": 386.3125,
       "y": 407.6875,
@@ -884,7 +876,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/f9e88f3988dc3118d1ab.jpg",
-    "rank": 25,
+    "tier": "A",
     "pin": {
       "x": 491.75,
       "y": 490.84375,
@@ -915,7 +907,7 @@
     "source": "https://www.youtube.com/watch?v=0wxEsYBFL5c",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 26,
+    "tier": "A",
     "pin": {
       "x": 421.75,
       "y": 296.46875,
@@ -947,7 +939,7 @@
     "zoom": 1,
     "img": "/images/3cacb6e11f85356d4f40.jpg",
     "chaos": true,
-    "rank": 27,
+    "tier": "A",
     "pin": {
       "x": 481.85,
       "y": 398.45,
@@ -982,7 +974,7 @@
     "zoom": 1,
     "img": "/images/38a0ca80cfd46462eb91.jpg",
     "chance": true,
-    "rank": 28,
+    "tier": "A",
     "pin": {
       "x": 388.3,
       "y": 674.5,
@@ -1024,7 +1016,7 @@
       "label": "Gellhorn International Raceway · garages",
       "kind": "Start"
     },
-    "rank": 29,
+    "tier": "A",
     "shortId": "70ae56",
     "shortTitle": "Drift Elegy"
   },
@@ -1055,7 +1047,7 @@
       "label": "Avery Allen & Co. airstrip",
       "kind": "Start"
     },
-    "rank": 30,
+    "tier": "A",
     "source": "https://www.youtube.com/watch?v=Yu-mY8sI51I",
     "img": "/images/ba29bfbf4588c9b248cb.jpg"
   },
@@ -1084,7 +1076,7 @@
     "source": "https://www.youtube.com/watch?v=sqNRl4gvG_I",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 31,
+    "tier": "A",
     "pin": {
       "x": 465.1875,
       "y": 418.84375,
@@ -1120,7 +1112,7 @@
     "source": "https://www.youtube.com/watch?v=UGUvQMJ4u7k",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 32,
+    "tier": "A",
     "pin": {
       "x": 431.625,
       "y": 724.53125,
@@ -1156,7 +1148,7 @@
     "zoom": 1.08,
     "img": "/images/7e41a98536f9914c2469.jpg",
     "chance": true,
-    "rank": 33,
+    "tier": "B",
     "pin": {
       "x": 496.8125,
       "y": 474.71875,
@@ -1193,7 +1185,7 @@
     "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
     "credit": "GamesRadar+",
     "zoom": 1,
-    "rank": 34,
+    "tier": "B",
     "pin": {
       "x": 487.71875,
       "y": 496.96875,
@@ -1223,7 +1215,7 @@
     "kind": "Image",
     "zoom": 1.16,
     "img": "/images/952fd028b7addffad93f.jpg",
-    "rank": 35,
+    "tier": "S",
     "pin": {
       "x": 392.8125,
       "y": 595.125,
@@ -1232,7 +1224,6 @@
     },
     "shortId": "e7dc10",
     "shortTitle": "Final Flush",
-    "sTier": true,
     "tags": "toilet cult conspiracy No Flushers bathroom stamina upgrade Dr Merle"
   },
   {
@@ -1262,7 +1253,7 @@
       "label": "Bargain World thrift store",
       "kind": "Start"
     },
-    "rank": 36,
+    "tier": "B",
     "shortId": "05ae78",
     "shortTitle": "Hockey masks"
   },
@@ -1286,7 +1277,7 @@
     "source": "https://www.youtube.com/watch?v=Rjv6QvoWq_A",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 37,
+    "tier": "B",
     "pin": {
       "x": 550.96875,
       "y": 494.1875,
@@ -1325,7 +1316,7 @@
       "label": "Randy’s showroom",
       "kind": "Start"
     },
-    "rank": 38
+    "tier": "A"
   },
   {
     "title": "Jump a moving freight train",
@@ -1349,7 +1340,7 @@
     "credit": "YouTube",
     "zoom": 1.09,
     "chaos": true,
-    "rank": 39,
+    "tier": "B",
     "pin": {
       "x": 305.9,
       "y": 399.5,
@@ -1386,7 +1377,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 40,
+    "tier": "B",
     "pin": {
       "x": 363.28125,
       "y": 401.9375,
@@ -1416,7 +1407,7 @@
     "kind": "Image",
     "zoom": 1.08,
     "img": "/images/6558000de6091f279c19.jpg",
-    "rank": 41,
+    "tier": "A",
     "pin": {
       "x": 435.721875,
       "y": 342.4375,
@@ -1462,7 +1453,7 @@
     "kind": "Image",
     "zoom": 1.16,
     "img": "/images/9c531fd4cadc398b6c2b.jpg",
-    "rank": 42,
+    "tier": "S",
     "pin": {
       "x": 467.08,
       "y": 418.54,
@@ -1473,8 +1464,7 @@
     "shortTitle": "Cellerica",
     "hintTitle": "Continue the Cellerica story",
     "hint": "Keep playing as Lucia between messages. After Andy texts, sit on the bench at the Belville campus for Peach! Wait for Cecilia to send you after a van in northern Vice City for Read the Label. Her next message sends you back to the Paper Boys warehouse in Belville for Puff Puff Pass.",
-    "tags": "Peach! Read the Label Puff Puff Pass Cecilia Andy’s Cellerica Jobs pyramid scheme MLM vape cult e-cigarettes initiation fee Lucia missions",
-    "sTier": true
+    "tags": "Peach! Read the Label Puff Puff Pass Cecilia Andy’s Cellerica Jobs pyramid scheme MLM vape cult e-cigarettes initiation fee Lucia missions"
   },
   {
     "title": "Unbox the Purple Drank Emerus",
@@ -1510,7 +1500,7 @@
       "label": "Chatfield Storage & Logistics",
       "kind": "Start"
     },
-    "rank": 43,
+    "tier": "B",
     "shortId": "ed2396",
     "shortTitle": "Purple Drank"
   },
@@ -1536,7 +1526,7 @@
     "source": "https://www.youtube.com/watch?v=1dCRw2JHno8",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 44,
+    "tier": "B",
     "pin": {
       "x": 388.96875,
       "y": 682.59375,
@@ -1578,7 +1568,7 @@
     "credit": "YouTube",
     "zoom": 1.09,
     "chaos": true,
-    "rank": 45,
+    "tier": "B",
     "pin": {
       "x": 420.7,
       "y": 667.3,
@@ -1613,7 +1603,7 @@
     "source": "https://www.youtube.com/watch?v=nP5JuoHx124",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 46,
+    "tier": "B",
     "pin": {
       "x": 379.1875,
       "y": 307.59375,
@@ -1628,7 +1618,7 @@
     "title": "Tyrone’s pink smoke trail",
     "area": "Vice City",
     "why": "The trail of backyard labs leads to a proper finale, Spin on This. The fun is spotting a working lab from the street and finding evidence before the place burns.",
-    "start": "Ask Tyrone or Dook for lab locations. In the purple search zones, watch for pink smoke. At the garage on the north edge of the Balsero zone, inspect the paper just inside on the left before destroying the equipment.",
+    "start": "Ask Tyrone or Dook for Kitty Litter lab locations. In the purple search zones, watch for pink smoke. At the garage on the north edge of the Balsero zone, inspect the paper just inside on the left before destroying the equipment.",
     "cat": "Story",
     "links": [
       [
@@ -1648,7 +1638,7 @@
     "source": "https://www.youtube.com/watch?v=YD7ZZ2mMCJo",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 47,
+    "tier": "B",
     "pin": {
       "x": 450.2625,
       "y": 485.928125,
@@ -1680,7 +1670,7 @@
     "source": "https://www.youtube.com/watch?v=rc5mAsFNqE8",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 48,
+    "tier": "B",
     "pin": {
       "x": 370.5,
       "y": 427.9,
@@ -1710,7 +1700,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/737e29af488f673aa6e6.webp",
-    "rank": 49,
+    "tier": "B",
     "pin": {
       "x": 236.875,
       "y": 721.6875,
@@ -1741,7 +1731,7 @@
     "source": "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/",
     "credit": "GamesRadar+",
     "zoom": 1.09,
-    "rank": 50,
+    "tier": "B",
     "pin": {
       "x": 434.6,
       "y": 698.7,
@@ -1777,7 +1767,7 @@
     "source": "https://www.youtube.com/watch?v=fRBKRPPYgAI",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 51,
+    "tier": "B",
     "pin": {
       "x": 487.56,
       "y": 375.57,
@@ -1809,7 +1799,7 @@
     "source": "https://www.youtube.com/watch?v=X5FUdE097VE",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 52,
+    "tier": "B",
     "pin": {
       "x": 305.28125,
       "y": 496.125,
@@ -1844,7 +1834,7 @@
     "source": "https://www.youtube.com/watch?v=qNItqa2Jth0",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 53,
+    "tier": "B",
     "pin": {
       "x": 544.15625,
       "y": 594.78125,
@@ -1878,7 +1868,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/d346fca1cf0d8d4b1d3b.jpg",
-    "rank": 54,
+    "tier": "B",
     "pin": {
       "x": 297.6,
       "y": 388.3,
@@ -1911,7 +1901,7 @@
     "source": "https://www.youtube.com/watch?v=UXzqSXubGuI",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 55,
+    "tier": "B",
     "pin": {
       "x": 468.28125,
       "y": 497.71875,
@@ -1939,7 +1929,7 @@
     "source": "https://www.youtube.com/watch?v=0syybHjmA9k",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 56,
+    "tier": "B",
     "pin": {
       "x": 284.9375,
       "y": 634.75,
@@ -1978,7 +1968,7 @@
       "label": "De’Luge Swimwear · Vice Beach",
       "kind": "Start"
     },
-    "rank": 57,
+    "tier": "B",
     "shortId": "6faabb",
     "shortTitle": "Gold chains"
   },
@@ -2004,7 +1994,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 58,
+    "tier": "B",
     "pin": {
       "x": 421.5,
       "y": 361.1,
@@ -2037,7 +2027,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 59,
+    "tier": "B",
     "pin": {
       "x": 294.40625,
       "y": 515.8125,
@@ -2073,7 +2063,7 @@
     "source": "https://www.youtube.com/watch?v=nxX5b8KsVmU",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 60,
+    "tier": "B",
     "pin": {
       "x": 426.25,
       "y": 712.40625,
@@ -2109,7 +2099,7 @@
     "source": "https://beebom.com/gta-6-tiny-arthur-morgan-easter-egg/",
     "credit": "Beebom",
     "zoom": 1,
-    "rank": 61,
+    "tier": "B",
     "pin": {
       "x": 502.34375,
       "y": 394.75,
@@ -2144,7 +2134,7 @@
     "source": "https://www.youtube.com/watch?v=eVA-TtaGNc4",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 62,
+    "tier": "B",
     "pin": {
       "x": 567.8,
       "y": 480.1,
@@ -2177,7 +2167,7 @@
     "zoom": 1.08,
     "img": "/images/005616145c68384f794a.jpg",
     "chaos": true,
-    "rank": 63,
+    "tier": "C",
     "pin": {
       "x": 419.940625,
       "y": 278.5625,
@@ -2208,7 +2198,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/05cb423424669038db7e.jpg",
-    "rank": 64,
+    "tier": "C",
     "pin": {
       "x": 384.4375,
       "y": 281.03125,
@@ -2247,7 +2237,7 @@
       "label": "Millport bar",
       "kind": "Start"
     },
-    "rank": 65
+    "tier": "A"
   },
   {
     "title": "The radar base experiment",
@@ -2269,7 +2259,7 @@
     "source": "https://www.youtube.com/watch?v=u_Wzt1WIPbs",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 66,
+    "tier": "C",
     "pin": {
       "x": 357.4,
       "y": 591.6,
@@ -2305,7 +2295,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 67,
+    "tier": "C",
     "pin": {
       "x": 529.253125,
       "y": 388.71875,
@@ -2341,7 +2331,7 @@
     "source": "https://www.gta6zoom.com/en/encounters/gta-6-hammer-lady-hamlet-encounter/",
     "credit": "GTA6Zoom",
     "zoom": 1.09,
-    "rank": 68,
+    "tier": "C",
     "pin": {
       "x": 427.40625,
       "y": 611.3125,
@@ -2377,7 +2367,7 @@
     "source": "https://wikigames.net/grand-theft-auto-vi-influencer-swallowed-by-python-snake/",
     "credit": "WikiGames",
     "zoom": 1.09,
-    "rank": 69,
+    "tier": "C",
     "pin": {
       "x": 385.65625,
       "y": 629.9375,
@@ -2417,7 +2407,7 @@
     "source": "https://www.youtube.com/watch?v=EkJII-rhMXg",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 70,
+    "tier": "C",
     "pin": {
       "x": 424.8,
       "y": 281.5,
@@ -2452,7 +2442,7 @@
     "source": "https://www.youtube.com/watch?v=RFLlDuY8I-Q",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 71,
+    "tier": "C",
     "pin": {
       "x": 480.6,
       "y": 465.3,
@@ -2483,7 +2473,7 @@
     "source": "https://leonidatake.com/secrets/kalaga-waterfall-secret-party-cave/",
     "credit": "Guide",
     "zoom": 1,
-    "rank": 72,
+    "tier": "C",
     "pin": {
       "x": 400.90625,
       "y": 306.78125,
@@ -2515,7 +2505,7 @@
     "source": "https://beebom.com/gta-6-dexter-easter-eggs/",
     "credit": "Beebom",
     "zoom": 1,
-    "rank": 73,
+    "tier": "C",
     "pin": {
       "x": 556.71875,
       "y": 443.15625,
@@ -2546,7 +2536,7 @@
     "kind": "Illustration",
     "zoom": 1,
     "img": "/images/4057b4971aa86c9fbef5.webp",
-    "rank": 74,
+    "tier": "C",
     "pin": {
       "x": 371.5,
       "y": 392.1,
@@ -2576,7 +2566,7 @@
     "kind": "Image",
     "zoom": 1,
     "img": "/images/66d064778ad8c04484a9.jpg",
-    "rank": 75,
+    "tier": "C",
     "pin": {
       "x": 428.90625,
       "y": 659.96875,
@@ -2605,7 +2595,7 @@
     "source": "https://www.youtube.com/watch?v=LLvjjN7Nm3Y",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 76,
+    "tier": "C",
     "pin": {
       "x": 420.75,
       "y": 712.6875,
@@ -2640,7 +2630,7 @@
     "source": "https://www.youtube.com/watch?v=EJGt_2vwQN8",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 77,
+    "tier": "C",
     "pin": {
       "x": 307.1,
       "y": 376.4,
@@ -2670,7 +2660,7 @@
     "source": "https://www.youtube.com/watch?v=Ff57L6nv6m0",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 78,
+    "tier": "C",
     "pin": {
       "x": 427.2,
       "y": 632.8,
@@ -2705,7 +2695,7 @@
     "source": "https://www.youtube.com/watch?v=lg-urMGYoaY",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 79,
+    "tier": "C",
     "pin": {
       "x": 499.8,
       "y": 452,
@@ -2742,7 +2732,7 @@
     "source": "https://www.youtube.com/watch?v=hsDXyoiQGcc",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 80,
+    "tier": "C",
     "pin": {
       "x": 408.690625,
       "y": 464.9375,
@@ -2774,7 +2764,7 @@
     "source": "https://www.youtube.com/watch?v=ZHRcZCXxFDQ",
     "credit": "YouTube",
     "zoom": 1,
-    "rank": 81,
+    "tier": "C",
     "pin": {
       "x": 432.3125,
       "y": 585,
@@ -2809,7 +2799,7 @@
     "source": "https://www.youtube.com/watch?v=tyP-3MR4x28",
     "credit": "YouTube",
     "zoom": 1.09,
-    "rank": 82,
+    "tier": "C",
     "pin": {
       "x": 487.5,
       "y": 458.7,
@@ -2842,7 +2832,7 @@
     "credit": "YouTube",
     "zoom": 1,
     "chaos": true,
-    "rank": 83,
+    "tier": "C",
     "pin": {
       "x": 450.8,
       "y": 675.8,
