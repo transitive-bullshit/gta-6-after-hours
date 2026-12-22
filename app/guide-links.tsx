@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { mappedActivities, mapHash } from '../lib/activities'
+import { author } from './site'
 import { topicSlugs, topics, type GuideKey } from './topics'
 
 export function GuideNavigation({ page }: { page: GuideKey }) {
@@ -85,6 +86,17 @@ export function GuideNotes({ page }: { page: GuideKey }) {
               PowerPyx completion guide ↗
             </a>
             .
+          </p>
+        </details>
+        <details>
+          <summary>Is this list missing something?</summary>
+          <p>
+            DM me on X at{' '}
+            <a href={author.url} target='_blank' rel='noopener noreferrer'>
+              @transitive_bs ↗
+            </a>{' '}
+            with feedback or a pick I missed. If you found a hidden encounter,
+            tell me where to start and what triggered it.
           </p>
         </details>
       </section>
