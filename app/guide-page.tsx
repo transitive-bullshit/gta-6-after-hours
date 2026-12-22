@@ -76,6 +76,7 @@ export function GuidePage({ page }: { page: GuideKey }) {
       >
         <GuideNotes page={page} />
         <footer className='foot'>
+          <Link href='/blog'>Blog</Link>
           <Link href='/about'>About &amp; credits</Link>
           <div className='socialLinks'>
             <a

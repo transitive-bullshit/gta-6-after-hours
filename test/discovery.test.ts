@@ -1,3 +1,4 @@
+import { posts } from '../app/blog/posts'
 import { topicSlugs, topics, guidePicks } from '../app/topics'
 import { expect, it } from 'vitest'
 import { GET as markdown } from '../app/index.md/route'
@@ -21,10 +22,15 @@ it('advertises only canonical HTML pages in the sitemap', () => {
     ...topicSlugs.map((t) => origin + '/' + t)
   ])
 
-  expect(sitemap()).toHaveLength(canonical.length)
+  const blog = [
+    origin + '/blog',
+    ...posts.map((post) => origin + '/blog/' + post.slug)
+  ]
+
+  expect(sitemap()).toHaveLength(canonical.length + blog.length)
 
   expect(sitemap().map(({ url }) => url)).toEqual(
-    expect.arrayContaining(canonical)
+    expect.arrayContaining([...canonical, ...blog])
   )
 })
 
@@ -84,4 +90,22 @@ it('keeps the map limited to activities with pins', () => {
       mainEntity: expect.objectContaining({ '@type': 'Map' })
     })
   )
+})
+
+it('links every photo essay to unique mapped activities and rendered slides', async () => {
+  const directory = await llms().text()
+  expect(new Set(posts.map((p) => p.slug)).size).toBe(posts.length)
+
+  for (const post of posts) {
+    expect(directory).toContain(origin + '/blog/' + post.slug)
+
+    expect(new Set(post.items.map((item) => item.id)).size).toBe(
+      post.items.length
+    )
+
+    expect(post.slides).toHaveLength(post.items.length + 2)
+
+    for (const item of post.items)
+      expect(mappedActivities.some((p) => p.shortId === item.id)).toBe(true)
+  }
 })

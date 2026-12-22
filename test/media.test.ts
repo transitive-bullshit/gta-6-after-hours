@@ -1,3 +1,4 @@
+import { posts } from '../app/blog/posts'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
@@ -9,6 +10,7 @@ it('ships all runtime media under the expected immutable paths', () => {
   const files = [
     tiles.overview,
     socialImage.url,
+    ...posts.flatMap((post) => [post.og, ...post.slides]),
     ...activities.map((t) => t.img),
     ...tiles.hashes.map((hash) => '/tiles/' + hash + '.webp')
   ]

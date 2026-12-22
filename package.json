@@ -23,7 +23,8 @@
     "typecheck": "pnpm test:types",
     "fix": "run-s fix:*",
     "fix:format": "oxfmt",
-    "fix:lint": "next typegen && oxlint --fix"
+    "fix:lint": "next typegen && oxlint --fix",
+    "render:carousel": "node scripts/render-carousel.mjs"
   },
   "dependencies": {
     "@fontsource/big-shoulders": "^5.3.1",

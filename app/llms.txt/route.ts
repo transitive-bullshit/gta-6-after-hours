@@ -1,3 +1,4 @@
+import { blogUrl, posts } from '../blog/posts'
 import { topicSlugs } from '../topics'
 import { origin, pages, siteName } from '../site'
 
@@ -17,6 +18,10 @@ The ranking is subjective. Some activities happen by chance or do not count towa
 - [Interactive guide](${pages.guide.url}): Filter the list, explore the map and track completed activities in the browser.
 ${topicSlugs.map((slug) => `- [${pages[slug].title}](${pages[slug].url}): ${pages[slug].description}`).join('\n')}
 - [About and credits](${pages.about.url}): Selection criteria, map attribution and image sources.
+
+## [Blog](${blogUrl})
+
+${posts.map((post) => `- [${post.title}](${blogUrl}/${post.slug}): ${post.description}`).join('\n')}
 `,
     { headers: { 'Content-Type': 'text/plain; charset=utf-8' } }
   )
