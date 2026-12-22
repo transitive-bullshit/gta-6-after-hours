@@ -27,6 +27,8 @@ const symbols = {
 const overrides: Record<string, keyof typeof symbols> = {
   cb9feb: 'tank',
   c314b8: 'car',
+  b5c29a: 'car',
+  f6a821: 'Secrets',
   '15e40c': 'car',
   '4dadc0': 'paw',
   f3e15c: 'plane',

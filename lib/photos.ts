@@ -41,6 +41,7 @@ import photo_7e41a98536f9914c2469 from '../public/images/7e41a98536f9914c2469.jp
 import photo_7e890df73c59703c102d from '../public/images/7e890df73c59703c102d.jpg'
 import photo_7edade04599a0d32d15a from '../public/images/7edade04599a0d32d15a.jpg'
 import photo_81b98bf73d35df4fd640 from '../public/images/81b98bf73d35df4fd640.jpg'
+import photo_838840d5902633f0460d from '../public/images/838840d5902633f0460d.webp'
 import photo_83e5bf6f03fb297eab4d from '../public/images/83e5bf6f03fb297eab4d.jpg'
 import photo_86e3c7bc7673932c6180 from '../public/images/86e3c7bc7673932c6180.jpg'
 import photo_892da3ebc8f847fe1e43 from '../public/images/892da3ebc8f847fe1e43.webp'
@@ -69,6 +70,7 @@ import photo_c2903c14bee6072bbf3a from '../public/images/c2903c14bee6072bbf3a.jp
 import photo_c7d4a2c7825fb46d8779 from '../public/images/c7d4a2c7825fb46d8779.jpg'
 import photo_ce2a29596123f9631a58 from '../public/images/ce2a29596123f9631a58.jpg'
 import photo_cf22dc7a9d16a9019f28 from '../public/images/cf22dc7a9d16a9019f28.jpg'
+import photo_d23107a1327e279e31ee from '../public/images/d23107a1327e279e31ee.webp'
 import photo_d346fca1cf0d8d4b1d3b from '../public/images/d346fca1cf0d8d4b1d3b.jpg'
 import photo_d7bf9782c17f2d82a982 from '../public/images/d7bf9782c17f2d82a982.jpg'
 import photo_dc7757270e4173866048 from '../public/images/dc7757270e4173866048.webp'
@@ -128,6 +130,7 @@ export const photos: Record<string, StaticImageData> = {
   '/images/7e890df73c59703c102d.jpg': photo_7e890df73c59703c102d,
   '/images/7edade04599a0d32d15a.jpg': photo_7edade04599a0d32d15a,
   '/images/81b98bf73d35df4fd640.jpg': photo_81b98bf73d35df4fd640,
+  '/images/838840d5902633f0460d.webp': photo_838840d5902633f0460d,
   '/images/83e5bf6f03fb297eab4d.jpg': photo_83e5bf6f03fb297eab4d,
   '/images/86e3c7bc7673932c6180.jpg': photo_86e3c7bc7673932c6180,
   '/images/892da3ebc8f847fe1e43.webp': photo_892da3ebc8f847fe1e43,
@@ -156,6 +159,7 @@ export const photos: Record<string, StaticImageData> = {
   '/images/c7d4a2c7825fb46d8779.jpg': photo_c7d4a2c7825fb46d8779,
   '/images/ce2a29596123f9631a58.jpg': photo_ce2a29596123f9631a58,
   '/images/cf22dc7a9d16a9019f28.jpg': photo_cf22dc7a9d16a9019f28,
+  '/images/d23107a1327e279e31ee.webp': photo_d23107a1327e279e31ee,
   '/images/d346fca1cf0d8d4b1d3b.jpg': photo_d346fca1cf0d8d4b1d3b,
   '/images/d7bf9782c17f2d82a982.jpg': photo_d7bf9782c17f2d82a982,
   '/images/dc7757270e4173866048.webp': photo_dc7757270e4173866048,

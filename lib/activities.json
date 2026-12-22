@@ -437,6 +437,76 @@
     "shortTitle": "Skunk Ape"
   },
   {
+    "title": "Car possession",
+    "area": "Lummox County",
+    "cat": "Mystery",
+    "why": "Your headlights flicker, the engine dies and a woman comes crawling through the fog. The best scare comes days later, when you’ve almost forgotten who you picked up.",
+    "start": "Drive alone as Jason or Lucia in a car you own. Try the railroad crossing north of Bret’s Killtelligence Provisions on Sassafrass Road between 9 PM and 5 AM. If the fog rolls in and the car stalls, wait for the woman to disappear. Get out, choose Call Out, then get back in when the radio acts up. No fog? Try another night.",
+    "hintTitle": "Keep the haunting going",
+    "hint": "Keep that same car and check on it after dark over the next few nights. Watch for the headlights coming on by themselves. While it’s haunted, take a detour to Rita’s house in Grayson for a psychic reading.",
+    "links": [
+      ["Rare Thief", "https://rarethief.com/gta-vi-ghost-lady-guide/"],
+      [
+        "Haunting stages",
+        "https://www.dexerto.com/wikis/gta-6/easter-eggs/haunted-car/"
+      ],
+      ["Crossing map", "https://gta-6-map.org/haunted-car/"],
+      ["Video guide", "https://www.youtube.com/watch?v=6FnAbM9qYho"]
+    ],
+    "img": "/images/838840d5902633f0460d.webp",
+    "kind": "Image",
+    "source": "https://rarethief.com/gta-vi-ghost-lady-guide/",
+    "credit": "Rare Thief",
+    "zoom": 1,
+    "chance": true,
+    "tier": "A",
+    "pin": {
+      "x": 425.03125,
+      "y": 273.375,
+      "label": "Sassafrass Road • railroad crossing",
+      "kind": "Suggested start"
+    },
+    "shortId": "b5c29a",
+    "shortTitle": "Car possession",
+    "tags": "haunted car possessed car ghost lady ghost girl ghost woman La Llorona paranormal horror hitchhiker back seat jumpscare ghost car"
+  },
+  {
+    "title": "Psychic readings with Rita",
+    "area": "Grayson",
+    "cat": "Mystery",
+    "why": "Rita reads your palm and starts describing things you’ve actually done in this save. Take her a haunted car and see what she picks up. Then go back for another reading.",
+    "start": "Go solo as Jason or Lucia after 9 PM. From the Pay ’n’ Spray and gas station in Grayson, keep right up the hill. Look for a single-story house with purple lights, a neon hand and a Psychic sign. Walk inside, wake Rita and sit down for a $50 reading. Come back on different nights to see how the conversation changes.",
+    "links": [
+      [
+        "The Tab",
+        "https://thetab.com/2026/12/09/gta-6-has-a-fortune-teller-who-can-reveal-your-biggest-secrets-so-heres-where-to-find-her"
+      ],
+      [
+        "VICE",
+        "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/"
+      ],
+      [
+        "Haunted car",
+        "https://gtaculture.com/guides/gta-6-ghost-lady-la-llorona"
+      ]
+    ],
+    "img": "/images/d23107a1327e279e31ee.webp",
+    "kind": "Image",
+    "source": "https://thetab.com/2026/12/09/gta-6-has-a-fortune-teller-who-can-reveal-your-biggest-secrets-so-heres-where-to-find-her",
+    "credit": "The Tab",
+    "zoom": 1,
+    "tier": "A",
+    "pin": {
+      "x": 336.71875,
+      "y": 299.96875,
+      "label": "Grayson • Rita’s house",
+      "kind": "Start"
+    },
+    "shortId": "f6a821",
+    "shortTitle": "Psychic readings",
+    "tags": "fortune teller fortune telling palm reader palmistry crystal ball medium future supernatural paranormal car possession Lummox County"
+  },
+  {
     "title": "Follow the ghost cat",
     "area": "Grayson",
     "why": "A missing-pet notice leads to one of the sweetest spooky stories in Leonida. Give the candle at the end a little attention before heading home.",
