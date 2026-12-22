@@ -1,6 +1,6 @@
 import { ResultImage, type PhotoPreview } from './result-image'
-import { memo, type CSSProperties } from 'react'
-import { entryKey, mapHash, type Activity } from '../lib/activities'
+import { memo, useEffect, useState, type CSSProperties } from 'react'
+import { listHash, mapHash, type Activity } from '../lib/activities'
 
 const directions: Record<string, string> = {
   '↑': 'up',
@@ -14,6 +14,62 @@ export const loadMap = () => import('./atlas')
 
 // Hover and focus warm the map; actual navigation owns import errors.
 export const preloadMap = () => loadMap().catch(() => undefined)
+
+function CopyLink({ pick }: { pick: Activity }) {
+  const [copied, setCopied] = useState(false)
+
+  useEffect(() => {
+    if (!copied) return
+    const timer = setTimeout(() => setCopied(false), 1800)
+    return () => clearTimeout(timer)
+  }, [copied])
+
+  return (
+    <a
+      className='copyLink'
+      href={'/' + listHash(pick)}
+      title='Copy list link'
+      aria-label={'Copy list link for ' + pick.title}
+      onClick={async (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
+          return
+
+        event.preventDefault()
+        const url = event.currentTarget.href
+
+        try {
+          await navigator.clipboard.writeText(url)
+          setCopied(true)
+        } catch {
+          window.prompt('Copy this list link', url)
+        }
+      }}
+    >
+      <svg
+        aria-hidden='true'
+        width='18'
+        height='18'
+        viewBox='0 0 24 24'
+        fill='none'
+        stroke='currentColor'
+        strokeWidth='2'
+        strokeLinecap='round'
+        strokeLinejoin='round'
+      >
+        <path
+          d={
+            copied
+              ? 'M4 12l5 5L20 6'
+              : 'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7'
+          }
+        />
+      </svg>
+      <span role='status' className='sr'>
+        {copied ? 'Link copied' : ''}
+      </span>
+    </a>
+  )
+}
 
 export const Card = memo(function Card({
   pick: t,
@@ -33,7 +89,12 @@ export const Card = memo(function Card({
   listIndex?: number
 }) {
   return (
-    <article id={'pick-' + entryKey(t)} className={checked ? 'done' : ''}>
+    <article
+      id={listHash(t).slice(1)}
+      data-selected={expanded || undefined}
+      tabIndex={-1}
+      className={checked ? 'done' : ''}
+    >
       <div className='cardIntro'>
         <button
           type='button'
@@ -69,6 +130,7 @@ export const Card = memo(function Card({
           )}
           {t.tier}-tier
         </span>
+        <CopyLink pick={t} />
         <div className='meta'>
           <span>{t.cat}</span>
           {t.area}

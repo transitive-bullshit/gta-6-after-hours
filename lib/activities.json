@@ -312,6 +312,42 @@
     "shortTitle": "Six stars"
   },
   {
+    "title": "Bank vault challenges",
+    "area": "Downtown Vice City",
+    "cat": "Action",
+    "why": "Yasmani’s tip gets you one vault. Can you empty a second bank before the cops lose you? Try these three self-imposed challenges and see how much cash you can bring home.",
+    "start": "Finish “That’s Where the Money Is…” to unlock vaults. Try Downtown Lombank first. Follow a security van and wait for the guard to open the vault. For a clean run, get the bag out without hurting a civilian or firing a shot. The vault still triggers four stars. For the getaway challenge, lose all four with the loot intact, then try it again at five.",
+    "hintTitle": "Chain two heists",
+    "hint": "Mark Downtown Fleeca before you hit Lombank. While you still have stars, head straight there and grab the drawer cash. No need to wait for another vault. Lose the cops with both hauls and sell the marked bills to Yasmani. If your stars clear before the second robbery, the chain is broken.",
+    "links": [
+      [
+        "Vault locations",
+        "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+      ],
+      [
+        "Unlock guide",
+        "https://www.gtabase.com/gta-6/strangers/thats-where-the-money-is"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=6YR8yrrKatM"]
+    ],
+    "img": "/images/aa0c037fc3b33a70e207.webp",
+    "kind": "Image",
+    "source": "https://www.gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags/",
+    "credit": "GamesRadar+",
+    "zoom": 1,
+    "chaos": true,
+    "tier": "A",
+    "pin": {
+      "x": 493.9,
+      "y": 521.8,
+      "label": "Lombank • Downtown",
+      "kind": "Suggested start"
+    },
+    "shortId": "b94e31",
+    "shortTitle": "Bank vaults",
+    "tags": "robbing banks bank jobs robberies chained heists clean getaway heat wanted level 4 stars 5 stars police chase armored truck dye pack jammer maximum withdrawal"
+  },
+  {
     "title": "Billy and the Thrillbillies",
     "area": "Kelly County",
     "why": "That mud race is an audition. Billy’s crew eventually takes the dirt bikes through a shopping mall on a jewelry heist. Leave room for a long gap between calls.",

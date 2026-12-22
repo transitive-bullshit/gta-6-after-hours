@@ -256,6 +256,30 @@ article {
   padding-bottom: 14px;
   display: flex;
   flex-direction: column;
+  scroll-margin-top: 18px;
+}
+.grid article[data-selected] {
+  outline: 2px solid #08776a;
+  outline-offset: 6px;
+  border-radius: 9px;
+}
+.copyLink {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: white;
+  background: #231e36dc;
+}
+:is(#picked, .tierDetail) .copyLink {
+  right: 54px;
+}
+.copyLink:is(:hover, :focus-visible) {
+  background: #00665e;
 }
 .photo {
   border-radius: 9px;

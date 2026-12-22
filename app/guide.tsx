@@ -20,6 +20,7 @@ import {
   hasPin,
   parseProgress,
   mapHash,
+  listHash,
   readRoute,
   type View,
   type Activity
@@ -78,6 +79,7 @@ export default function Guide({
     view: View
     pick: Activity | null
     ready?: boolean
+    linked?: boolean
   }>({
     view: mapFirst ? 'map' : 'list',
     pick: null
@@ -118,10 +120,8 @@ export default function Guide({
   const listOnly = items.length - count
   const place = isMap ? findPlace(deferred) : undefined
 
-  const selected =
-    route.pick && hasPin(route.pick) && items.includes(route.pick)
-      ? route.pick
-      : null
+  const active = route.pick && items.includes(route.pick) ? route.pick : null
+  const selected = active && hasPin(active) ? active : null
 
   function clear() {
     setCollection('All picks')
@@ -146,6 +146,7 @@ export default function Guide({
 
       setRoute({
         ...next,
+        linked: next.view === 'list' && !!next.pick,
         ready: true
       })
 
@@ -198,7 +199,23 @@ export default function Guide({
       )
   }, [route, mapFirst])
 
-  if (route.pick && !selected && deferred === query)
+  useEffect(() => {
+    if (!route.linked) return
+
+    if (active) {
+      const card = document.getElementById(listHash(active).slice(1))
+      card?.focus({ preventScroll: true })
+      card?.scrollIntoView({ block: 'start' })
+    } else if (!route.pick) {
+      history.replaceState(
+        history.state,
+        '',
+        location.pathname + location.search + (mapFirst ? '#list' : '')
+      )
+    }
+  }, [route, active, mapFirst])
+
+  if (route.pick && !active && deferred === query)
     setRoute({ ...route, pick: null })
 
   function switchMode(view: View) {
@@ -411,7 +428,7 @@ export default function Guide({
                 key={pick.shortId}
                 pick={pick}
                 listIndex={i < 3 ? i : undefined}
-                expanded={pick === selected}
+                expanded={pick === active}
                 checked={done.has(pick.shortId)}
                 toggle={toggle}
                 preview={preview}

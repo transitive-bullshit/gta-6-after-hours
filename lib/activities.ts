@@ -64,6 +64,10 @@ export function entryKey(pick: Activity) {
   return pick.slug + '-' + pick.shortId
 }
 
+export function listHash(pick: Activity) {
+  return '#list/' + entryKey(pick)
+}
+
 export function mapHash(pick: Activity | null) {
   return pick?.pin ? '#map/' + entryKey(pick) : '#map'
 }
@@ -76,10 +80,11 @@ export function readRoute(
 ): { view: View; pick: Activity | null } {
   if (hash === '#tiers') return { view: 'tiers', pick: null }
   if (!hash && mapFirst) return { view: 'map', pick: null }
-  const match = /^#map(?:\/(?:[a-z0-9]+-)+([a-f0-9]{6}))?$/.exec(hash)
-  const shortId = match?.[1]
-  const pick = shortId && mappedActivities.find((t) => t.shortId === shortId)
-  return { view: match ? 'map' : 'list', pick: pick || null }
+  const match = /^#(map\/|list\/|pick-)(?:[a-z0-9]+-)+([a-f0-9]{6})$/.exec(hash)
+  const view = hash === '#map' || match?.[1] === 'map/' ? 'map' : 'list'
+  const catalog = view === 'map' ? mappedActivities : activities
+  const pick = match && catalog.find((t) => t.shortId === match[2])
+  return { view, pick: pick ?? null }
 }
 
 const index = new Map(

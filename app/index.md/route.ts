@@ -1,6 +1,6 @@
 import {
   activities,
-  entryKey,
+  listHash,
   mapHash,
   type Activity
 } from '../../lib/activities'
@@ -13,7 +13,7 @@ function entry(pick: Activity) {
   if (pick.pin) links.unshift(`[Map](${pages.guide.url}${mapHash(pick)})`)
 
   return [
-    `## ${pick.tier}-tier · [${pick.title}](${pages.guide.url}#pick-${entryKey(pick)})`,
+    `## ${pick.tier}-tier · [${pick.title}](${pages.guide.url}${listHash(pick)})`,
     [pick.cat, pick.area, pick.chance && 'Chance encounter']
       .filter(Boolean)
       .join(' · '),

@@ -6,7 +6,7 @@ import robots from '../app/robots'
 import { origin, pageMetadata, pages } from '../app/site'
 import sitemap from '../app/sitemap'
 import { structuredData } from '../app/structured-data'
-import { activities, entryKey, mappedActivities } from '../lib/activities'
+import { activities, listHash, mappedActivities } from '../lib/activities'
 
 it('advertises only canonical HTML pages in the sitemap', () => {
   expect(robots().sitemap).toBe(origin + '/sitemap.xml')
@@ -36,7 +36,7 @@ it('keeps the ranked list and Markdown aligned with the catalog', async () => {
   expect(list.numberOfItems).toBe(activities.length)
 
   expect(list.itemListElement?.map((entry) => entry.url)).toEqual(
-    activities.map((pick) => pages.guide.url + '#pick-' + entryKey(pick))
+    activities.map((pick) => pages.guide.url + listHash(pick))
   )
 
   expect(await llms().text()).toContain(origin + '/index.md')
@@ -71,7 +71,7 @@ it('publishes distinct, discoverable guides with ranked links to their own picks
     if (!('itemListElement' in entity)) throw Error('Missing list')
 
     expect(entity.itemListElement?.map((entry) => entry.url)).toEqual(
-      picks.map((p) => pages[slug].url + '#pick-' + entryKey(p))
+      picks.map((p) => pages[slug].url + listHash(p))
     )
   }
 })

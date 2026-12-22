@@ -1,5 +1,5 @@
 import { guidePicks } from './topics'
-import { entryKey } from '../lib/activities'
+import { listHash } from '../lib/activities'
 import socialImage from '../lib/social-image.json'
 import { author, origin, pages, siteName } from './site'
 
@@ -49,7 +49,7 @@ export function structuredData(page: keyof typeof pages) {
                         '@type': 'ListItem',
                         position: i + 1,
                         name: pick.title,
-                        url: url + '#pick-' + entryKey(pick)
+                        url: url + listHash(pick)
                       }))
                     }
                   })

@@ -7,6 +7,7 @@ import {
   mappedActivities,
   parseProgress,
   entryKey,
+  listHash,
   mapHash,
   readRoute
 } from '../lib/activities'
@@ -122,6 +123,17 @@ it('uses unique short-name links independent of rankings', () => {
 
     expect(readRoute(mapHash(pick)).pick).toBe(pick.pin ? pick : null)
   }
+})
+
+it('opens list links by stable ID even without a pin or on a map-first page', () => {
+  for (const pick of activities) {
+    expect(listHash(pick)).toBe('#list/' + entryKey(pick))
+    expect(readRoute(listHash(pick), true)).toEqual({ view: 'list', pick })
+    expect(readRoute('#list/old-name-' + pick.shortId).pick).toBe(pick)
+    expect(readRoute('#pick-' + entryKey(pick)).pick).toBe(pick)
+  }
+
+  expect(readRoute('#list/42').pick).toBeNull()
 })
 
 it('resolves map links by short ID only', () => {
