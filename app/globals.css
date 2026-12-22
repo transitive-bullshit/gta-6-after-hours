@@ -17,7 +17,6 @@ header {
   margin: auto;
 }
 header,
-nav,
 summary,
 .foot {
   display: flex;
@@ -54,9 +53,51 @@ small,
   font: 900 16px Arial;
 }
 .progress {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  column-gap: 12px;
+  position: relative;
+}
+.progress button {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 5px;
+  min-height: 44px;
+  white-space: nowrap;
+}
+.progress button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.progress:has(:checked) button,
+.progress button:hover {
+  color: #00665e;
+}
+.progress:has(:popover-open) svg:last-child {
+  transform: rotate(180deg);
+}
+#progressMenu {
+  position: absolute;
+  inset: 60px max(4vw, (100vw - 1200px) / 2) auto auto;
+  margin: 0;
+  border: 1px solid #bbb5aa;
+  border-radius: 10px;
+  color: inherit;
+  background: #fffdf6;
+  box-shadow: 0 6px 24px #231e3624;
+  padding: 0;
+}
+#progressMenu label {
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 10px;
+  user-select: none;
+}
+#progressMenu input {
+  margin: 0;
 }
 progress {
   appearance: none;
@@ -98,7 +139,7 @@ p {
   margin: 0;
 }
 .hero p {
-  text-wrap: balance;
+  text-wrap: pretty;
   font-size: 17px;
   max-width: 60%;
 }
@@ -124,20 +165,12 @@ button {
   border: 0;
   padding: 0;
 }
-nav {
-  padding: 16px 0;
-  border-block: 1px solid #afa99f;
-  flex-wrap: wrap;
-}
-.tabs,
-.tools,
 .refs {
   display: flex;
   align-items: center;
   gap: 6px;
   flex-wrap: wrap;
 }
-.tabs button,
 .refs a {
   border: 1px solid #c5bfb6;
   padding: 8px 15px;
@@ -145,26 +178,18 @@ nav {
   font-weight: 600;
   border-radius: 30px;
 }
-.tabs button[aria-pressed='true'] {
-  color: white;
-  background: #231e36;
-  border-color: #231e36;
-}
-.tabs button,
-.tools label,
 .tools select,
 .tools input[type='search'] {
   min-block-size: 2.625rem;
 }
 .tools {
-  gap: 0.625rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 12rem);
+  gap: 0.75rem;
   font-size: 0.875rem;
-  flex: 1 1 29rem;
-  justify-content: space-between;
 }
 .searchField {
   position: relative;
-  flex: 1 1 13rem;
   min-inline-size: 0;
 }
 .searchField svg {
@@ -188,6 +213,19 @@ nav {
   border-radius: 6px;
   padding-inline: 0.625rem;
 }
+.tools select {
+  appearance: none;
+  padding-inline: 0.875rem 2.25rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1.5 5 5 5-5' fill='none' stroke='%23231e36' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.875rem center;
+}
+@media (forced-colors: active) {
+  .tools select {
+    appearance: auto;
+    background-image: none;
+  }
+}
 .searchField input {
   inline-size: 100%;
   padding-inline-start: 2.375rem;
@@ -195,35 +233,7 @@ nav {
 .searchField input::placeholder {
   color: #675e65;
 }
-.tools label {
-  white-space: nowrap;
-}
-.tools input[type='checkbox'] {
-  margin: 0;
-}
-@media (32rem <= width <= 990px) {
-  .tabs button {
-    padding: 7px min(2vw, 12px);
-  }
-}
-@media (width < 32rem) {
-  .tools {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    font-size: 1rem;
-  }
-  .searchField {
-    grid-column: 1/-1;
-  }
-  .tabs {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    inline-size: 100%;
-  }
-  .tabs button {
-    padding-inline: 0.25rem;
-  }
-}
+
 label {
   display: flex;
   align-items: center;
@@ -551,7 +561,6 @@ a {
   color: #a82646;
 }
 @media (hover: hover) and (pointer: fine) {
-  .tabs button[aria-pressed='false']:hover,
   .switch button[aria-pressed='false']:hover {
     background: color-mix(in oklch, currentColor 8%, transparent);
   }
@@ -567,7 +576,6 @@ a {
     text-decoration: underline;
   }
 }
-.tabs button:active,
 .switch button:active,
 .mark:active,
 summary:active {
@@ -640,8 +648,14 @@ a:focus-visible {
     letter-spacing: 0.5px;
   }
   .progress {
-    flex-direction: column;
-    gap: 5px;
+    grid-template-columns: auto;
+    gap: 0;
+  }
+  .progress button {
+    min-height: 28px;
+  }
+  #progressMenu {
+    top: 52px;
   }
   progress {
     width: 90px;
@@ -738,7 +752,6 @@ a:focus-visible {
 }
 .maptools button:disabled {
   cursor: default;
-  opacity: 0.5;
 }
 .grid {
   margin-top: 0;
@@ -1108,17 +1121,50 @@ a:focus-visible {
 
 #views {
   display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 14px;
-  margin: 16px 0;
+  padding: 16px 0;
+  gap: 12px;
+  border-block: 1px solid #afa99f;
+  grid-template-columns: auto minmax(0, 1fr);
+  margin-bottom: 16px;
   scroll-margin-top: 10px;
 }
-#views .switch {
-  justify-self: start;
+.maptools {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  right: 10px;
 }
-#views .maptools {
-  justify-self: end;
+.maptools button {
+  background: #fffdf7;
+  box-shadow: 0 1px 6px #201b361f;
+}
+.maptools button:disabled {
+  color: #817b82;
+}
+@media (width <= 760px) {
+  #views {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding-block: 12px;
+  }
+  .switch button {
+    flex: 1;
+    justify-content: center;
+    min-height: 36px;
+  }
+  .tools {
+    grid-template-columns: minmax(0, 1fr) clamp(9.25rem, 30vw, 12rem);
+    gap: 8px;
+  }
+}
+@media (width < 32rem) {
+  .tools {
+    font-size: 1rem;
+  }
+  .tools select {
+    padding-inline: 0.5rem 1.75rem;
+    background-position: right 0.5rem center;
+  }
 }
 #atlas,
 .loading {
@@ -1393,13 +1439,5 @@ body:has(.tierDetail[open]) {
   }
   .tierTiles button {
     font-size: 12px;
-  }
-}
-@media (max-width: 420px) {
-  #views .maptools {
-    grid-column: 1/-1;
-  }
-  #views .switch {
-    grid-column: 1/-1;
   }
 }

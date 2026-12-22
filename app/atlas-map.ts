@@ -40,6 +40,7 @@ function createNames(world: AtlasMap, layer: HTMLElement) {
 
   entries.sort((a, b) => a.level - b.level)
   const legend = layer.parentElement?.querySelector<HTMLElement>('.legend')
+  const tools = layer.parentElement?.querySelector<HTMLElement>('.maptools')
 
   let zoom = -1
   let active: typeof entries = []
@@ -84,6 +85,15 @@ function createNames(world: AtlasMap, layer: HTMLElement) {
     const detail = zoomDetail(z, world.overviewZoom)
 
     const closeUp = tileLevel(z) === maxTileLevel
+
+    if (tools) {
+      rects.push([
+        tools.offsetLeft - 4,
+        0,
+        w,
+        tools.offsetTop + tools.offsetHeight + 4
+      ])
+    }
 
     if (legend) {
       rects.push([

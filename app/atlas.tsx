@@ -58,44 +58,42 @@ export default function Atlas({
   }, [selected])
 
   return (
-    <>
-      <div className='maptools'>
-        <button
-          type='button'
-          id='fit'
-          disabled={!canReset}
-          onClick={() => atlas.current?.fitPins()}
-        >
-          Reset
-        </button>
-      </div>
-      <section
-        id='atlas'
-        className={selected ? 'withPick' : ''}
-        aria-label='Activity map'
-      >
-        <div className='mapbox'>
-          <div
-            ref={container}
-            id='leonida'
-            role='region'
-            aria-label='Interactive map of Leonida'
-            // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Leaflet keyboard controls need a focusable map region.
-            tabIndex={0}
-          />
-          <div ref={names} id='names' aria-hidden='true' />
-          <div className='legend'>
-            <span>Group</span>
-            <span>Activity</span>
-            <span>Area or suggestion</span>
-          </div>
+    <section
+      id='atlas'
+      className={selected ? 'withPick' : ''}
+      aria-label='Activity map'
+    >
+      <div className='mapbox'>
+        <div
+          ref={container}
+          id='leonida'
+          role='region'
+          aria-label='Interactive map of Leonida'
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Leaflet keyboard controls need a focusable map region.
+          tabIndex={0}
+        />
+        <div ref={names} id='names' aria-hidden='true' />
+        <div className='maptools'>
+          <button
+            type='button'
+            id='fit'
+            disabled={!canReset}
+            onClick={() => atlas.current?.fitPins()}
+          >
+            Reset
+          </button>
         </div>
-        {selected ? (
-          <div ref={panel} id='picked' aria-live='polite'>
-            {children}
-          </div>
-        ) : null}
-      </section>
-    </>
+        <div className='legend'>
+          <span>Group</span>
+          <span>Activity</span>
+          <span>Area or suggestion</span>
+        </div>
+      </div>
+      {selected ? (
+        <div ref={panel} id='picked' aria-live='polite'>
+          {children}
+        </div>
+      ) : null}
+    </section>
   )
 }

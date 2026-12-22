@@ -30,13 +30,11 @@ it('stores only known short IDs and hides completed picks regardless of rank', (
   expect(done).toEqual(new Set(['cb9feb', '74cab0']))
   expect(parseProgress(JSON.stringify([...done]))).toEqual(done)
 
-  expect(filterPicks('All', 'All picks', '', done)).toHaveLength(
-    activities.length - 2
-  )
+  expect(filterPicks('All picks', '', done)).toHaveLength(activities.length - 2)
 
-  const bunker = filterPicks('All', 'Chaos', 'bunker')[0]
+  const bunker = filterPicks('Chaos', 'bunker')[0]
   expect(bunker?.shortId).toBe('cb9feb')
-  expect(filterPicks('All', 'Chaos', 'bunker', done)).not.toContain(bunker)
+  expect(filterPicks('Chaos', 'bunker', done)).not.toContain(bunker)
   expect(parseProgress('invalid').size).toBe(0)
 })
 
@@ -76,12 +74,12 @@ it('deduplicates queued tiles and skips visible and warmed images', () => {
 
 it('distinguishes VCIA from Dodos Rising and names every marker', () => {
   expect(findPlace(' vcia ')?.slice(2)).toEqual([-133.2515625, 107.4328125])
-  expect(filterPicks('All', 'All picks', 'VCIA')[0]?.title).toBe('Dodos Rising')
+  expect(filterPicks('All picks', 'VCIA')[0]?.title).toBe('Dodos Rising')
   for (const pick of mappedActivities) expect(pick.shortTitle).toMatch(/[a-z]/i)
 })
 
 it('filters for new and existing collectible hunts', () => {
-  const picks = filterPicks('All', 'Collectibles', '')
+  const picks = filterPicks('Collectibles', '')
 
   expect(picks.map((p) => p.shortId).sort()).toEqual([
     '05ae78',
@@ -99,7 +97,7 @@ it('filters for new and existing collectible hunts', () => {
     'fd00e0'
   ])
 
-  expect(filterPicks('All', 'Collectibles', 'Midas')[0]?.shortId).toBe('6faabb')
+  expect(filterPicks('Collectibles', 'Midas')[0]?.shortId).toBe('6faabb')
 })
 
 it('restores the tier board from either default view', () => {
@@ -136,7 +134,7 @@ it('resolves map links by short ID only', () => {
 })
 
 it('keeps the cheat sheet searchable and checkable without a map location', () => {
-  const [cheats] = filterPicks('All', 'All picks', 'cheat codes')
+  const [cheats] = filterPicks('All picks', 'cheat codes')
   expect(cheats?.shortId).toBe('df8bfb')
   expect(cheats?.pin).toBeNull()
   expect(mappedActivities).toHaveLength(activities.length - 1)
@@ -149,7 +147,7 @@ it('lists every activity exactly once in S, A, B, C order', () => {
   expect(tiers).toEqual(['S', 'A', 'B', 'C'])
 
   const groups = tiers.map((tier) => {
-    const picks = filterPicks('All', tier + '-tier', '')
+    const picks = filterPicks(tier + '-tier', '')
     expect(picks.length).toBeGreaterThan(0)
     expect(picks.every((p) => p.tier === tier)).toBe(true)
     return picks
@@ -194,9 +192,7 @@ it('finds each S-tier mission under its questline without duplicating progress',
 
   for (const [id, names] of Object.entries(chains)) {
     for (const name of names) {
-      expect(filterPicks('All', 'S-tier', name).map((t) => t.shortId)).toEqual([
-        id
-      ])
+      expect(filterPicks('S-tier', name).map((t) => t.shortId)).toEqual([id])
     }
   }
 })
@@ -204,7 +200,7 @@ it('finds each S-tier mission under its questline without duplicating progress',
 it('indexes related keywords for every activity', () => {
   for (const pick of activities) {
     expect(pick.tags.trim()).not.toBe('')
-    expect(filterPicks('All', 'All picks', pick.tags)).toContain(pick)
+    expect(filterPicks('All picks', pick.tags)).toContain(pick)
   }
 })
 
@@ -217,11 +213,25 @@ it.each([
   ['time travel', '79e686'],
   ['Sasquatch', '4c2559']
 ])('finds the right activity when searching for %s', (query, id) => {
-  expect(filterPicks('All', 'All picks', query)[0]?.shortId).toBe(id)
+  expect(filterPicks('All picks', query)[0]?.shortId).toBe(id)
 })
 
 it('keeps old motel links pointing at the UFO marker', () => {
   const pick = readRoute('#map/motel-lights-f08176').pick
   expect(pick?.shortTitle).toContain('UFO')
   expect(mapHash(pick)).toBe('#map/ufo-abduction-f08176')
+})
+
+it('filters by category in the same menu as tiers and collections', () => {
+  for (const category of ['Story', 'Comedy', 'Mystery', 'Secrets', 'Action']) {
+    const picks = filterPicks(category, '')
+    expect(picks.length).toBeGreaterThan(0)
+    expect(picks).toEqual(activities.filter((pick) => pick.cat === category))
+  }
+
+  expect(
+    filterPicks('Story', 'kitty litter').map((pick) => pick.shortId)
+  ).toEqual(['9d2d50'])
+
+  expect(filterPicks('Comedy', 'kitty litter')).toEqual([])
 })

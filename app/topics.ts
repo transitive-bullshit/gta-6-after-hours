@@ -3,7 +3,7 @@ import { activities, mappedActivities } from '../lib/activities'
 export const topics = {
   'best-side-quests': {
     label: 'Side quests',
-    heading: ['Best GTA 6', 'Side Quests'],
+    heading: ['GTA 6 Best', 'Side Quests'],
     title: 'Best GTA 6 Side Quests Ranked | Where to Start Each Mission',
     description:
       'The best GTA VI side missions to play after the story, ranked with spoiler-light tips, starting locations and walkthroughs for each quest.',

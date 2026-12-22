@@ -105,7 +105,6 @@ const index = new Map(
 )
 
 export function filterPicks(
-  category: string,
   collection: string,
   query: string,
   exclude?: Set<string>,
@@ -114,11 +113,7 @@ export function filterPicks(
   const needle = normalize(query)
 
   return catalog.filter((t) => {
-    if (
-      exclude?.has(t.shortId) ||
-      (category !== 'All' && category !== t.cat) ||
-      !index.get(t.shortId)?.includes(needle)
-    )
+    if (exclude?.has(t.shortId) || !index.get(t.shortId)?.includes(needle))
       return false
 
     if (collection.endsWith('-tier')) return collection === t.tier + '-tier'
@@ -135,7 +130,7 @@ export function filterPicks(
       case 'Reddit finds':
         return t.links.some(([, url]) => url?.includes('reddit.com/'))
       default:
-        return true
+        return collection === 'All picks' || collection === t.cat
     }
   })
 }

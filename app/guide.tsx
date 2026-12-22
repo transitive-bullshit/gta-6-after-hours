@@ -36,16 +36,17 @@ const Atlas = dynamic(loadMap, {
 })
 
 const key = 'leonida-progress-v3'
-const categories = ['All', 'Story', 'Comedy', 'Mystery', 'Secrets', 'Action']
 
-const collections = [
-  'All picks',
-  ...tiers.map((tier) => tier + '-tier'),
-  'Collectibles',
-  'Trips',
-  'Chaos',
-  'Chance events',
-  'Reddit finds'
+const filterGroups = [
+  {
+    label: 'Category',
+    options: ['Story', 'Comedy', 'Mystery', 'Secrets', 'Action']
+  },
+  { label: 'Tier', options: tiers.map((tier) => tier + '-tier') },
+  {
+    label: 'Collection',
+    options: ['Collectibles', 'Trips', 'Chaos', 'Chance events', 'Reddit finds']
+  }
 ]
 
 function scrollViews() {
@@ -65,7 +66,6 @@ export default function Guide({
   hero: ReactNode
   children: ReactNode
 }) {
-  const [category, setCategory] = useState('All')
   const [collection, setCollection] = useState('All picks')
   const [query, setQuery] = useState('')
   const deferred = useDeferredValue(query)
@@ -94,22 +94,22 @@ export default function Guide({
   )
 
   const choices = useMemo(
-    () => ({
-      categories: categories.filter(
-        (c) => c === 'All' || catalog.some((t) => t.cat === c)
-      ),
-      collections: collections.filter((c) => {
-        if (c === 'All picks') return true
-        const size = filterPicks('All', c, '', undefined, catalog).length
-        return size > 0 && size < catalog.length
-      })
-    }),
+    () =>
+      filterGroups
+        .map(({ label, options }) => ({
+          label,
+          options: options.filter((option) => {
+            const size = filterPicks(option, '', undefined, catalog).length
+            return size > 0 && size < catalog.length
+          })
+        }))
+        .filter((group) => group.options.length),
     [catalog]
   )
 
   const items = useMemo(
-    () => filterPicks(category, collection, deferred, exclude, catalog),
-    [category, collection, deferred, exclude, catalog]
+    () => filterPicks(collection, deferred, exclude, catalog),
+    [collection, deferred, exclude, catalog]
   )
 
   const mapItems = useMemo(() => items.filter(hasPin), [items])
@@ -124,7 +124,6 @@ export default function Guide({
       : null
 
   function clear() {
-    setCategory('All')
     setCollection('All picks')
     setQuery('')
     setHide(false)
@@ -240,57 +239,48 @@ export default function Guide({
         </a>
         {navigation}
         <div className='progress'>
-          <b aria-live='polite'>
-            {done.size} / {activities.length} done
-          </b>
+          <button
+            type='button'
+            popoverTarget='progressMenu'
+            title={hide ? 'Completed picks hidden' : 'Checklist options'}
+          >
+            <b aria-live='polite'>
+              {done.size} / {activities.length} done
+            </b>
+            {hide && (
+              <>
+                <span className='sr'>Completed picks hidden</span>
+                <svg
+                  aria-hidden='true'
+                  viewBox='0 0 24 24'
+                  width='16'
+                  height='16'
+                  fill='none'
+                  stroke='currentColor'
+                  strokeWidth='2'
+                  strokeLinecap='round'
+                >
+                  <path d='M3 3l18 18M10 5c5-1 9 2 12 7l-3 4M6 6.5Q3 9 2 12q6 10 15 5.5M9.9 9.9a3 3 0 0 0 4.2 4.2' />
+                </svg>
+              </>
+            )}
+            <svg aria-hidden='true' viewBox='0 0 16 16' width='16' height='16'>
+              <path
+                d='m4 6 4 4 4-4'
+                fill='none'
+                stroke='currentColor'
+                strokeWidth='2'
+                strokeLinecap='round'
+                strokeLinejoin='round'
+              />
+            </svg>
+          </button>
           <progress
             max={activities.length}
             value={done.size}
             aria-label='Checklist progress'
           />
-        </div>
-      </header>
-      <main ref={main}>
-        {hero}
-        <nav aria-label='Guide filters'>
-          <div className='tabs'>
-            {choices.categories.map((c) => (
-              <button
-                type='button'
-                key={c}
-                aria-pressed={category === c}
-                onClick={() => setCategory(c)}
-              >
-                {c}
-              </button>
-            ))}
-          </div>
-          <div className='tools'>
-            <div className='searchField'>
-              <svg viewBox='0 0 20 20' aria-hidden='true'>
-                <circle cx='8.5' cy='8.5' r='6' />
-                <path d='m13 13 5 5' />
-              </svg>
-              <input
-                type='search'
-                placeholder='Search the guide…'
-                aria-label='Search the guide'
-                value={query}
-                onChange={(e) => {
-                  if (isMap && route.pick) choose(null)
-                  setQuery(e.target.value)
-                }}
-              />
-            </div>
-            <select
-              value={collection}
-              onChange={(e) => setCollection(e.target.value)}
-              aria-label='Collection'
-            >
-              {choices.collections.map((c) => (
-                <option key={c}>{c}</option>
-              ))}
-            </select>
+          <div id='progressMenu' popover='auto'>
             <label>
               <input
                 type='checkbox'
@@ -300,8 +290,11 @@ export default function Guide({
               Hide done
             </label>
           </div>
-        </nav>
-        <div id='views'>
+        </div>
+      </header>
+      <main ref={main}>
+        {hero}
+        <nav id='views' aria-label='Guide filters'>
           <div className='switch' role='group' aria-label='Guide view'>
             <button
               type='button'
@@ -337,27 +330,59 @@ export default function Guide({
               Tiers
             </button>
           </div>
-          {isMap ? (
-            <Atlas
-              query={deferred}
-              items={mapItems}
-              selected={selected}
-              done={done}
-              onSelect={choose}
+          <div className='tools'>
+            <div className='searchField'>
+              <svg viewBox='0 0 20 20' aria-hidden='true'>
+                <circle cx='8.5' cy='8.5' r='6' />
+                <path d='m13 13 5 5' />
+              </svg>
+              <input
+                type='search'
+                placeholder='Search the guide…'
+                aria-label='Search the guide'
+                value={query}
+                onChange={(e) => {
+                  if (isMap && route.pick) choose(null)
+                  setQuery(e.target.value)
+                }}
+              />
+            </div>
+            <select
+              value={collection}
+              onChange={(e) => setCollection(e.target.value)}
+              aria-label='Pick type'
             >
-              {selected ? (
-                <Card
-                  key={selected.shortId}
-                  pick={selected}
-                  checked={done.has(selected.shortId)}
-                  toggle={toggle}
-                  preview={preview}
-                  close={() => choose(null)}
-                />
-              ) : null}
-            </Atlas>
-          ) : null}
-        </div>
+              <option>All picks</option>
+              {choices.map((group) => (
+                <optgroup key={group.label} label={group.label}>
+                  {group.options.map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+          </div>
+        </nav>
+        {isMap ? (
+          <Atlas
+            query={deferred}
+            items={mapItems}
+            selected={selected}
+            done={done}
+            onSelect={choose}
+          >
+            {selected ? (
+              <Card
+                key={selected.shortId}
+                pick={selected}
+                checked={done.has(selected.shortId)}
+                toggle={toggle}
+                preview={preview}
+                close={() => choose(null)}
+              />
+            ) : null}
+          </Atlas>
+        ) : null}
         {failed ? (
           <p role='status'>Session only · storage unavailable</p>
         ) : null}

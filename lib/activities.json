@@ -1,5 +1,37 @@
 [
   {
+    "title": "Beers with Beelzebub and Dave",
+    "area": "Port Gellhorn",
+    "why": "Two metalheads invite you over for a beer. The evening takes a hard left into a different genre of video game. Let them take the wheel.",
+    "start": "Around midnight, look for the yellow house with a red-lit garage on Gellhorn Ave in the north of town. Drink with the guys, take the van ride and focus on the fire. This is the bonfire mushroom trip. Stay through the change of scenery.",
+    "links": [
+      [
+        "Push Square",
+        "https://www.pushsquare.com/guides/gta-6-satan-walkthrough"
+      ],
+      ["Video guide", "https://www.youtube.com/watch?v=ajGGVCcDYWc"],
+      ["Defeat Satan", "https://www.gtabase.com/gta-6/strangers/defeat-satan"]
+    ],
+    "video": "ajGGVCcDYWc",
+    "cat": "Comedy",
+    "credit": "YouTube",
+    "source": "https://www.youtube.com/watch?v=ajGGVCcDYWc",
+    "kind": "Image",
+    "zoom": 1,
+    "img": "/images/196a55d00feb012e5afa.jpg",
+    "trip": true,
+    "tags": "shrooms trippy psychedelic drugs Defeat Satan Circles of Hell devil demon satanists metalheads hell ritual DOOM boss fight",
+    "tier": "S",
+    "pin": {
+      "x": 313.96875,
+      "y": 375.34375,
+      "label": "Gellhorn Avenue garage",
+      "kind": "Start"
+    },
+    "shortId": "8331d8",
+    "shortTitle": "Beelzebub"
+  },
+  {
     "title": "President Russo’s bunker tank",
     "area": "Downtown → Big Pine",
     "cat": "Mystery",
@@ -37,38 +69,6 @@
     },
     "shortId": "cb9feb",
     "shortTitle": "Bunker tank"
-  },
-  {
-    "title": "Beers with Beelzebub and Dave",
-    "area": "Port Gellhorn",
-    "why": "Two metalheads invite you over for a beer. The evening takes a hard left into a different genre of video game. Let them take the wheel.",
-    "start": "Around midnight, look for the yellow house with a red-lit garage on Gellhorn Ave in the north of town. Drink with the guys, take the van ride and focus on the fire. This is the bonfire mushroom trip. Stay through the change of scenery.",
-    "links": [
-      [
-        "Push Square",
-        "https://www.pushsquare.com/guides/gta-6-satan-walkthrough"
-      ],
-      ["Video guide", "https://www.youtube.com/watch?v=ajGGVCcDYWc"],
-      ["Defeat Satan", "https://www.gtabase.com/gta-6/strangers/defeat-satan"]
-    ],
-    "video": "ajGGVCcDYWc",
-    "cat": "Comedy",
-    "credit": "YouTube",
-    "source": "https://www.youtube.com/watch?v=ajGGVCcDYWc",
-    "kind": "Image",
-    "zoom": 1,
-    "img": "/images/196a55d00feb012e5afa.jpg",
-    "trip": true,
-    "tags": "shrooms trippy psychedelic drugs Defeat Satan Circles of Hell devil demon satanists metalheads hell ritual DOOM boss fight",
-    "tier": "S",
-    "pin": {
-      "x": 313.96875,
-      "y": 375.34375,
-      "label": "Gellhorn Avenue garage",
-      "kind": "Start"
-    },
-    "shortId": "8331d8",
-    "shortTitle": "Beelzebub"
   },
   {
     "title": "Gellhorn’s Missing Tourists",
@@ -497,7 +497,7 @@
       "label": "June Warehouse · east yard",
       "kind": "Start"
     },
-    "tier": "A",
+    "tier": "B",
     "shortId": "cc4d70",
     "shortTitle": "Caracara"
   },
@@ -1016,7 +1016,7 @@
       "label": "Gellhorn International Raceway · garages",
       "kind": "Start"
     },
-    "tier": "A",
+    "tier": "B",
     "shortId": "70ae56",
     "shortTitle": "Drift Elegy"
   },
@@ -1500,7 +1500,7 @@
       "label": "Chatfield Storage & Logistics",
       "kind": "Start"
     },
-    "tier": "B",
+    "tier": "C",
     "shortId": "ed2396",
     "shortTitle": "Purple Drank"
   },
