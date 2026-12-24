@@ -5,8 +5,12 @@ import { useRef, useState } from 'react'
 import styles from './blog.module.css'
 
 export function Carousel({
-  slides
+  slides,
+  labels,
+  showCaptions
 }: {
+  labels: Record<'photoGuide' | 'carousel' | 'slides' | 'prev' | 'next', string>
+  showCaptions: boolean
   slides: { src: string; alt: string }[]
 }) {
   const track = useRef<HTMLDivElement>(null)
@@ -35,13 +39,14 @@ export function Carousel({
   return (
     <section
       className={styles.gallery}
-      aria-label='Photo guide'
-      aria-roledescription='carousel'
+      aria-label={labels.photoGuide}
+      aria-roledescription={labels.carousel}
     >
       <div
+        dir='ltr'
         ref={track}
         role='group'
-        aria-label='Slides'
+        aria-label={labels.slides}
         className={styles.track}
         onPointerDown={resumeTracking}
         onWheel={resumeTracking}
@@ -60,21 +65,27 @@ export function Carousel({
         }
       >
         {slides.map(({ src, alt }, i) => (
-          <Image
-            key={src}
-            src={src}
-            alt={alt}
-            width={1080}
-            height={1350}
-            sizes='(max-width: 540px) 92vw, 490px'
-            preload={i === 0}
-          />
+          <div
+            key={src + i}
+            className={showCaptions ? styles.translated : styles.slide}
+          >
+            <Image
+              src={src}
+              alt={showCaptions ? '' : alt}
+              unoptimized={showCaptions && i === slides.length - 1}
+              width={1080}
+              height={1350}
+              sizes='(max-width: 540px) 92vw, 490px'
+              preload={i === 0}
+            />
+            {showCaptions && <div dir='auto'>{alt}</div>}
+          </div>
         ))}
       </div>
-      <div className={styles.controls}>
+      <div dir='ltr' className={styles.controls}>
         <button
           type='button'
-          aria-label='Previous slide'
+          aria-label={labels.prev}
           disabled={index === 0}
           onClick={() => move(-1)}
         >
@@ -85,7 +96,7 @@ export function Carousel({
         </small>
         <button
           type='button'
-          aria-label='Next slide'
+          aria-label={labels.next}
           disabled={index === slides.length - 1}
           onClick={() => move(1)}
         >

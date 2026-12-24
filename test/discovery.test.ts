@@ -1,10 +1,12 @@
+import { locales } from '../app/languages'
+import { english } from '../app/english'
 import { posts } from '../app/blog/posts'
 import { topicSlugs, topics, guidePicks } from '../app/topics'
 import { expect, it } from 'vitest'
 import { GET as markdown } from '../app/index.md/route'
 import { GET as llms } from '../app/llms.txt/route'
 import robots from '../app/robots'
-import { origin, pageMetadata, pages } from '../app/site'
+import { origin, pageMetadata, pageInfo } from '../app/site'
 import sitemap from '../app/sitemap'
 import { structuredData } from '../app/structured-data'
 import { activities, listHash, mappedActivities } from '../lib/activities'
@@ -27,7 +29,9 @@ it('advertises only canonical HTML pages in the sitemap', () => {
     ...posts.map((post) => origin + '/blog/' + post.slug)
   ]
 
-  expect(sitemap()).toHaveLength(canonical.length + blog.length)
+  expect(sitemap()).toHaveLength(
+    (canonical.length + blog.length) * locales.length
+  )
 
   expect(sitemap().map(({ url }) => url)).toEqual(
     expect.arrayContaining([...canonical, ...blog])
@@ -42,7 +46,7 @@ it('keeps the ranked list and Markdown aligned with the catalog', async () => {
   expect(list.numberOfItems).toBe(activities.length)
 
   expect(list.itemListElement?.map((entry) => entry.url)).toEqual(
-    activities.map((pick) => pages.guide.url + listHash(pick))
+    activities.map((pick) => origin + '/' + listHash(pick))
   )
 
   expect(await llms().text()).toContain(origin + '/index.md')
@@ -53,7 +57,10 @@ it('keeps the ranked list and Markdown aligned with the catalog', async () => {
 
 it('publishes distinct, discoverable guides with ranked links to their own picks', async () => {
   const directory = await llms().text()
-  const metadata = Object.values(pages)
+
+  const metadata = (['guide', 'about', ...topicSlugs] as const).map((page) =>
+    pageInfo(page, 'en', english)
+  )
 
   for (const field of ['title', 'description', 'url'] as const)
     expect(new Set(metadata.map((page) => page[field])).size).toBe(
@@ -64,7 +71,7 @@ it('publishes distinct, discoverable guides with ranked links to their own picks
     const picks = guidePicks(slug)
     expect(picks.length).toBeGreaterThan(0)
     expect(picks).toHaveLength(topics[slug].ids.length)
-    expect(directory).toContain(pages[slug].url)
+    expect(directory).toContain(origin + '/' + slug)
 
     const node = structuredData(slug)['@graph'].find(
       (entry) => 'mainEntity' in entry
@@ -77,7 +84,7 @@ it('publishes distinct, discoverable guides with ranked links to their own picks
     if (!('itemListElement' in entity)) throw Error('Missing list')
 
     expect(entity.itemListElement?.map((entry) => entry.url)).toEqual(
-      picks.map((p) => pages[slug].url + listHash(p))
+      picks.map((p) => origin + '/' + slug + listHash(p))
     )
   }
 })

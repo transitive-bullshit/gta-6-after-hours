@@ -34,7 +34,8 @@ const normalize = (s: string) =>
     .trim()
     .toLowerCase()
     .normalize('NFKD')
-    .replace(/\p{M}/gu, '')
+    .replace(/(\p{Script=Latin})\p{M}+/gu, '$1')
+    .normalize('NFC')
     .replace(/[’']/g, '')
 
 export const activities: Activity[] = data
@@ -87,26 +88,36 @@ export function readRoute(
   return { view, pick: pick ?? null }
 }
 
-const index = new Map(
-  activities.map((t) => [
-    t.shortId,
-    normalize(
-      [
-        t.title,
-        t.shortTitle,
-        t.cat,
-        t.area,
-        t.why,
-        t.start,
-        t.hint,
-        t.pin?.label,
-        t.codes?.map((code) => code.name).join(' '),
-        t.tags,
-        t.trip ? 'trips psychedelic drugs hallucination' : '',
-        t.chaos ? 'chaos' : ''
-      ].join(' ')
-    )
-  ])
+const searchCache = new WeakMap<Activity, string>()
+
+function searchableText(t: Activity) {
+  const cached = searchCache.get(t)
+  if (cached) return cached
+
+  const text = normalize(
+    [
+      t.title,
+      t.shortTitle,
+      t.cat,
+      t.area,
+      t.why,
+      t.start,
+      t.hint,
+      t.hintTitle,
+      t.pin?.label,
+      t.codes?.map((code) => code.name).join(' '),
+      t.tags,
+      t.trip ? 'trips psychedelic drugs hallucination' : '',
+      t.chaos ? 'chaos' : ''
+    ].join(' ')
+  )
+
+  searchCache.set(t, text)
+  return text
+}
+
+const englishIndex = new Map(
+  activities.map((t) => [t.shortId, searchableText(t)])
 )
 
 export function filterPicks(
@@ -118,7 +129,13 @@ export function filterPicks(
   const needle = normalize(query)
 
   return catalog.filter((t) => {
-    if (exclude?.has(t.shortId) || !index.get(t.shortId)?.includes(needle))
+    if (exclude?.has(t.shortId)) return false
+
+    if (
+      needle &&
+      !englishIndex.get(t.shortId)?.includes(needle) &&
+      !searchableText(t).includes(needle)
+    )
       return false
 
     if (collection.endsWith('-tier')) return collection === t.tier + '-tier'

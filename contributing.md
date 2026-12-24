@@ -19,3 +19,9 @@ Run `pnpm render:social` when the caption or share artwork changes. Commit the g
 The private repository includes the runtime images and map tiles. The original standalone HTML stays outside Git. See the [credits](https://gta-6-after-hours.transitivebullsh.it/about) for image sources. Coordinates and tiles are adapted from [Open GTA 6 Map](https://github.com/fbritoferreira/gta6) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Place labels come from [LeonidaPedia](https://www.leonidapedia.wiki/downloads/maps). Game imagery © Rockstar Games.
 
 Run `pnpm fix`, `pnpm test`, then `pnpm build`. Push CI runs the frozen install, offline tests and build against the committed data. Use `pnpm start` to check the production build. Vercel deploys `main` to [the production site](https://gta-6-after-hours.transitivebullsh.it).
+
+## Languages
+
+English uses unprefixed URLs. Add languages in `app/languages.ts` and keep `messages/<code>.json` aligned with `app/english.ts`. The guide, topic and blog content supply the English text. Translate display strings only and preserve names from `scripts/game-names.json`, placeholders, rich text tags and game codes. The site builds offline without a translation service.
+
+Use `localPath` for internal links and `alternates` for metadata. Keep new English routes in the rewrite list in `next.config.ts` and the sitemap. Blog posts in the registry inherit routing and discovery automatically. Run `pnpm test` to check all locales.

@@ -1,5 +1,6 @@
 .main {
   padding-top: clamp(24px, 4vw, 56px);
+  overflow-wrap: anywhere;
 }
 .main p {
   line-height: 1.6;
@@ -97,8 +98,13 @@
   background: #171327;
 }
 .track img {
+  display: block;
   width: 100%;
   height: auto;
+}
+.slide,
+.translated {
+  width: 100%;
   flex: none;
   scroll-snap-align: start;
 }
@@ -160,4 +166,32 @@
 }
 .post p + p {
   margin-top: 0.85em;
+}
+
+.translated {
+  display: flex;
+  flex-direction: column;
+  color: #fff8eb;
+}
+.translated img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+.translated:last-child img {
+  object-fit: contain;
+}
+.translated div {
+  margin-block: auto;
+  padding: clamp(16px, 2vw, 28px);
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.translated:first-child div {
+  font-size: clamp(24px, 2vw, 32px);
+  font-weight: 800;
+  color: #ff7389;
+}
+.feedback {
+  margin-block-start: 18px;
 }

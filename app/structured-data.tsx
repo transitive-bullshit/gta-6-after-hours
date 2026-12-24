@@ -1,13 +1,27 @@
 import { guidePicks } from './topics'
 import { listHash } from '../lib/activities'
 import socialImage from '../lib/social-image.json'
-import { author, origin, pages, siteName } from './site'
+import { author, origin, pageInfo, type PageKey } from './site'
+import { useLocale, useMessages, type Messages } from 'next-intl'
+import { localPath } from './i18n'
+import { english } from './english'
 
-export function structuredData(page: keyof typeof pages) {
-  const { title, description, url } = pages[page]
+export function structuredData(
+  page: PageKey,
+  locale = 'en',
+  messages: Messages = english
+) {
+  const {
+    title,
+    description,
+    url,
+    brand: siteName
+  } = pageInfo(page, locale, messages)
+
+  const home = origin + localPath(locale, '/')
   const picks = page === 'about' ? [] : guidePicks(page)
-  const website = pages.guide.url + '#website'
-  const creator = pages.about.url + '#author'
+  const website = home + '#website'
+  const creator = origin + '/about#author'
 
   return {
     '@context': 'https://schema.org',
@@ -17,9 +31,9 @@ export function structuredData(page: keyof typeof pages) {
         '@type': 'WebSite',
         '@id': website,
         name: siteName,
-        url: pages.guide.url,
+        url: home,
         author: { '@id': creator },
-        inLanguage: 'en'
+        inLanguage: locale
       },
       {
         '@type':
@@ -32,7 +46,7 @@ export function structuredData(page: keyof typeof pages) {
         url,
         name: title,
         description,
-        inLanguage: 'en',
+        inLanguage: locale,
         isPartOf: { '@id': website },
         author: { '@id': creator },
         image: origin + socialImage.url,
@@ -48,7 +62,7 @@ export function structuredData(page: keyof typeof pages) {
                       itemListElement: picks.map((pick, i) => ({
                         '@type': 'ListItem',
                         position: i + 1,
-                        name: pick.title,
+                        name: messages.catalog[pick.shortId + '_title'],
                         url: url + listHash(pick)
                       }))
                     }
@@ -60,12 +74,18 @@ export function structuredData(page: keyof typeof pages) {
   }
 }
 
-export function StructuredData({ page }: { page: keyof typeof pages }) {
+export function StructuredData({ page }: { page: PageKey }) {
+  const locale = useLocale()
+  const messages = useMessages()
+
   return (
     <script
       type='application/ld+json'
       dangerouslySetInnerHTML={{
-        __html: JSON.stringify(structuredData(page)).replace(/</g, '\\u003c')
+        __html: JSON.stringify(structuredData(page, locale, messages)).replace(
+          /</g,
+          '\\u003c'
+        )
       }}
     />
   )

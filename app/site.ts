@@ -1,54 +1,79 @@
 import type { Metadata } from 'next'
+import type { Messages } from 'next-intl'
 import socialImage from '../lib/social-image.json'
-import { topics, topicSlugs, type GuideKey } from './topics'
+import type { GuideKey } from './topics'
+import { brandName, origin, localPath, alternates, ogLocale } from './i18n'
+import { english } from './english'
 
-export const origin = 'https://gta-6-after-hours.transitivebullsh.it'
-export const siteName = 'Leonida After Hours'
+export { origin }
 export const author = {
   name: 'Travis Fischer',
   url: 'https://x.com/transitive_bs'
 }
 
-type PageInfo = { url: string; title: string; description: string }
+export type PageKey = GuideKey | 'about'
 
-const topicPages = Object.fromEntries(
-  topicSlugs.map((slug) => {
-    const { title, description } = topics[slug]
-    return [slug, { title, description, url: origin + '/' + slug }]
-  })
-) as Record<keyof typeof topics, PageInfo>
+export function pageInfo(page: PageKey, locale: string, m: Messages) {
+  const path = page === 'guide' ? '/' : '/' + page
+  const brand = brandName(locale, m.guide.afterHours)
 
-export const pages: Record<GuideKey | 'about', PageInfo> = {
-  ...topicPages,
-  guide: {
-    url: origin + '/',
-    title: 'GTA 6: What to Do After the Main Story | Leonida After Hours',
-    description:
-      'Finished GTA 6? Find the best side quests, easter eggs and activities in Leonida, with an interactive map, spoiler-light directions and a personal checklist.'
-  },
-  about: {
-    url: origin + '/about',
-    title: 'About & credits · ' + siteName,
-    description:
-      'How Travis Fischer ranked the GTA VI activities in Leonida After Hours, with sources and credits for the map, place names and gameplay images.'
+  const title =
+    page === 'guide'
+      ? m.site.title + ' | ' + brand
+      : page === 'about'
+        ? m.articles.aboutTitle + ' · ' + brand
+        : m.sections[page + '_title']
+
+  const description =
+    page === 'guide'
+      ? m.site.description
+      : page === 'about'
+        ? m.articles.aboutDescription
+        : m.sections[page + '_description']
+
+  return {
+    url: origin + localPath(locale, path),
+    path,
+    title,
+    description,
+    brand
   }
 }
 
-export function pageMetadata(page: keyof typeof pages): Metadata {
-  const { title, description, url } = pages[page]
-  const shared = { title, description, images: [socialImage] }
+export function pageMetadata(
+  page: PageKey,
+  locale = 'en',
+  messages: Messages = english
+): Metadata {
+  const { title, description, url, path, brand } = pageInfo(
+    page,
+    locale,
+    messages
+  )
+
+  const shared = {
+    title,
+    description,
+    images: [{ ...socialImage, alt: title }]
+  }
 
   return {
     title,
     description,
     robots: { index: true, follow: true, 'max-image-preview': 'large' },
     alternates: {
-      canonical: url,
+      ...alternates(locale, path),
       ...(page === 'guide' && {
-        types: { 'text/markdown': origin + '/index.md' }
+        types: { 'text/markdown': origin + localPath(locale, '/index.md') }
       })
     },
-    openGraph: { ...shared, type: 'website', url, siteName, locale: 'en_US' },
+    openGraph: {
+      ...shared,
+      type: 'website',
+      url,
+      siteName: brand,
+      locale: ogLocale(locale)
+    },
     twitter: {
       ...shared,
       card: 'summary_large_image',
