@@ -28,3 +28,7 @@ export const locales = Object.keys(languages) as Locale[]
 export function isLocale(s: string): s is Locale {
   return Object.hasOwn(languages, s)
 }
+
+export function brandName(locale: string, subtitle: string) {
+  return 'Leonida' + (['ja', 'ko', 'zh'].includes(locale) ? '' : ' ') + subtitle
+}

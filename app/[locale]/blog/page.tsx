@@ -2,7 +2,12 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 import Image from 'next/image'
 import Link from 'next/link'
 import { titleFont } from '../../title-font'
-import { posts, displayDate, postImage } from '../../blog/posts'
+import {
+  posts,
+  displayDate,
+  postImage,
+  postSocialImage
+} from '../../blog/posts'
 import { brandName, localPath, alternates, origin, ogLocale } from '../../i18n'
 import styles from './blog.module.css'
 
@@ -20,7 +25,14 @@ export async function generateMetadata({
   const latest = posts[0]
 
   const images = latest
-    ? [{ url: postImage(latest, locale), alt: t(latest.key + 'Title') }]
+    ? [
+        {
+          url: postSocialImage(latest, locale),
+          width: 1200,
+          height: 630,
+          alt: t(latest.key + 'Title')
+        }
+      ]
     : []
 
   return {

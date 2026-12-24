@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import type { Messages } from 'next-intl'
-import socialImage from '../lib/social-image.json'
+import { isLocale } from './languages'
+import socialImages from '../lib/social-image.json'
 import type { GuideKey } from './topics'
 import { brandName, origin, localPath, alternates, ogLocale } from './i18n'
 import { english } from './english'
@@ -12,6 +13,14 @@ export const author = {
 }
 
 export type PageKey = GuideKey | 'about'
+
+export function socialImage(locale: string) {
+  return {
+    ...socialImages[isLocale(locale) ? locale : 'en'],
+    width: 1200,
+    height: 630
+  }
+}
 
 export function pageInfo(page: PageKey, locale: string, m: Messages) {
   const path = page === 'guide' ? '/' : '/' + page
@@ -54,7 +63,7 @@ export function pageMetadata(
   const shared = {
     title,
     description,
-    images: [{ ...socialImage, alt: title }]
+    images: [socialImage(locale)]
   }
 
   return {

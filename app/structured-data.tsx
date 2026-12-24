@@ -1,7 +1,6 @@
 import { guidePicks } from './topics'
 import { listHash } from '../lib/activities'
-import socialImage from '../lib/social-image.json'
-import { author, origin, pageInfo, type PageKey } from './site'
+import { socialImage, author, origin, pageInfo, type PageKey } from './site'
 import { useLocale, useMessages, type Messages } from 'next-intl'
 import { localPath } from './i18n'
 import { english } from './english'
@@ -49,7 +48,7 @@ export function structuredData(
         inLanguage: locale,
         isPartOf: { '@id': website },
         author: { '@id': creator },
-        image: origin + socialImage.url,
+        image: origin + socialImage(locale).url,
         ...(page !== 'about'
           ? {
               about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' },

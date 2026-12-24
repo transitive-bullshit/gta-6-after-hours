@@ -4,7 +4,7 @@ Discover GTA 6 side quests, easter eggs and hidden encounters after the credits.
 
 [Open the guide](https://gta-6-after-hours.transitivebullsh.it)
 
-![Grand Theft Auto VI · Leonida After Hours · What to do after the credits roll](public/images/aa85dbc22a063a1f623f.png)
+![Grand Theft Auto VI · Leonida After Hours · What to do after the credits roll](public/social/en.png)
 
 ## [List](https://gta-6-after-hours.transitivebullsh.it/#list)
 

@@ -14,7 +14,7 @@ Edit picks in `lib/activities.json`. Give each pick a unique six-character lower
 
 After changing activity photos, run `pnpm index:photos` and commit the static imports in `lib/photos.ts`. Next.js generates the blur placeholders.
 
-Run `pnpm render:social` when the caption or share artwork changes. Commit the generated PNG in `public/images` and `lib/social-image.json` together. Takumi runs only in this script.
+Run `pnpm render:social` when localized titles or share artwork change. Commit `public/social`, `lib/social-image.json` and `app/blog/seven-social.json` together. Share URLs use stable filenames and a cache-busting query. After `pnpm render:carousel`, rerun `pnpm render:social` to refresh the English article card. Takumi runs offline during asset generation.
 
 The private repository includes the runtime images and map tiles. The original standalone HTML stays outside Git. See the [credits](https://gta-6-after-hours.transitivebullsh.it/about) for image sources. Coordinates and tiles are adapted from [Open GTA 6 Map](https://github.com/fbritoferreira/gta6) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Place labels come from [LeonidaPedia](https://www.leonidapedia.wiki/downloads/maps). Game imagery © Rockstar Games.
 

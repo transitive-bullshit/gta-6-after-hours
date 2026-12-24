@@ -18,6 +18,4 @@ export function ogLocale(locale: string) {
   return language + '_' + region
 }
 
-export function brandName(locale: string, subtitle: string) {
-  return 'Leonida' + (['ja', 'ko', 'zh'].includes(locale) ? '' : ' ') + subtitle
-}
+export { brandName } from './languages'

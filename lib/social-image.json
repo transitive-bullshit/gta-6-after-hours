@@ -1,6 +1,82 @@
 {
-  "url": "/images/aa85dbc22a063a1f623f.png",
-  "width": 1200,
-  "height": 630,
-  "alt": "Grand Theft Auto VI · Leonida After Hours · What to do after the credits roll"
+  "en": {
+    "url": "/social/en.png?v=aa85dbc22a06",
+    "alt": "Grand Theft Auto VI · Leonida After Hours · What to do after the credits roll"
+  },
+  "es": {
+    "url": "/social/es.png?v=109390dd6ae1",
+    "alt": "Grand Theft Auto VI · Leonida De noche · Qué hacer después de la historia principal"
+  },
+  "th": {
+    "url": "/social/th.png?v=8cd7bf964ed4",
+    "alt": "Grand Theft Auto VI · Leonida ยามค่ำคืน · ทำอะไรดีหลังจบเนื้อเรื่องหลัก"
+  },
+  "zh": {
+    "url": "/social/zh.png?v=4a466beb441e",
+    "alt": "Grand Theft Auto VI · Leonida夜未眠 · 主线剧情后怎么玩"
+  },
+  "ja": {
+    "url": "/social/ja.png?v=0fc5cc929817",
+    "alt": "Grand Theft Auto VI · Leonidaの夜 · メインストーリー後にやること"
+  },
+  "de": {
+    "url": "/social/de.png?v=d29b21a4e8d1",
+    "alt": "Grand Theft Auto VI · Leonida bei Nacht · Was nach der Hauptstory tun"
+  },
+  "it": {
+    "url": "/social/it.png?v=b66c0fb39a59",
+    "alt": "Grand Theft Auto VI · Leonida di notte · Cosa fare dopo la storia principale"
+  },
+  "pt": {
+    "url": "/social/pt.png?v=83bb8aaf5fa4",
+    "alt": "Grand Theft Auto VI · Leonida à noite · O que fazer depois da história principal"
+  },
+  "ru": {
+    "url": "/social/ru.png?v=d6564f0520a8",
+    "alt": "Grand Theft Auto VI · Leonida ночью · Что делать после основной истории"
+  },
+  "fr": {
+    "url": "/social/fr.png?v=937d2366ed14",
+    "alt": "Grand Theft Auto VI · Leonida de nuit · Que faire après l'histoire principale"
+  },
+  "ko": {
+    "url": "/social/ko.png?v=10180ec2d052",
+    "alt": "Grand Theft Auto VI · Leonida의 밤 · 메인 스토리 후 할 일"
+  },
+  "id": {
+    "url": "/social/id.png?v=2dfbad406cda",
+    "alt": "Grand Theft Auto VI · Leonida Malam Hari · Apa yang Dilakukan Setelah Cerita Utama"
+  },
+  "vi": {
+    "url": "/social/vi.png?v=7ace297f40b6",
+    "alt": "Grand Theft Auto VI · Leonida về đêm · Làm gì sau cốt truyện chính"
+  },
+  "tr": {
+    "url": "/social/tr.png?v=a47a17e4e6d0",
+    "alt": "Grand Theft Auto VI · Leonida Geceleri · Ana Hikaye Sonrası Ne Yapılır"
+  },
+  "pl": {
+    "url": "/social/pl.png?v=b7700abf6b56",
+    "alt": "Grand Theft Auto VI · Leonida nocą · Co robić po głównej fabule"
+  },
+  "nl": {
+    "url": "/social/nl.png?v=8c8a17fc0065",
+    "alt": "Grand Theft Auto VI · Leonida bij nacht · Wat te doen na het hoofdverhaal"
+  },
+  "hi": {
+    "url": "/social/hi.png?v=ee65275c4a6e",
+    "alt": "Grand Theft Auto VI · Leonida की रातें · मुख्य कहानी के बाद क्या करें"
+  },
+  "uk": {
+    "url": "/social/uk.png?v=f0c0a8b0a48b",
+    "alt": "Grand Theft Auto VI · Leonida уночі · Що робити після основної історії"
+  },
+  "ms": {
+    "url": "/social/ms.png?v=aef02490d072",
+    "alt": "Grand Theft Auto VI · Leonida Waktu Malam · Apa Nak Buat Lepas Cerita Utama"
+  },
+  "sv": {
+    "url": "/social/sv.png?v=074497018e21",
+    "alt": "Grand Theft Auto VI · Leonida på natten · Vad göra efter huvudstoryn"
+  }
 }

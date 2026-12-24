@@ -7,7 +7,12 @@ import { mappedActivities, listHash, mapHash } from '../../../../lib/activities'
 import { overview } from '../../../../lib/tiles'
 import { titleFont } from '../../../title-font'
 import { author, origin } from '../../../site'
-import { posts, displayDate, postImage } from '../../../blog/posts'
+import {
+  posts,
+  displayDate,
+  postImage,
+  postSocialImage
+} from '../../../blog/posts'
 import { brandName, alternates, localPath, ogLocale } from '../../../i18n'
 import { Carousel } from '../carousel'
 import styles from '../blog.module.css'
@@ -32,7 +37,7 @@ async function getPost({ params }: PageProps<'/[locale]/blog/[slug]'>) {
     siteName: brandName(locale, guide('afterHours')),
     title: t(post.key + 'Title'),
     description: t(post.key + 'Description'),
-    image: postImage(post, locale),
+    image: postSocialImage(post, locale),
     urls: alternates(locale, '/blog/' + slug)
   }
 }
@@ -49,7 +54,8 @@ export async function generateMetadata(
     images: [
       {
         url: image,
-        ...(image === post.og && { width: 1200, height: 630 }),
+        width: 1200,
+        height: 630,
         alt: title
       }
     ]
@@ -110,7 +116,7 @@ export default async function Post(props: PageProps<'/[locale]/blog/[slug]'>) {
   }
 
   const slides = [
-    { src: image, caption: title },
+    { src: postImage(post, locale), caption: title },
     ...items.map(({ pick, place, caption }) => ({
       src: pick.img,
       caption: place + '. ' + caption

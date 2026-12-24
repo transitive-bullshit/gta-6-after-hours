@@ -13,6 +13,17 @@ const config: NextConfig = {
   },
   async rewrites() {
     return {
+      fallback: [
+        // Keep links from previously shared English cards working.
+        {
+          source: '/images/aa85dbc22a063a1f623f.png',
+          destination: '/social/en.png'
+        },
+        {
+          source: '/images/2b65bcfe09b0a3566b81.jpg',
+          destination: '/social/7-things-you-probably-missed-in-gta-6/en.jpg'
+        }
+      ],
       beforeFiles: [
         '/',
         '/about',
