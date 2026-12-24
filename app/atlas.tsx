@@ -1,4 +1,5 @@
 'use client'
+import { useTranslations } from 'next-intl'
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import type { MappedActivity as Activity } from '../lib/activities'
 import { createAtlas } from './atlas-map'
@@ -20,6 +21,7 @@ export default function Atlas({
   onSelect,
   children
 }: Props) {
+  const t = useTranslations('guide')
   const container = useRef<HTMLDivElement>(null)
   const names = useRef<HTMLDivElement>(null)
   const panel = useRef<HTMLDivElement>(null)
@@ -38,7 +40,12 @@ export default function Atlas({
       container.current,
       names.current,
       (t) => choose.current(t),
-      setCanReset
+      setCanReset,
+      {
+        zoomInTitle: t('zoomIn'),
+        zoomOutTitle: t('zoomOut'),
+        clusterLabel: (count) => t('zoom', { count })
+      }
     )
 
     atlas.current = map
@@ -47,11 +54,11 @@ export default function Atlas({
       map.dispose()
       atlas.current = null
     }
-  }, [])
+  }, [t])
 
   useLayoutEffect(() => {
     atlas.current?.update(items, selected, done, query)
-  }, [items, selected, done, query])
+  }, [items, selected, done, query, t])
 
   useLayoutEffect(() => {
     if (panel.current) panel.current.scrollTop = 0
@@ -61,14 +68,14 @@ export default function Atlas({
     <section
       id='atlas'
       className={selected ? 'withPick' : ''}
-      aria-label='Activity map'
+      aria-label={t('activityMap')}
     >
       <div className='mapbox'>
         <div
           ref={container}
           id='leonida'
           role='region'
-          aria-label='Interactive map of Leonida'
+          aria-label={t('interactiveMap')}
           // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Leaflet keyboard controls need a focusable map region.
           tabIndex={0}
         />
@@ -80,13 +87,13 @@ export default function Atlas({
             disabled={!canReset}
             onClick={() => atlas.current?.fitPins()}
           >
-            Reset
+            {t('reset')}
           </button>
         </div>
         <div className='legend'>
-          <span>Group</span>
-          <span>Activity</span>
-          <span>Area or suggestion</span>
+          <span>{t('group')}</span>
+          <span>{t('activity')}</span>
+          <span>{t('area')}</span>
         </div>
       </div>
       {selected ? (

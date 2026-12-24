@@ -1,0 +1,81 @@
+.guideIntro {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-bottom: 16px;
+}
+.guideIntro .hero {
+  position: static;
+  isolation: auto;
+  padding-bottom: 8px;
+}
+.guideIntro .progress {
+  width: fit-content;
+}
+.guideIntro .progress button {
+  anchor-name: --progress;
+}
+.guideIntro #progressMenu {
+  position: fixed;
+  margin: auto;
+  inset: 0;
+}
+@supports (position-area: bottom) {
+  .guideIntro #progressMenu {
+    position-anchor: --progress;
+    position-area: bottom span-right;
+    inset: auto;
+    margin: 0;
+    position-try-fallbacks: flip-block;
+  }
+}
+:root:not(:lang(en)) .hero h1 {
+  max-width: 66%;
+  overflow-wrap: anywhere;
+  font-size: min(6.5vw, 84px);
+  line-height: 1.1;
+}
+:root:is(:lang(th), :lang(hi)) .hero h1 {
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+:root:not(:lang(en)) .actions > details > summary,
+:root:not(:lang(en)) .mark,
+.tierRail small {
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+:root:not(:lang(en)) .actionTools {
+  max-width: 66cqi;
+  gap: 0.6em;
+}
+:root:not(:lang(en)) .mark {
+  min-inline-size: auto;
+  white-space: normal;
+  padding: 0.5em;
+  line-height: 1.2;
+}
+.mark svg,
+.legend span::before,
+.switch svg {
+  flex-shrink: 0;
+}
+.mapbox .legend {
+  max-width: calc(100% - 24px);
+  flex-wrap: wrap;
+}
+@media (max-width: 680px) {
+  :root:not(:lang(en)) .hero h1 {
+    font-size: 9vw;
+  }
+  :root:not(:lang(en)) .switch button {
+    padding-inline: 6px;
+    overflow-wrap: anywhere;
+    gap: 4px;
+  }
+}
+@media (max-width: 425px) {
+  :root:not(:lang(en)) .switch svg {
+    display: none;
+  }
+}

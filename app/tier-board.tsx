@@ -1,3 +1,4 @@
+import { useTranslations } from 'next-intl'
 import { useRef, useState } from 'react'
 import { tiers, type Activity } from '../lib/activities'
 import { Card } from './card'
@@ -14,6 +15,7 @@ export function TierBoard({
   toggle: (id: string) => void
   preview: (photo: PhotoPreview) => void
 }) {
+  const t = useTranslations('guide')
   const [active, setActive] = useState<Activity | null>(null)
   const board = useRef<HTMLDivElement>(null)
   const originIndex = useRef(0)
@@ -27,11 +29,15 @@ export function TierBoard({
           if (!picks.length) return null
 
           return (
-            <section key={tier} className='tierRow' aria-label={tier + '-tier'}>
+            <section
+              key={tier}
+              className='tierRow'
+              aria-label={t('tierName', { tier })}
+            >
               <h2 className='tierRail' data-tier={tier}>
                 {tier}
                 <small>
-                  {picks.length} {picks.length === 1 ? 'pick' : 'picks'}
+                  {t('picks')} · {picks.length}
                 </small>
               </h2>
               <div className='tierTiles'>
@@ -44,7 +50,9 @@ export function TierBoard({
                       key={pick.shortId}
                       className={checked ? 'done' : ''}
                       title={pick.title}
-                      aria-label={pick.shortTitle + (checked ? ', done' : '')}
+                      aria-label={
+                        pick.shortTitle + (checked ? ', ' + t('done') : '')
+                      }
                       aria-haspopup='dialog'
                       onClick={() => {
                         originIndex.current = items.indexOf(pick)
@@ -90,7 +98,7 @@ export function TierBoard({
         <button
           type='button'
           className='dismiss'
-          aria-label='Close activity'
+          aria-label={t('closeActivity')}
           onClick={() => dialog.current?.close()}
         >
           ×

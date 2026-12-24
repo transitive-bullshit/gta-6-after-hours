@@ -1,16 +1,20 @@
-import { origin } from '../site'
-import seven from './seven.json'
-import images from './seven-images.json'
+import { mappedActivities } from '../../lib/activities'
+import { posts } from './registry'
+export { posts }
 
-// Newest first. Each photo essay pairs its copy with a static Takumi render.
-export const posts = [{ ...seven, ...images }]
-export const blogUrl = origin + '/blog'
-
-export function displayDate(date: string) {
-  return new Date(date).toLocaleDateString('en-US', {
+export function displayDate(date: string, locale: string) {
+  return new Date(date).toLocaleDateString(locale, {
     timeZone: 'UTC',
     month: 'long',
     day: 'numeric',
     year: 'numeric'
   })
+}
+
+// The Takumi share card contains English text. Other languages use the original gameplay still.
+export function postImage(post: (typeof posts)[number], locale: string) {
+  if (locale === 'en') return post.og
+  const cover = mappedActivities.find((pick) => pick.shortId === post.coverId)
+  if (!cover) throw Error('Missing blog cover ' + post.coverId)
+  return cover.img
 }

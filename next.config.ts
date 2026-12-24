@@ -1,8 +1,29 @@
 import type { NextConfig } from 'next'
 
+import createNextIntlPlugin from 'next-intl/plugin'
+
 const year = 31536000
 
 const config: NextConfig = {
+  async redirects() {
+    return [
+      { source: '/en', destination: '/', permanent: true },
+      { source: '/en/:path+', destination: '/:path+', permanent: true }
+    ]
+  },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        '/',
+        '/about',
+        '/blog/:slug*',
+        '/:topic(best-side-quests|secrets|map|easter-eggs|random-encounters)'
+      ].map((source) => ({
+        source,
+        destination: source === '/' ? '/en' : '/en' + source
+      }))
+    }
+  },
   images: {
     localPatterns: [{ pathname: '/images/**', search: '' }],
     formats: ['image/webp'],
@@ -29,4 +50,4 @@ const config: NextConfig = {
     )
   }
 }
-export default config
+export default createNextIntlPlugin('./app/request.ts')(config)

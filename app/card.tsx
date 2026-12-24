@@ -1,3 +1,5 @@
+import { useLocale, useTranslations } from 'next-intl'
+import { localPath } from './i18n'
 import { ResultImage, type PhotoPreview } from './result-image'
 import { memo, useEffect, useState, type CSSProperties } from 'react'
 import { listHash, mapHash, type Activity } from '../lib/activities'
@@ -16,6 +18,8 @@ export const loadMap = () => import('./atlas')
 export const preloadMap = () => loadMap().catch(() => undefined)
 
 function CopyLink({ pick }: { pick: Activity }) {
+  const locale = useLocale()
+  const msg = useTranslations('guide')
   const [copied, setCopied] = useState(false)
 
   useEffect(() => {
@@ -27,9 +31,9 @@ function CopyLink({ pick }: { pick: Activity }) {
   return (
     <a
       className='copyLink'
-      href={'/' + listHash(pick)}
-      title='Copy list link'
-      aria-label={'Copy list link for ' + pick.title}
+      href={localPath(locale, '/') + listHash(pick)}
+      title={msg('copy')}
+      aria-label={msg('copy') + ' · ' + pick.title}
       onClick={async (event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
           return
@@ -41,7 +45,7 @@ function CopyLink({ pick }: { pick: Activity }) {
           await navigator.clipboard.writeText(url)
           setCopied(true)
         } catch {
-          window.prompt('Copy this list link', url)
+          window.prompt(msg('copyPrompt'), url)
         }
       }}
     >
@@ -65,7 +69,7 @@ function CopyLink({ pick }: { pick: Activity }) {
         />
       </svg>
       <span role='status' className='sr'>
-        {copied ? 'Link copied' : ''}
+        {copied ? msg('copied') : ''}
       </span>
     </a>
   )
@@ -88,6 +92,8 @@ export const Card = memo(function Card({
   expanded?: boolean
   listIndex?: number
 }) {
+  const msg = useTranslations('guide')
+
   return (
     <article
       id={listHash(t).slice(1)}
@@ -108,7 +114,7 @@ export const Card = memo(function Card({
             })
           }}
           style={{ '--zoom': t.zoom } as CSSProperties}
-          aria-label={'Enlarge image of ' + t.title}
+          aria-label={msg('enlarge') + ' · ' + t.title}
         >
           <ResultImage
             pick={t}
@@ -128,13 +134,13 @@ export const Card = memo(function Card({
               <path d='M10 0 13 6.5 20 7.5 15 12.5 16.2 19.5 10 16 3.8 19.5 5 12.5 0 7.5 7 6.5Z' />
             </svg>
           )}
-          {t.tier}-tier
+          {msg('tierName', { tier: t.tier })}
         </span>
         <CopyLink pick={t} />
         <div className='meta'>
-          <span>{t.cat}</span>
+          <span>{msg(t.cat)}</span>
           {t.area}
-          {t.chance ? ' · Chance' : ''}
+          {t.chance ? ' · ' + msg('chance') : ''}
         </div>
         <h2>{t.title}</h2>
         <p>{t.why}</p>
@@ -147,19 +153,19 @@ export const Card = memo(function Card({
               href={mapHash(t)}
               onPointerEnter={preloadMap}
               onFocus={preloadMap}
-              aria-label={'Show ' + t.title + ' on map'}
+              aria-label={msg('showMap') + ' · ' + t.title}
             >
               <svg aria-hidden='true' viewBox='0 0 20 20'>
                 <path d='M17 8c0 5-7 11-7 11S3 13 3 8a7 7 0 1 1 14 0Z' />
                 <circle cx='10' cy='8' r='2.5' />
               </svg>
-              Map
+              {msg('map')}
             </a>
           )}
           <label className='mark'>
             <input
               type='checkbox'
-              aria-label={'Mark done · ' + t.title}
+              aria-label={msg(checked ? 'done' : 'mark') + ' · ' + t.title}
               checked={checked}
               onChange={() => toggle(t.shortId)}
             />
@@ -173,14 +179,16 @@ export const Card = memo(function Card({
                 strokeLinejoin='round'
               />
             </svg>
-            <span>{checked ? 'Done' : 'Mark done'}</span>
+            <span>{msg(checked ? 'done' : 'mark')}</span>
           </label>
         </div>
         <details open={close || expanded ? true : undefined}>
-          <summary>Where to start</summary>
+          <summary>{msg('start')}</summary>
           {close && t.pin ? (
             <div className='meta pinLocation'>
-              <span>{t.pin.kind === 'Start' ? 'Activity' : t.pin.kind}</span>
+              <span>
+                {msg(t.pin.kind === 'Start' ? 'activity' : t.pin.kind)}
+              </span>
               {t.pin.label}
             </div>
           ) : null}
@@ -195,7 +203,7 @@ export const Card = memo(function Card({
                       <span className='sr'>
                         {sequence
                           .split('')
-                          .map((arrow) => directions[arrow])
+                          .map((arrow) => msg(directions[arrow]!))
                           .join(', ')}
                       </span>
                       <span aria-hidden='true'>
@@ -218,7 +226,10 @@ export const Card = memo(function Card({
           <div className='refs'>
             {t.links.map(([label, url]) => (
               <a key={url} {...external} href={url}>
-                {label} ↗
+                {label && msg.has('link_' + label.replaceAll('.', ''))
+                  ? msg('link_' + label.replaceAll('.', ''))
+                  : label}{' '}
+                ↗
               </a>
             ))}
           </div>
@@ -228,7 +239,7 @@ export const Card = memo(function Card({
         <button
           type='button'
           className='closePick'
-          aria-label='Close card'
+          aria-label={msg('closeCard')}
           onClick={close}
         >
           ×

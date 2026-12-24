@@ -18,7 +18,11 @@ const point = (t: Activity): L.LatLngTuple => [-t.pin.y / 4, t.pin.x / 4]
 
 type Rect = [number, number, number, number]
 
-function createNames(world: AtlasMap, layer: HTMLElement) {
+function createNames(
+  world: AtlasMap,
+  layer: HTMLElement,
+  clusterLabel: (count: number) => string
+) {
   const entries = places.map(([name, kind, lat, lng, icon]) => {
     const el = document.createElement('span')
     el.textContent = name
@@ -72,10 +76,7 @@ function createNames(world: AtlasMap, layer: HTMLElement) {
       const { x, y } = world.latLngToContainerPoint(l.getLatLng())
 
       if (l instanceof L.MarkerCluster) {
-        node.setAttribute(
-          'aria-label',
-          'Zoom to ' + l.getChildCount() + ' picks'
-        )
+        node.setAttribute('aria-label', clusterLabel(l.getChildCount()))
 
         rects.push([x - 24, y - 24, x + 24, y + 24])
       } else individual.push({ node, x, y })
@@ -363,7 +364,16 @@ export function createAtlas(
   container: HTMLElement,
   names: HTMLElement,
   select: (item: Activity | null) => void,
-  setCanReset: (enabled: boolean) => void
+  setCanReset: (enabled: boolean) => void,
+  {
+    zoomInTitle,
+    zoomOutTitle,
+    clusterLabel
+  }: {
+    zoomInTitle: string
+    zoomOutTitle: string
+    clusterLabel: (count: number) => string
+  }
 ) {
   let frame = overviewFrame(container.clientWidth, container.clientHeight)
 
@@ -374,6 +384,7 @@ export function createAtlas(
     trackResize: false,
     maxZoom: maxTileLevel,
     attributionControl: false,
+    zoomControl: false,
     maxBounds: [
       [-296, -60],
       [40, 264]
@@ -385,6 +396,7 @@ export function createAtlas(
     fadeAnimation: false
   }).setView(frame.center, frame.zoom)
 
+  L.control.zoom({ zoomInTitle, zoomOutTitle }).addTo(world)
   world.overviewZoom = frame.zoom
   const wheel = enableSmoothWheel(world)
 
@@ -411,7 +423,7 @@ export function createAtlas(
   let selected: Activity | null = null
   let signature: string | undefined
   let place: ReturnType<typeof findPlace>
-  const draw = createNames(world, names)
+  const draw = createNames(world, names, clusterLabel)
 
   const pins = new Map<
     string,

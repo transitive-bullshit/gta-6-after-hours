@@ -1,4 +1,6 @@
 'use client'
+import { useTranslations } from 'next-intl'
+import { useActivities } from './localized'
 import { TierBoard } from './tier-board'
 import { findPlace } from '../lib/places'
 import dynamic from 'next/dynamic'
@@ -14,7 +16,6 @@ import {
   type ReactNode
 } from 'react'
 import {
-  activities,
   tiers,
   filterPicks,
   hasPin,
@@ -27,14 +28,17 @@ import {
 } from '../lib/activities'
 import { Card, loadMap, preloadMap } from './card'
 
-const Atlas = dynamic(loadMap, {
-  ssr: false,
-  loading: () => (
+function LoadingMap() {
+  const t = useTranslations('guide')
+
+  return (
     <div role='status' className='loading'>
-      Loading Leonida…
+      {t('loading')}
     </div>
   )
-})
+}
+
+const Atlas = dynamic(loadMap, { ssr: false, loading: LoadingMap })
 
 const key = 'leonida-progress-v3'
 
@@ -56,17 +60,17 @@ function scrollViews() {
 
 export default function Guide({
   hero,
-  navigation,
   scope,
   mapFirst,
   children
 }: {
-  navigation: ReactNode
   scope?: string[]
   mapFirst: boolean
   hero: ReactNode
   children: ReactNode
 }) {
+  const t = useTranslations('guide')
+  const activities = useActivities()
   const [collection, setCollection] = useState('All picks')
   const [query, setQuery] = useState('')
   const deferred = useDeferredValue(query)
@@ -92,7 +96,7 @@ export default function Guide({
   const catalog = useMemo(
     () =>
       scope ? activities.filter((t) => scope.includes(t.shortId)) : activities,
-    [scope]
+    [activities, scope]
   )
 
   const choices = useMemo(
@@ -120,7 +124,10 @@ export default function Guide({
   const listOnly = items.length - count
   const place = isMap ? findPlace(deferred) : undefined
 
-  const active = route.pick && items.includes(route.pick) ? route.pick : null
+  const active = route.pick
+    ? (items.find((item) => item.shortId === route.pick?.shortId) ?? null)
+    : null
+
   const selected = active && hasPin(active) ? active : null
 
   function clear() {
@@ -129,7 +136,9 @@ export default function Guide({
     setHide(false)
   }
 
-  const isVisible = useEffectEvent((pick: Activity) => items.includes(pick))
+  const isVisible = useEffectEvent((pick: Activity) =>
+    items.some((item) => item.shortId === pick.shortId)
+  )
 
   useEffect(() => {
     function sync() {
@@ -249,70 +258,70 @@ export default function Guide({
 
   return (
     <>
-      <header>
-        <a href='/' className='logo' aria-label='Leonida After Hours home'>
-          <i>VI</i>
-          <b>GTA VI</b>
-        </a>
-        {navigation}
-        <div className='progress'>
-          <button
-            type='button'
-            popoverTarget='progressMenu'
-            title={hide ? 'Completed picks hidden' : 'Checklist options'}
-          >
-            <b aria-live='polite'>
-              {done.size} / {activities.length} done
-            </b>
-            {hide && (
-              <>
-                <span className='sr'>Completed picks hidden</span>
-                <svg
-                  aria-hidden='true'
-                  viewBox='0 0 24 24'
-                  width='16'
-                  height='16'
+      <main ref={main}>
+        <div className='guideIntro'>
+          {hero}
+          <div className='progress'>
+            <button
+              type='button'
+              popoverTarget='progressMenu'
+              title={hide ? t('hidden') : t('options')}
+            >
+              <b aria-live='polite'>
+                {done.size} / {activities.length} {t('done')}
+              </b>
+              {hide && (
+                <>
+                  <span className='sr'>{t('hidden')}</span>
+                  <svg
+                    aria-hidden='true'
+                    viewBox='0 0 24 24'
+                    width='16'
+                    height='16'
+                    fill='none'
+                    stroke='currentColor'
+                    strokeWidth='2'
+                    strokeLinecap='round'
+                  >
+                    <path d='M3 3l18 18M10 5c5-1 9 2 12 7l-3 4M6 6.5Q3 9 2 12q6 10 15 5.5M9.9 9.9a3 3 0 0 0 4.2 4.2' />
+                  </svg>
+                </>
+              )}
+              <svg
+                aria-hidden='true'
+                viewBox='0 0 16 16'
+                width='16'
+                height='16'
+              >
+                <path
+                  d='m4 6 4 4 4-4'
                   fill='none'
                   stroke='currentColor'
                   strokeWidth='2'
                   strokeLinecap='round'
-                >
-                  <path d='M3 3l18 18M10 5c5-1 9 2 12 7l-3 4M6 6.5Q3 9 2 12q6 10 15 5.5M9.9 9.9a3 3 0 0 0 4.2 4.2' />
-                </svg>
-              </>
-            )}
-            <svg aria-hidden='true' viewBox='0 0 16 16' width='16' height='16'>
-              <path
-                d='m4 6 4 4 4-4'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth='2'
-                strokeLinecap='round'
-                strokeLinejoin='round'
-              />
-            </svg>
-          </button>
-          <progress
-            max={activities.length}
-            value={done.size}
-            aria-label='Checklist progress'
-          />
-          <div id='progressMenu' popover='auto'>
-            <label>
-              <input
-                type='checkbox'
-                checked={hide}
-                onChange={(e) => setHide(e.target.checked)}
-              />
-              Hide done
-            </label>
+                  strokeLinejoin='round'
+                />
+              </svg>
+            </button>
+            <progress
+              max={activities.length}
+              value={done.size}
+              aria-label={t('progress')}
+            />
+            <div id='progressMenu' popover='auto'>
+              <label>
+                <input
+                  type='checkbox'
+                  checked={hide}
+                  onChange={(e) => setHide(e.target.checked)}
+                />
+                {t('hide')}
+              </label>
+            </div>
           </div>
         </div>
-      </header>
-      <main ref={main}>
-        {hero}
-        <nav id='views' aria-label='Guide filters'>
-          <div className='switch' role='group' aria-label='Guide view'>
+        <nav id='views' aria-label={t('filters')}>
+          <div className='switch' role='group' aria-label={t('view')}>
             <button
               type='button'
               aria-pressed={route.view === 'list'}
@@ -321,7 +330,7 @@ export default function Guide({
               <svg aria-hidden='true' viewBox='0 0 20 20'>
                 <path d='M7 5h11M7 10h11M7 15h11M2 5h1M2 10h1M2 15h1' />
               </svg>
-              List
+              {t('list')}
             </button>
             <button
               type='button'
@@ -333,7 +342,7 @@ export default function Guide({
               <svg aria-hidden='true' viewBox='0 0 20 20'>
                 <path d='M2 5l5-2 6 2 5-2v12l-5 2-6-2-5 2zM7 3v12M13 5v12' />
               </svg>
-              Map
+              {t('map')}
             </button>
             <button
               type='button'
@@ -344,7 +353,7 @@ export default function Guide({
               <svg aria-hidden='true' viewBox='0 0 20 20'>
                 <path d='M2 4h16M2 10h12M2 16h8' strokeWidth='3' />
               </svg>
-              Tiers
+              {t('tiers')}
             </button>
           </div>
           <div className='tools'>
@@ -355,8 +364,8 @@ export default function Guide({
               </svg>
               <input
                 type='search'
-                placeholder='Search the guide…'
-                aria-label='Search the guide'
+                placeholder={t('search') + '…'}
+                aria-label={t('search')}
                 value={query}
                 onChange={(e) => {
                   if (isMap && route.pick) choose(null)
@@ -367,13 +376,17 @@ export default function Guide({
             <select
               value={collection}
               onChange={(e) => setCollection(e.target.value)}
-              aria-label='Pick type'
+              aria-label={t('type')}
             >
-              <option>All picks</option>
+              <option value='All picks'>{t('allPicks')}</option>
               {choices.map((group) => (
-                <optgroup key={group.label} label={group.label}>
+                <optgroup key={group.label} label={t(group.label)}>
                   {group.options.map((option) => (
-                    <option key={option}>{option}</option>
+                    <option value={option} key={option}>
+                      {group.label === 'Tier'
+                        ? t('tierName', { tier: option.slice(0, 1) })
+                        : t(option)}
+                    </option>
                   ))}
                 </optgroup>
               ))}
@@ -400,18 +413,14 @@ export default function Guide({
             ) : null}
           </Atlas>
         ) : null}
-        {failed ? (
-          <p role='status'>Session only · storage unavailable</p>
-        ) : null}
+        {failed ? <p role='status'>{t('storage')}</p> : null}
         <span role='status' className='sr'>
-          {place ? 'Map location ' + place[0] + '. ' : ''}
+          {place ? t('location') + ' · ' + place[0] + '. ' : ''}
           {place || items.length !== catalog.length
-            ? count +
-              (count === 1 ? ' match' : ' matches') +
-              (isMap ? ' on the map' : '')
+            ? t(isMap ? 'mapResults' : 'results') + ' · ' + count
             : ''}
           {listOnly && items.length !== catalog.length
-            ? '. ' + listOnly + ' more in List and Tiers.'
+            ? '. ' + t('more') + ' · ' + listOnly
             : ''}
         </span>
         {route.view === 'tiers' ? (
@@ -438,17 +447,17 @@ export default function Guide({
         ) : null}
         {isMap && items.length > 0 && !mapItems.length && !place ? (
           <p>
-            This activity works anywhere.{' '}
+            {t('anywhere')}{' '}
             <button type='button' id='clear' onClick={() => switchMode('list')}>
-              View in List
+              {t('viewList')}
             </button>
           </p>
         ) : null}
         {!items.length && !place ? (
           <p>
-            No matches.{' '}
+            {t('empty')}{' '}
             <button type='button' id='clear' onClick={clear}>
-              Show all picks
+              {t('showAll')}
             </button>
           </p>
         ) : null}
@@ -458,7 +467,7 @@ export default function Guide({
       <dialog
         className='lightbox'
         ref={dialog}
-        aria-label='Image preview'
+        aria-label={t('preview')}
         onClose={() => preview(null)}
         onClick={(e) => {
           if (!(e.target instanceof HTMLAnchorElement)) dialog.current?.close()
@@ -469,7 +478,7 @@ export default function Guide({
             <LightboxImage key={photo.pick.img} {...photo} />
             <div>
               <span>{photo.pick.title}</span>
-              <button type='button' aria-label='Close image'>
+              <button type='button' aria-label={t('closeImage')}>
                 ×
               </button>
             </div>
